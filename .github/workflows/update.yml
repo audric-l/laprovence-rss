@@ -1,0 +1,32 @@
+name: Mise à jour des flux RSS
+on:
+  schedule:
+    - cron: "17 5 * * *"   # tous les jours ~6h/7h heure de Paris
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: rss
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scrape.py
+      - name: Sauvegarde de l'état
+        run: |
+          git config user.name "rss-bot"
+          git config user.email "rss-bot@users.noreply.github.com"
+          git add state.json docs
+          git diff --staged --quiet || git commit -m "Mise à jour des flux"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4
