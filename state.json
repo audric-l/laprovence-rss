@@ -90,7 +90,9 @@
   "https://www.laprovence.com/article/france-monde/3960210566552514/israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-gaza": "2026-11-30T16:53:04+00:00",
   "https://www.laprovence.com/article/france-monde/3944867008639414/lestonie-ferme-sa-frontiere-avec-la-russie-sur-fond-de-tensions-croissantes": "2026-11-30T16:53:03+00:00",
   "https://www.laprovence.com/article/france-monde/30130439456078/rima-hassan-jugee-pour-apologie-du-terrorisme-decision-attendue-ce-lundi": "2026-11-30T16:53:02+00:00",
-  "https://www.laprovence.com/article/france-monde/23451230314929/espagne-feijoo-lanti-sanchez-qui-va-enfin-lui-succeder": "2026-11-30T16:53:01+00:00"
+  "https://www.laprovence.com/article/france-monde/23451230314929/espagne-feijoo-lanti-sanchez-qui-va-enfin-lui-succeder": "2026-11-30T16:53:01+00:00",
+  "https://www.laprovence.com/article/france-monde/91890774263011/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon": "2026-12-01T00:00:41+00:00",
+  "https://www.laprovence.com/article/france-monde/87928596693472/legislatives-en-espagne-qui-est-alberto-nunez-feijoo-le-conservateur-qui-devrait-devenir-premier-ministre": "2026-12-01T00:00:40+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/16420789894179/albanie-nouvelle-manifestation-et-affrontements-a-tirana": {
@@ -698,14 +700,14 @@
   "https://www.laprovence.com/article/france-monde/48871461564296/financement-libyen-avec-la-decision-dappel-sarkozy-joue-sa-liberte-et-sa-posterite": {
    "url": "https://www.laprovence.com/article/france-monde/48871461564296/financement-libyen-avec-la-decision-dappel-sarkozy-joue-sa-liberte-et-sa-posterite",
    "title": "Financement libyen : avec la décision d'appel, Sarkozy joue sa liberté et sa postérité",
-   "desc": "",
+   "desc": "Une vingtaine d'années après les faits qui lui sont reprochés, Nicolas Sarkozy joue lundi tant sa liberté que sa postérité de chef de l'État français avec la décision de la cour d'appel de Paris dans l'affaire du financement libyen",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/80cb38a858269d41d083a727f85d3e9901dce313.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/3960210566552514/israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-gaza": {
    "url": "https://www.laprovence.com/article/france-monde/3960210566552514/israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-gaza",
    "title": "Israël approuve un \"déploiement pilote\" de la Force internationale chargée de sécuriser Gaza",
-   "desc": "",
+   "desc": "Le ministère israélien des Affaires étrangères a annoncé dimanche qu'Israël avait décidé d'autoriser un \"premier déploiement pilote\" de la Force internationale de stabilisation (ISF) chargée de préparer l'après-guerre dans la bande de Gaza aux termes du plan de Donald Trump",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f83120cbe829e8deefd96568a3428743adca3225.jpg",
    "rubric": "france-monde"
   },
@@ -728,6 +730,20 @@
    "title": "Espagne: Feijoo, l'anti-Sánchez qui va enfin lui succéder",
    "desc": "Galicien à l'allure discrète, dont le manque de charisme est souvent moqué, le conservateur espagnol Alberto Nuñez Feijoo a tout de l'anti-Pedro Sanchez, le fringant Premier ministre auquel il devrait succéder après la victoire dimanche de son camp, qui devrait s'allier à l'extrême droite pour gouverner",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9434d9e4056cbddaf60b2af364f4a460f2e0e743.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/91890774263011/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon": {
+   "url": "https://www.laprovence.com/article/france-monde/91890774263011/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon",
+   "title": "Présidentielle : accord entre LFI et les Écologistes, prêts à soutenir Mélenchon",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/47038dba3a3ea66bcdf99e01478f3f243410e1b9.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/87928596693472/legislatives-en-espagne-qui-est-alberto-nunez-feijoo-le-conservateur-qui-devrait-devenir-premier-ministre": {
+   "url": "https://www.laprovence.com/article/france-monde/87928596693472/legislatives-en-espagne-qui-est-alberto-nunez-feijoo-le-conservateur-qui-devrait-devenir-premier-ministre",
+   "title": "Législatives en Espagne : qui est Alberto Nuñez Feijoo, le conservateur qui devrait devenir Premier ministre ?",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/261130-madrid-nov-30-2026-xinhua-alberto-nunez-feijoo-leader-of-the-center-right-people-s-party-pp-g-1796061204_53ff1bc7bd0b637ff1bc7bd0b0bff1v_.jpg",
    "rubric": "france-monde"
   }
  },
@@ -815,7 +831,16 @@
   "https://www.laprovence.com/article/videos/1190840155183215/gta-6-conkerax-createur-de-contenus-marseillais-explique-pourquoi-il-boycotte-le-jeu": "2026-11-30T16:53:05+00:00",
   "https://www.laprovence.com/article/region/72389125776907/theatre-a-marseille-les-objets-d-art-creent-une-dimension-collective-estime-anne-sophie-turion-metteuse-en-scene": "2026-11-30T16:53:04+00:00",
   "https://www.laprovence.com/article/societe/24417400633574/du-luxembourg-au-velodrome-a-marseille-ils-ont-parcouru-810-km-a-pied-pour-lassociation-pour-emma": "2026-11-30T16:53:03+00:00",
-  "https://www.laprovence.com/article/om/1187649268389915/coupe-de-france-ca-serait-sympa-un-om-endoume-au-velodrome-suggere-bruno-genesio-apres-lexploit-du-petit-poucet-provencal": "2026-11-30T16:53:02+00:00"
+  "https://www.laprovence.com/article/om/1187649268389915/coupe-de-france-ca-serait-sympa-un-om-endoume-au-velodrome-suggere-bruno-genesio-apres-lexploit-du-petit-poucet-provencal": "2026-11-30T16:53:02+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/1227692238845915/proces-en-appel-de-la-rue-d-aubagne-julien-ruas-ne-veut-pas-tout-porter-sur-ses-epaules": "2026-12-01T00:00:41+00:00",
+  "https://www.laprovence.com/article/sports/32381139575557/je-voulais-tirer-l-om-des-joueurs-de-l-us-endoume-decus-de-ne-pas-affronter-le-club-olympien-en-coupe-de-france": "2026-12-01T00:00:40+00:00",
+  "https://www.laprovence.com/article/region/10251356259641/a-marseille-un-documentaire-restaure-sur-la-psychiatrie-a-la-timone-au-debut-des-60s": "2026-12-01T00:00:39+00:00",
+  "https://www.laprovence.com/article/region/13754400253668/manifestations-a-marseille-une-mobilisation-des-vtc-prevue-ce-mardi-matin-avant-celle-des-syndicats": "2026-12-01T00:00:38+00:00",
+  "https://www.laprovence.com/article/om/1213804113129615/tirage-de-coupe-de-france-endoume-recevra-bourg-en-bresse-lom-en-deplacement-a": "2026-12-01T00:00:37+00:00",
+  "https://www.laprovence.com/article/societe/20406977636007/une-nouvelle-association-camerounaise-vise-a-federer-les-talents-de-la-diaspora-a-marseille": "2026-12-01T00:00:36+00:00",
+  "https://www.laprovence.com/article/om/10965581890902/om-la-reception-du-celta-vigo-en-ligue-europa-aura-lieu-a-huis-clos": "2026-12-01T00:00:35+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/96758607130803/un-ancien-policier-marseillais-condamne-a-un-an-avec-sursis-pour-avoir-livre-des-renseignements": "2026-12-01T00:00:34+00:00",
+  "https://www.laprovence.com/article/region/1182827226032215/un-bus-caillasse-ce-lundi-matin-devant-le-lycee-diderot-a-marseille": "2026-12-01T00:00:33+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/sports/82286815623214/il-y-a-une-atmosphere-speciale-ici-malpasse-fief-de-circonstance-de-l-us-endoume-en-coupe-de-france": {
@@ -1331,64 +1356,64 @@
   },
   "https://www.laprovence.com/article/om/1207861796690115/coupe-de-france-les-adversaires-potentiels-dendoume-et-de-lom-sont-connus": {
    "url": "https://www.laprovence.com/article/om/1207861796690115/coupe-de-france-les-adversaires-potentiels-dendoume-et-de-lom-sont-connus",
-   "title": "Coupe de France : Les adversaires potentiels d'Endoume et de l'OM sont connus",
+   "title": "Coupe de France : les adversaires potentiels d'Endoume et de l'OM sont connus",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/x-1796057221_0f49d9d0ad0b60359d9d0ad0bc659dv_.jpg",
+   "img": "https://medialb.ultimedia.com/multi/s3k8q/3prs3ku-H.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/economie/37709987051573/aides-aux-entreprises-depuis-10-ans-la-cci-aix-marseille-provence-sur-tous-les-fronts": {
    "url": "https://www.laprovence.com/article/economie/37709987051573/aides-aux-entreprises-depuis-10-ans-la-cci-aix-marseille-provence-sur-tous-les-fronts",
    "title": "Aides aux entreprises : depuis 10 ans, la CCI Aix-Marseille-Provence sur tous les fronts",
-   "desc": "",
+   "desc": "De la tempête des crises sociales à la transition énergétique, en passant par le conseil, la CCI Aix-Marseille-Provence dresse le bilan d'une décennie de combats consulaires. La Chambre de commerce accompagne les entreprises de leur création à leur transmission.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/jean-luc-chauvin-a-dresse-avec-ses-elus-le-bilan-de-dix-ans-d-action-et-de-mandat-a-la-chambre-de-co-1796056182_42f5a2068d0b696f5a2068d0b8af5av_.jpg",
    "rubric": "economie"
   },
   "https://www.laprovence.com/article/faits-divers-justice/34172679656866/metro-a-marseille-plusieurs-stations-non-desservies-sur-la-ligne-m2-ce-lundi-apres-midi": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/34172679656866/metro-a-marseille-plusieurs-stations-non-desservies-sur-la-ligne-m2-ce-lundi-apres-midi",
    "title": "Métro à Marseille : plusieurs stations non desservies sur la ligne M2 ce lundi après-midi",
-   "desc": "",
+   "desc": "La RTM informe que 4 stations ne sont pas desservies sur la ligne M2 du métro à Marseille, ce lundi 30 novembre 2026 après-midi, en raison d'un \"incident indépendant de (sa) volonté\".",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/portrait-de-cassandra-conductrice-de-metro-a-la-rtm-au-commencement-de-sa-journee-a-la-station-la-ro-1796055828_64f0d3d361fa658f0d3d361fa3cf0dv_.jpg",
    "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/region/60883395599868/biogroup-et-umay-ouvrent-leurs-portes-a-marseille-pour-lutter-contre-le-harcelement-de-rue": {
    "url": "https://www.laprovence.com/article/region/60883395599868/biogroup-et-umay-ouvrent-leurs-portes-a-marseille-pour-lutter-contre-le-harcelement-de-rue",
    "title": "Biogroup et UMAY ouvrent leurs portes à Marseille pour lutter contre le harcèlement de rue",
-   "desc": "",
+   "desc": "Dans ses locaux du 14e, le laboratoire de biologie médicale a annoncé sa collaboration avec UMAY, application gratuite de lutte contre le harcèlement de rue, pour ouvrir de nouvelles \"safe places\" à Marseille. Explications.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/julien-mimart-rrh-amira-kthiri-manager-site-du-14e-et-formatrice-frederique-de-monbrison-presidente-1796054232_071e9b66d50b61b1e9b66d50b0f1e9v_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/faits-divers-justice/37901115397476/violences-avant-om-levski-sofia-le-parquet-bulgare-ouvre-une-enquete-pour-tentatives-de-meurtre": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/37901115397476/violences-avant-om-levski-sofia-le-parquet-bulgare-ouvre-une-enquete-pour-tentatives-de-meurtre",
    "title": "Violences avant OM-Levski Sofia : le parquet bulgare ouvre une enquête pour tentatives de meurtre",
-   "desc": "",
+   "desc": "Ce lundi 30 novembre 2026, selon l'AFP, on apprend que le parquet bulgare ouvre une enquête pour tentatives de meurtre après les violences au Vélodrome lors du match de Ligue Europa entre l'OM et le Levski Sofia jeudi 26 novembre.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/football-uefa-europa-league-5e-journee-match-olympique-de-marseille-om-levski-sofia-bulgarie-au-stad-1796045980_73550964a80b677550964a80b4b550v_.jpg",
    "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/politique/12433871081868/presidentielle-2027-dans-les-bouches-du-rhone-ces-orphelins-politiques-qui-rejoignent-natacha-polony": {
    "url": "https://www.laprovence.com/article/politique/12433871081868/presidentielle-2027-dans-les-bouches-du-rhone-ces-orphelins-politiques-qui-rejoignent-natacha-polony",
    "title": "Présidentielle 2027 : dans les Bouches-du-Rhône, ces \"orphelins politiques\" qui rejoignent Natacha Polony",
-   "desc": "",
+   "desc": "Dans les Bouches-du-Rhône, la création du comité de soutien à la candidate au profil chevènementiste s'assortit d'un espoir de \"voter enfin pour plutôt que contre quelqu'un\".",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/les-animateurs-du-comite-de-soutien-de-natacha-polony-sur-le-vieux-port-de-marseille-1796044724_9cfad5eb4d0b6b00bd5eb4d0bd40bdv_.jpg",
    "rubric": "politique"
   },
   "https://www.laprovence.com/article/food/1195151585886215/marseille-laure-tarizzo-ouvre-deux-bars-a-pates-en-croute-a-saint-barnabe-et-endoume": {
    "url": "https://www.laprovence.com/article/food/1195151585886215/marseille-laure-tarizzo-ouvre-deux-bars-a-pates-en-croute-a-saint-barnabe-et-endoume",
    "title": "Marseille : Laure Tarizzo ouvre deux bars à pâtés en croûte à Saint-Barnabé et Endoume",
-   "desc": "",
+   "desc": "La cheffe marseillaise a mis en pause son resto du cours Julien pour développer sa marque Crouty. Dans deux nouvelles boutiques marseillaises, elle y décline sa passion du pâté en croûte. Dix recettes sont au programme.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/la-cheffe-marseillaise-laure-tarizzo-vient-d-ouvrir-deux-comptoirs-a-pate-en-croute-baptises-crouty-1796044510_43926396080b6a7926396080bcb926v_.jpg",
    "rubric": "food"
   },
   "https://www.laprovence.com/article/videos/1190840155183215/gta-6-conkerax-createur-de-contenus-marseillais-explique-pourquoi-il-boycotte-le-jeu": {
    "url": "https://www.laprovence.com/article/videos/1190840155183215/gta-6-conkerax-createur-de-contenus-marseillais-explique-pourquoi-il-boycotte-le-jeu",
    "title": "GTA 6 : Conkerax, créateur de contenus marseillais, explique pourquoi il boycotte le jeu",
-   "desc": "",
+   "desc": "Le créateur de contenus marseillais Conkerax a décidé de boycotter GTA 6, alors qu'il est un immense fan de la licence de Rockstar. L'une des raisons ? L'absence de disque dans les boîtes du jeu, obligeant les joueurs à acquérir seulement une version numérique.",
    "img": "https://medialb.ultimedia.com/multi/s3vx8/3p3fffq-H.jpg",
    "rubric": "videos"
   },
   "https://www.laprovence.com/article/region/72389125776907/theatre-a-marseille-les-objets-d-art-creent-une-dimension-collective-estime-anne-sophie-turion-metteuse-en-scene": {
    "url": "https://www.laprovence.com/article/region/72389125776907/theatre-a-marseille-les-objets-d-art-creent-une-dimension-collective-estime-anne-sophie-turion-metteuse-en-scene",
    "title": "Théâtre à Marseille : \"Les objets d’art créent une dimension collective\", estime Anne-Sophie Turion, metteuse en scène",
-   "desc": "",
+   "desc": "\"La même chose mais pas tout à fait pareille\" sera au théâtre Joliette du 2 au 4 décembre 2026.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/olympus-digital-camera-1796039529_1d867f8ccefa601967f8ccefad4967v_.jpg",
    "rubric": "region"
   },
@@ -1405,6 +1430,69 @@
    "desc": "Après la qualif' de l'US Endoume en 32es de finale, les deux plus vieux clubs de Marseille peuvent de nouveau se rencontrer 30 ans après la rencontre de 1996. Réponse lors du tirage au sort ce lundi 30 novembre à 19h.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/apres-la-victoire-serieuse-de-son-equipe-a-auxerre-0-2-ce-dimanche-29-novembre-lentraineur-marseilla-1796037008_870208ee5c0b63e0208ee5c0b52120v_.jpg",
    "rubric": "om"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/1227692238845915/proces-en-appel-de-la-rue-d-aubagne-julien-ruas-ne-veut-pas-tout-porter-sur-ses-epaules": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/1227692238845915/proces-en-appel-de-la-rue-d-aubagne-julien-ruas-ne-veut-pas-tout-porter-sur-ses-epaules",
+   "title": "Procès en appel de la rue d’Aubagne : Julien Ruas ne veut pas tout \"porter sur ses épaules\"",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/au-tribunal-correctionnel-de-marseille-installe-dans-la-salle-phn-proces-hors-norme-de-la-caserne-du-1796077051_9afce1feed0b69efce1feed0b620dev_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/sports/32381139575557/je-voulais-tirer-l-om-des-joueurs-de-l-us-endoume-decus-de-ne-pas-affronter-le-club-olympien-en-coupe-de-france": {
+   "url": "https://www.laprovence.com/article/sports/32381139575557/je-voulais-tirer-l-om-des-joueurs-de-l-us-endoume-decus-de-ne-pas-affronter-le-club-olympien-en-coupe-de-france",
+   "title": "\"Je voulais tirer l’OM\", des joueurs de l’US Endoume déçus de ne pas affronter le club olympien en coupe de France",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/xxx-1796071536_b9938dfadd0b69d938dfadd0b41a38v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/region/10251356259641/a-marseille-un-documentaire-restaure-sur-la-psychiatrie-a-la-timone-au-debut-des-60s": {
+   "url": "https://www.laprovence.com/article/region/10251356259641/a-marseille-un-documentaire-restaure-sur-la-psychiatrie-a-la-timone-au-debut-des-60s",
+   "title": "À Marseille, un documentaire restauré sur la psychiatrie à la Timone au début des 60's",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/la-devanture-du-cinema-international-de-quartier-le-polygone-etoile-1796058395_a1af60da2c0b6a5af60da2c0b79af6v_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/region/13754400253668/manifestations-a-marseille-une-mobilisation-des-vtc-prevue-ce-mardi-matin-avant-celle-des-syndicats": {
+   "url": "https://www.laprovence.com/article/region/13754400253668/manifestations-a-marseille-une-mobilisation-des-vtc-prevue-ce-mardi-matin-avant-celle-des-syndicats",
+   "title": "Manifestations à Marseille : une mobilisation des VTC prévue ce mardi matin avant celle des syndicats",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/les-vtc-marseillais-sont-mobilises-pour-denoncer-leurs-conditions-de-travail-ici-devant-la-gare-sain-1796066166_fb87612058486ff8761205848c3976v_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/om/1213804113129615/tirage-de-coupe-de-france-endoume-recevra-bourg-en-bresse-lom-en-deplacement-a": {
+   "url": "https://www.laprovence.com/article/om/1213804113129615/tirage-de-coupe-de-france-endoume-recevra-bourg-en-bresse-lom-en-deplacement-a",
+   "title": "Coupe de France : l'OM en déplacement à Castanet, Endoume reçoit Bourg-en-Bresse",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/x-1796063163_413ac776bd0b6263ac776bd0b1a3acv_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/societe/20406977636007/une-nouvelle-association-camerounaise-vise-a-federer-les-talents-de-la-diaspora-a-marseille": {
+   "url": "https://www.laprovence.com/article/societe/20406977636007/une-nouvelle-association-camerounaise-vise-a-federer-les-talents-de-la-diaspora-a-marseille",
+   "title": "Une nouvelle association camerounaise vise à fédérer les talents de la diaspora à Marseille",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/asso-apcd-1796059562_f78c594e180b62c8c594e180b009c5v_.jpg",
+   "rubric": "societe"
+  },
+  "https://www.laprovence.com/article/om/10965581890902/om-la-reception-du-celta-vigo-en-ligue-europa-aura-lieu-a-huis-clos": {
+   "url": "https://www.laprovence.com/article/om/10965581890902/om-la-reception-du-celta-vigo-en-ligue-europa-aura-lieu-a-huis-clos",
+   "title": "OM : la réception du Celta Vigo en Ligue Europa aura lieu à huis clos",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/l-uefa-sanctionne-a-titre-conservatoire-les-violences-qui-ont-emaille-la-5e-journee-de-ligue-europa-1796059108_df5b371cad0b6d36b371cad0bd76b3v_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/96758607130803/un-ancien-policier-marseillais-condamne-a-un-an-avec-sursis-pour-avoir-livre-des-renseignements": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/96758607130803/un-ancien-policier-marseillais-condamne-a-un-an-avec-sursis-pour-avoir-livre-des-renseignements",
+   "title": "Un policier marseillais condamné à un an avec sursis pour avoir livré des renseignements",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/apres-deux-enqueteurs-et-un-officier-c-est-au-tour-des-commissaires-a-la-tete-de-l-antenne-ofast-de-1796057819_f89756e45d586ec9756e45d58a0a75v_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/region/1182827226032215/un-bus-caillasse-ce-lundi-matin-devant-le-lycee-diderot-a-marseille": {
+   "url": "https://www.laprovence.com/article/region/1182827226032215/un-bus-caillasse-ce-lundi-matin-devant-le-lycee-diderot-a-marseille",
+   "title": "Un bus caillassé ce lundi matin devant le lycée Diderot à Marseille",
+   "desc": "Alors qu'un blocus était en cours devant l'établissement du 13e arrondissement, un bus de la ligne 38 a vu toutes ses vitres brisées un peu avant 9 h. Les lignes 27 et 38 sont déviées jusqu'à nouvel ordre.",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/30/kih-1796058353_eba84d9cad0b6cfa84d9cad0b83b84v_.jpg",
+   "rubric": "region"
   }
  }
 }
