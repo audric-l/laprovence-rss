@@ -138,7 +138,19 @@
   "https://www.laprovence.com/article/france-monde/1320164166591815/epr-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs": "2026-12-02T06:03:43+00:00",
   "https://www.laprovence.com/article/france-monde/32947896173013/warren-buffett-meurt-a-96-ans-le-monde-de-la-finance-en-deuil": "2026-12-02T08:49:51+00:00",
   "https://www.laprovence.com/article/france-monde/1578459710808214/guerre-en-ukraine-852-drones-abattus-3-morts-la-russie-sous-une-vague-d-attaques": "2026-12-02T08:49:50+00:00",
-  "https://www.laprovence.com/article/france-monde/12125063937877/intrusion-de-francais-sur-un-site-archeologique-au-chili-tolle-possibles-degats-on-rembobine-l-affaire": "2026-12-02T08:49:49+00:00"
+  "https://www.laprovence.com/article/france-monde/12125063937877/intrusion-de-francais-sur-un-site-archeologique-au-chili-tolle-possibles-degats-on-rembobine-l-affaire": "2026-12-02T08:49:49+00:00",
+  "https://www.laprovence.com/article/france-monde/35896364193534/jean-baptiste-belley-premier-depute-noir-de-france-celebre-dans-une-assemblee-plus-inclusive": "2026-12-02T13:43:33+00:00",
+  "https://www.laprovence.com/article/france-monde/1366410409329615/lallemagne-instaure-un-plafond-sur-les-prix-des-carburants-a-partir-de-janvier": "2026-12-02T13:43:32+00:00",
+  "https://www.laprovence.com/article/france-monde/1757844051067914/pma-pour-eviter-des-fausses-couches-lassemblee-debat-de-lautorisation-de-tests-sur-les-embryons": "2026-12-02T13:43:31+00:00",
+  "https://www.laprovence.com/article/france-monde/65173086152635/rer-metropolitains-les-serm-sinteressent-aussi-a-la-ruralite-selon-le-patron-de-la-sgp": "2026-12-02T13:43:30+00:00",
+  "https://www.laprovence.com/article/france-monde/1750017843572314/au-proces-de-lex-instituteur-accuse-de-viols-lalerte-manquee-il-y-a-quinze-ans": "2026-12-02T13:43:29+00:00",
+  "https://www.laprovence.com/article/france-monde/33368871413659/ukraine-six-morts-dans-une-frappe-russe-sur-une-gare-routiere-a-kharkiv": "2026-12-02T13:43:28+00:00",
+  "https://www.laprovence.com/article/france-monde/233220381000415/rubio-met-en-garde-contre-le-risque-dextension-de-la-guerre-en-ukraine-a-dautres-pays": "2026-12-02T13:43:27+00:00",
+  "https://www.laprovence.com/article/france-monde/2329898326135715/les-etats-unis-ne-voient-pas-de-probleme-a-ce-que-la-pologne-intercepte-des-missiles-au-dessus-de-lukraine": "2026-12-02T13:43:26+00:00",
+  "https://www.laprovence.com/article/france-monde/15657838170699/attaques-de-colons-israeliens-en-cisjordanie-occupe-le-pape-parle-d-attaques-a-caractere-raciste-et-antichretien": "2026-12-02T13:43:25+00:00",
+  "https://www.laprovence.com/article/france-monde/6069286479059514/guerre-en-ukraine-six-morts-dans-une-frappe-russe-sur-une-gare-routiere-a-kharkiv": "2026-12-02T13:43:24+00:00",
+  "https://www.laprovence.com/article/france-monde/1651776870637114/israel-eisenkot-tente-de-rallier-les-ultra-orthodoxes-avant-dannoncer-un-gouvernement": "2026-12-02T13:43:23+00:00",
+  "https://www.laprovence.com/article/france-monde/95609800317853/des-puces-nvidia-ont-bel-et-bien-ete-detournees-vers-la-chine-jensen-huang-l-a-admis-sous-serment": "2026-12-02T13:43:22+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/16420789894179/albanie-nouvelle-manifestation-et-affrontements-a-tirana": {
@@ -871,8 +883,8 @@
   },
   "https://www.laprovence.com/article/france-monde/46459897341464/lecornu-pret-a-engager-sa-responsabilite-pour-faire-passer-le-budget": {
    "url": "https://www.laprovence.com/article/france-monde/46459897341464/lecornu-pret-a-engager-sa-responsabilite-pour-faire-passer-le-budget",
-   "title": "Lecornu prêt à engager sa responsabilité pour faire passer le budget",
-   "desc": "Sébastien Lecornu se dit prêt à engager sa responsabilité et donc à utiliser le 49.3 pour faire passer les budgets de l'État et de la Sécurité sociale, sans totalement exclure de recourir aux ordonnances qui sont toutefois à ses yeux un \"outil d'ultime recours\"",
+   "title": "Lecornu prêt à risquer la censure sur les budgets",
+   "desc": "Sébastien Lecornu se dit prêt à engager la responsabilité de son gouvernement et donc à utiliser l'article 49.3 pour faire passer les budgets de l'État et de la Sécurité sociale, sans totalement exclure les ordonnances, \"outil d'ultime recours\"",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/7d5863325d337187ec26779e255da6a7e34e9e6b.jpg",
    "rubric": "france-monde"
   },
@@ -1040,42 +1052,42 @@
   "https://www.laprovence.com/article/france-monde/1473985236094514/la-papouasie-nouvelle-guinee-rejette-lindependance-de-lile-de-bougainville": {
    "url": "https://www.laprovence.com/article/france-monde/1473985236094514/la-papouasie-nouvelle-guinee-rejette-lindependance-de-lile-de-bougainville",
    "title": "La Papouasie-Nouvelle-Guinée rejette l'indépendance de l'île de Bougainville",
-   "desc": "",
+   "desc": "Les espoirs de Bougainville, île du Pacifique, de s'émanciper de la Papouasie-Nouvelle-Guinée, ont été anéantis mercredi à l’issue d’un vote du Parlement",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/3d41a7464d7bcc6d986f66b9287bc912374743b5.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/2295249732042215/salvador-plus-de-500-membres-dun-gang-juges-collectivement": {
    "url": "https://www.laprovence.com/article/france-monde/2295249732042215/salvador-plus-de-500-membres-dun-gang-juges-collectivement",
    "title": "Salvador : plus de 500 membres d'un gang jugés collectivement",
-   "desc": "",
+   "desc": "Le procès collectif de dirigeants et membres du Barrio 18, l'un des principaux gangs du Salvador, s'est ouvert mardi, plus de 500 accusés comparaissant depuis le centre pénitentiaire de Tecoluca, assis côte à côte, menottés et pieds enchaînés, ont constaté des journalistes de l'AFP",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/30fd6b496fd86510847f51f45b128a1621620229.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/2293986088560115/venezuela-la-presidente-annonce-des-graces-politiques-veut-renegocier-la-dette-exterieure": {
    "url": "https://www.laprovence.com/article/france-monde/2293986088560115/venezuela-la-presidente-annonce-des-graces-politiques-veut-renegocier-la-dette-exterieure",
    "title": "Venezuela : la présidente annonce des grâces politiques, veut renégocier la dette extérieure",
-   "desc": "",
+   "desc": "Sous pression pour mener à bien une transition politique au Venezuela, la présidente par intérim, Delcy Rodriguez, a promis mardi de gracier prochainement des prisonniers politiques et de viser une restructuration \"à l'amiable\" la gigantesque dette extérieure du pays",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5bac96e24d393603150d13a786aa33b7f1db9ccd.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/2291406607529415/les-interdictions-de-fusils-dassaut-dans-la-ligne-de-mire-de-la-cour-supreme-americaine": {
    "url": "https://www.laprovence.com/article/france-monde/2291406607529415/les-interdictions-de-fusils-dassaut-dans-la-ligne-de-mire-de-la-cour-supreme-americaine",
    "title": "Les interdictions de fusils d'assaut dans la ligne de mire de la Cour suprême américaine",
-   "desc": "",
+   "desc": "La Cour suprême américaine majoritairement conservatrice passe au crible mercredi la validité d'interdiction de fusils d'assaut de type AR-15, l'une des armes les plus populaires aux États-Unis, utilisée à plusieurs reprises dans des tueries depuis 25 ans",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/aa1ac53711fc2e545c20ed1f0d78e84b14d2b1a4.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1340199846382614/presidentielle-les-dilemmes-de-gabriel-attal": {
    "url": "https://www.laprovence.com/article/france-monde/1340199846382614/presidentielle-les-dilemmes-de-gabriel-attal",
-   "title": "Présidentielle : les dilemmes de Gabriel Attal",
-   "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d9f62e302d31d2a843709a944255aca0143b3ab5.jpg",
+   "title": "Présidentielle : Attal veut donner \"un temps d'avance\" à la France et justifie les raisons de sa candidature",
+   "desc": "Testé à 3 % d'intentions de vote dans les hypothèses sondagières les moins favorables, Gabriel Attal entend mener sa campagne présidentielle \"jusqu'à son terme\", présentant mercredi sa \"vision pour la France\" et militant de nouveau pour une primaire avec la droite, alors que la question de son retrait alimente déjà les conversations, y compris parmi ses soutiens",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d4d120c89b22cc5ec60989e9cbe12f4d30154104.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1321569157790515/lacteur-britannique-michael-caine-geant-du-cinema-est-mort-a-93-ans": {
    "url": "https://www.laprovence.com/article/france-monde/1321569157790515/lacteur-britannique-michael-caine-geant-du-cinema-est-mort-a-93-ans",
    "title": "L'acteur britannique Michael Caine, \"géant\" du cinéma, est mort à 93 ans",
-   "desc": "",
+   "desc": "\"Géant\", \"titan\" : les hommages se multiplient après l'annonce de la mort mardi à Londres à l'âge de 93 ans de l'acteur britannique Michael Caine, une légende du cinéma",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/83dbe33da6a7d208c92409e54aa8006f24964c50.jpg",
    "rubric": "france-monde"
   },
@@ -1096,22 +1108,106 @@
   "https://www.laprovence.com/article/france-monde/32947896173013/warren-buffett-meurt-a-96-ans-le-monde-de-la-finance-en-deuil": {
    "url": "https://www.laprovence.com/article/france-monde/32947896173013/warren-buffett-meurt-a-96-ans-le-monde-de-la-finance-en-deuil",
    "title": "Warren Buffett meurt à 96 ans, le monde de la finance en deuil",
-   "desc": "",
+   "desc": "L'investisseur américain Warren Buffett, figure emblématique des marchés financiers devenue l'un des hommes les plus riches de la planète, est mort mardi à 96 ans, suscitant une pluie d'hommages dans le monde de la finance",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/999953abf2a74895c3a237268fc6d11ba12634a2.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1578459710808214/guerre-en-ukraine-852-drones-abattus-3-morts-la-russie-sous-une-vague-d-attaques": {
    "url": "https://www.laprovence.com/article/france-monde/1578459710808214/guerre-en-ukraine-852-drones-abattus-3-morts-la-russie-sous-une-vague-d-attaques",
    "title": "Guerre en Ukraine : 852 drones abattus, 3 morts, la Russie sous une vague d’attaques",
-   "desc": "",
+   "desc": "Les engins ont notamment été abattus au-dessus des régions de Briansk, Belgorod, Koursk, Kalouga, Orel, Toula, Voronej, de la région de Moscou et de la Crimée, péninsule de la mer Noire que la Russie a annexée en 2014.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/an-employee-of-the-ukrainian-skyfall-company-demonstrates-possibilities-of-a-stargate-aerial-evacuat-1796200626_cf9dc8181afa615adc8181afa49adcv_.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/12125063937877/intrusion-de-francais-sur-un-site-archeologique-au-chili-tolle-possibles-degats-on-rembobine-l-affaire": {
    "url": "https://www.laprovence.com/article/france-monde/12125063937877/intrusion-de-francais-sur-un-site-archeologique-au-chili-tolle-possibles-degats-on-rembobine-l-affaire",
    "title": "Intrusion de Français sur un site archéologique au Chili : tollé, possibles dégâts… on rembobine l’affaire",
-   "desc": "",
+   "desc": "La polémique a éclaté vendredi lorsque l'enseigne française d'articles de sport Shinzo Paris, sponsor des coureurs, a publié sur ses réseaux sociaux une vidéo promotionnelle où l'on les voyait sur le monument protégé. Après le tollé, la société a retiré la vidéo et présenté ses excuses.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/c-investigations-police-of-chile-handout-epa-maxppp-epa07276341-an-undated-handout-picture-made-avai-1796194982_64d5cc845c0b648d5cc845c0b1cd5cv_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/35896364193534/jean-baptiste-belley-premier-depute-noir-de-france-celebre-dans-une-assemblee-plus-inclusive": {
+   "url": "https://www.laprovence.com/article/france-monde/35896364193534/jean-baptiste-belley-premier-depute-noir-de-france-celebre-dans-une-assemblee-plus-inclusive",
+   "title": "Jean-Baptiste Belley, premier député noir de France, célébré dans une Assemblée plus inclusive",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/51e64c02d3e082d819226c78f37aa86c281a7707.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1366410409329615/lallemagne-instaure-un-plafond-sur-les-prix-des-carburants-a-partir-de-janvier": {
+   "url": "https://www.laprovence.com/article/france-monde/1366410409329615/lallemagne-instaure-un-plafond-sur-les-prix-des-carburants-a-partir-de-janvier",
+   "title": "L'Allemagne instaure un plafond sur les prix des carburants à partir de janvier",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/bdef02deb61a7f941509049184bb4887ed68b6e4.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1757844051067914/pma-pour-eviter-des-fausses-couches-lassemblee-debat-de-lautorisation-de-tests-sur-les-embryons": {
+   "url": "https://www.laprovence.com/article/france-monde/1757844051067914/pma-pour-eviter-des-fausses-couches-lassemblee-debat-de-lautorisation-de-tests-sur-les-embryons",
+   "title": "PMA: pour éviter des fausses couches, l'Assemblée débat de l'autorisation de tests sur les embryons",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/767c0ea79d6e0e8577264eae4047e13d30d2dc6d.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/65173086152635/rer-metropolitains-les-serm-sinteressent-aussi-a-la-ruralite-selon-le-patron-de-la-sgp": {
+   "url": "https://www.laprovence.com/article/france-monde/65173086152635/rer-metropolitains-les-serm-sinteressent-aussi-a-la-ruralite-selon-le-patron-de-la-sgp",
+   "title": "RER métropolitains: les SERM \"s'intéressent aussi à la ruralité\", selon le patron de la SGP",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/081af2ec55922ee6c952f25505cbe0ffab96bba2.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1750017843572314/au-proces-de-lex-instituteur-accuse-de-viols-lalerte-manquee-il-y-a-quinze-ans": {
+   "url": "https://www.laprovence.com/article/france-monde/1750017843572314/au-proces-de-lex-instituteur-accuse-de-viols-lalerte-manquee-il-y-a-quinze-ans",
+   "title": "Au procès de l'ex-instituteur accusé de viols, l'alerte manquée il y a quinze ans",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/cb629ea82069f857be107ebbb7d543d7503faaf1.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/33368871413659/ukraine-six-morts-dans-une-frappe-russe-sur-une-gare-routiere-a-kharkiv": {
+   "url": "https://www.laprovence.com/article/france-monde/33368871413659/ukraine-six-morts-dans-une-frappe-russe-sur-une-gare-routiere-a-kharkiv",
+   "title": "Ukraine : six morts dans une frappe russe sur une gare routière à Kharkiv",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/c4baf7700805921aa5b1761885ebb89f28fb9677.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/233220381000415/rubio-met-en-garde-contre-le-risque-dextension-de-la-guerre-en-ukraine-a-dautres-pays": {
+   "url": "https://www.laprovence.com/article/france-monde/233220381000415/rubio-met-en-garde-contre-le-risque-dextension-de-la-guerre-en-ukraine-a-dautres-pays",
+   "title": "Rubio met en garde contre le risque d'extension de la guerre en Ukraine à d'autres pays",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/dd4a60d84313245617540fdd69f99eca8a90a9c1.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/2329898326135715/les-etats-unis-ne-voient-pas-de-probleme-a-ce-que-la-pologne-intercepte-des-missiles-au-dessus-de-lukraine": {
+   "url": "https://www.laprovence.com/article/france-monde/2329898326135715/les-etats-unis-ne-voient-pas-de-probleme-a-ce-que-la-pologne-intercepte-des-missiles-au-dessus-de-lukraine",
+   "title": "Les États-Unis ne voient pas de problème à ce que la Pologne intercepte des missiles au-dessus de l'Ukraine",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/la-defense-aerienne-ukrainienne-a-l-oeuvre-pendant-une-attaque-de-drones-et-de-missiles-russes-contr-1796210845_1a08bc7901c862e08bc7901c81218bv_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/15657838170699/attaques-de-colons-israeliens-en-cisjordanie-occupe-le-pape-parle-d-attaques-a-caractere-raciste-et-antichretien": {
+   "url": "https://www.laprovence.com/article/france-monde/15657838170699/attaques-de-colons-israeliens-en-cisjordanie-occupe-le-pape-parle-d-attaques-a-caractere-raciste-et-antichretien",
+   "title": "Attaques de colons israéliens en Cisjordanie occupé : le pape parle d’attaques \"à caractère raciste et antichrétien\"",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/un-colon-israelien-masque-face-a-des-militants-etrangers-en-train-de-documenter-la-situation-dans-la-1796209720_dee5234fc99a6c2f5234fc99aa6f52v_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/6069286479059514/guerre-en-ukraine-six-morts-dans-une-frappe-russe-sur-une-gare-routiere-a-kharkiv": {
+   "url": "https://www.laprovence.com/article/france-monde/6069286479059514/guerre-en-ukraine-six-morts-dans-une-frappe-russe-sur-une-gare-routiere-a-kharkiv",
+   "title": "Guerre en Ukraine : six morts dans une frappe russe sur une gare routière à Kharkiv",
+   "desc": "\"En plein jour, la Russie a frappé un endroit où des gens attendaient les bus, organisaient leurs déplacements, vaquaient à leurs occupations quotidiennes ordinaires\", a dénoncé le médiateur ukrainien pour les droits humains, Dmytro Loubinets, sur Telegram.",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/this-handout-photograph-taken-and-released-by-the-ukrainian-presidential-press-service-on-august-18-1796207368_05afd4fd148a669afd4fd148a9dafdv_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1651776870637114/israel-eisenkot-tente-de-rallier-les-ultra-orthodoxes-avant-dannoncer-un-gouvernement": {
+   "url": "https://www.laprovence.com/article/france-monde/1651776870637114/israel-eisenkot-tente-de-rallier-les-ultra-orthodoxes-avant-dannoncer-un-gouvernement",
+   "title": "Israël : Eisenkot tente de rallier les ultra-orthodoxes avant d'annoncer un gouvernement",
+   "desc": "Gadi Eisenkot, chargé de former le prochain gouvernement en Israël, s'efforce mercredi d'arracher un accord avec un parti ultra-orthodoxe avant de soumettre un cabinet au vote des députés pour succéder au Premier ministre sortant Benjamin Netanyahu",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2a5b097598e4f0ae2c04326d40aa9df07314039c.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/95609800317853/des-puces-nvidia-ont-bel-et-bien-ete-detournees-vers-la-chine-jensen-huang-l-a-admis-sous-serment": {
+   "url": "https://www.laprovence.com/article/france-monde/95609800317853/des-puces-nvidia-ont-bel-et-bien-ete-detournees-vers-la-chine-jensen-huang-l-a-admis-sous-serment",
+   "title": "Des puces Nvidia ont bel et bien été détournées vers la Chine : Jensen Huang l’a admis sous serment",
+   "desc": "\"M. Huang a admis sous serment convenir que des puces Nvidia avaient été détournées vers la Chine, ce qui n'était pas le cas avec ses déclarations précédentes qui niaient ce détournement\", a écrit dans un communiqué Gregory Meeks, de la commission des Affaires étrangères de la Chambre des représentants.",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/le-pdg-de-nvidia-jensen-huang-participe-a-une-seance-de-questions-reponses-avec-les-medias-lors-d-un-1796203565_364c579895fa63a4c579895fa1e4c5v_.jpg",
    "rubric": "france-monde"
   }
  },
@@ -1243,7 +1339,16 @@
   "https://www.laprovence.com/article/sports/2240448176736315/rallye-vainqueur-en-italie-le-marseillais-florent-todeschini-se-rapproche-de-son-reve-international": "2026-12-02T08:49:51+00:00",
   "https://www.laprovence.com/article/culture-loisirs/2268510419396315/robin-renucci-directeur-de-la-criee-francois-morel-sait-tres-bien-jouer-l-idiot": "2026-12-02T08:49:50+00:00",
   "https://www.laprovence.com/article/region/15647762300979/claire-hedon-on-a-tous-interet-a-ce-que-les-droits-de-tout-le-monde-soient-defendus": "2026-12-02T08:49:49+00:00",
-  "https://www.laprovence.com/article/podcasts/1342500023360215/podcast-maison-empereur-plongez-dans-l-arriere-boutique-de-la-plus-vieille-quincaillerie-de-france-1-2": "2026-12-02T08:49:48+00:00"
+  "https://www.laprovence.com/article/podcasts/1342500023360215/podcast-maison-empereur-plongez-dans-l-arriere-boutique-de-la-plus-vieille-quincaillerie-de-france-1-2": "2026-12-02T08:49:48+00:00",
+  "https://www.laprovence.com/article/region/1785909763434814/les-salaries-de-la-blanchisserie-pamar-peuvent-retrouver-leur-emploi-a-marseille-au-terme-dune-lutte-historique": "2026-12-02T13:43:33+00:00",
+  "https://www.laprovence.com/article/societe/27112607698064/ils-comparent-le-chateau-a-la-bastille-le-proviseur-du-lycee-marseilleveyre-en-arret-epuise-par-lintrusion-des-eleves": "2026-12-02T13:43:32+00:00",
+  "https://www.laprovence.com/article/politique/10393421106585/travail-famille-patrie-martine-vassal-reconnait-une-connerie-lors-du-debat-des-municipales-a-marseille": "2026-12-02T13:43:31+00:00",
+  "https://www.laprovence.com/article/sports/50763060955275/championnats-du-monde-en-petit-bassin-la-marseillaise-beryl-gastaldello-en-finale-du-50m-papillon-et-demi-finale-du-100m-ce-mercredi": "2026-12-02T13:43:30+00:00",
+  "https://www.laprovence.com/article/economie/1681478291189614/marseille-la-cote-bleue-une-boucherie-devenue-pilier-de-convivialite-dans-son-quartier-de-bonneveine-8e": "2026-12-02T13:43:29+00:00",
+  "https://www.laprovence.com/article/societe/1591501918099114/marseille-amour-du-quartier-sequelles-du-17-octobre-et-contraste-social-le-portrait-de-belsunce-par-ceux-qui-y-vivent": "2026-12-02T13:43:28+00:00",
+  "https://www.laprovence.com/article/region/1356026276944815/illuminations-creche-et-animations-les-festivites-de-noel-lancees-au-parc-de-maison-blanche-a-marseille": "2026-12-02T13:43:27+00:00",
+  "https://www.laprovence.com/article/economie/31621813144342/soft-2026-la-region-sud-joue-son-money-time-pour-armer-ses-entreprises": "2026-12-02T13:43:26+00:00",
+  "https://www.laprovence.com/article/om/2319644116740515/om-decryptage-du-jeu-au-pied-de-jeffrey-de-lange-l-un-des-meilleurs-gardiens-de-ligue-1-dans-le-domaine": "2026-12-02T13:43:25+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/sports/82286815623214/il-y-a-une-atmosphere-speciale-ici-malpasse-fief-de-circonstance-de-l-us-endoume-en-coupe-de-france": {
@@ -1935,35 +2040,35 @@
   "https://www.laprovence.com/article/sports/2280994139610715/water-polo-ligue-des-champions-vainqueur-du-steaua-bucarest-le-cnm-se-qualifie-pour-le-top-8-europeen": {
    "url": "https://www.laprovence.com/article/sports/2280994139610715/water-polo-ligue-des-champions-vainqueur-du-steaua-bucarest-le-cnm-se-qualifie-pour-le-top-8-europeen",
    "title": "Water-polo - Ligue des Champions : vainqueur du Steaua Bucarest, le CNM se qualifie pour le Top 8 européen",
-   "desc": "",
+   "desc": "Les Marseillais ont validé leur billet pour le Top 8 européen, grâce à leur victoire ce mardi soir et au succès étriqué de Ferencvaros.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/dsf-1796161941_ef38736d3f0b6d348736d3f0bc7487v_.jpg",
    "rubric": "sports"
   },
   "https://www.laprovence.com/article/region/38224906899669/marseille-le-centre-social-des-caillols-un-lieu-de-vie-au-service-des-habitants": {
    "url": "https://www.laprovence.com/article/region/38224906899669/marseille-le-centre-social-des-caillols-un-lieu-de-vie-au-service-des-habitants",
    "title": "Marseille : le centre social des Caillols, un lieu de vie au service des habitants",
-   "desc": "",
+   "desc": "Situé au 40 chemin des Campanules, dans le 12e arrondissement de Marseille, le centre social des Caillols est une structure polyvalente qui remplit une mission clé : réduire les freins que rencontrent les habitants dans leur vie, quel que soit leur âge ou leur situation sociale.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/l-equipe-du-centre-social-des-caillols-1796149368_dd404f50990b6f1504f50990bf5504v_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/ecoplanete/73251453352189/video-des-ecoliers-marseillais-plantent-des-fleurs-et-des-arbustes-au-pied-de-la-cite-felix-pyat": {
    "url": "https://www.laprovence.com/article/ecoplanete/73251453352189/video-des-ecoliers-marseillais-plantent-des-fleurs-et-des-arbustes-au-pied-de-la-cite-felix-pyat",
    "title": "VIDÉO. Des écoliers marseillais plantent des fleurs et des arbustes au pied de la cité Félix Pyat",
-   "desc": "",
+   "desc": "Quelque mille écoliers ont participé ce mardi 1er décembre au matin dans sept parcs marseillais à l’opération \"24 heures pour planter\" qui s’inscrit dans le plan arbres de la mairie.",
    "img": "https://medialb.ultimedia.com/multi/s3kks/3pvqx8z-H.jpg",
    "rubric": "ecoplanete"
   },
   "https://www.laprovence.com/article/faits-divers-justice/1302588861430715/proces-en-appel-de-la-rue-daubagne-a-marseille-les-combats-perdus-d-arlette-fructus": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/1302588861430715/proces-en-appel-de-la-rue-daubagne-a-marseille-les-combats-perdus-d-arlette-fructus",
    "title": "Procès en appel de la rue d'Aubagne à Marseille : les combats perdus d’Arlette Fructus",
-   "desc": "",
+   "desc": "Entendue comme témoin, l’ancienne adjointe au logement de l’équipe Gaudin est revenue sur le refus de l’équipe municipale de prendre en compte les alertes et préconisations du rapport Nicol. Un entêtement politique aux conséquences dramatiques.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/3-jours-apres-l-effondrement-meurtrier-de-deux-immeubles-de-la-rue-d-aubagne-a-noailles-la-mairie-ti-1796151948_1d54b4a21f0b63164b4a21f0b1564bv_.jpg",
    "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/region/62950906313855/accident-a-marseille-important-bouchon-sur-la-l2-en-direction-de-la50": {
    "url": "https://www.laprovence.com/article/region/62950906313855/accident-a-marseille-important-bouchon-sur-la-l2-en-direction-de-la50",
    "title": "Accident à Marseille : important bouchon sur la L2 en direction de l'A50",
-   "desc": "",
+   "desc": "Un accident matériel est survenu ce mardi soir sur la rocade L2 à Marseille, au niveau de Saint-Joseph en direction de l'A50 vers Aubagne.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/illustration-bataillon-de-marins-pompiers-de-marseille-bmpm-casque-numeros-d-appel-secours-112-18-il-1796151840_69cdd42865fa65dcdd42865fa11dddv_.jpg",
    "rubric": "region"
   },
@@ -2117,30 +2222,93 @@
   "https://www.laprovence.com/article/sports/2240448176736315/rallye-vainqueur-en-italie-le-marseillais-florent-todeschini-se-rapproche-de-son-reve-international": {
    "url": "https://www.laprovence.com/article/sports/2240448176736315/rallye-vainqueur-en-italie-le-marseillais-florent-todeschini-se-rapproche-de-son-reve-international",
    "title": "Rallye : vainqueur en Italie, le Marseillais Florent Todeschini se rapproche de son rêve international",
-   "desc": "",
+   "desc": "Sollicité à la dernière minute, le vice-champion de France des rallyes sur terre a remporté dimanche le Rallye del Brunello. Une performance qui pourrait peser dans les discussions autour de son avenir.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/jusqu-ici-cantonne-aux-epreuves-hexagonales-florent-todeschini-espere-desormais-avoir-les-moyens-de-1796123185_aeb3967b8d0b692c3967b8d0b29c39v_.jpg",
    "rubric": "sports"
   },
   "https://www.laprovence.com/article/culture-loisirs/2268510419396315/robin-renucci-directeur-de-la-criee-francois-morel-sait-tres-bien-jouer-l-idiot": {
    "url": "https://www.laprovence.com/article/culture-loisirs/2268510419396315/robin-renucci-directeur-de-la-criee-francois-morel-sait-tres-bien-jouer-l-idiot",
    "title": "Robin Renucci, directeur de La Criée : \"François Morel sait très bien jouer l’idiot\"",
-   "desc": "",
+   "desc": "Robin Renucci met en scène \"L’École des femmes\", de Molière, avec François Morel dans le rôle d’Arnolphe, du 5 au 24 janvier 2027 au Théâtre national de Marseille. Créé aux Fêtes nocturnes de Grignan l’été dernier, le spectacle est un immense succès : il fêtera sa 100e représentation dans la cité phocéenne.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/robin-renucci-directeur-de-la-criee-theatre-national-de-marseille-1796195938_64efa41931696e8efa4193169ccefav_.jpg",
    "rubric": "culture-loisirs"
   },
   "https://www.laprovence.com/article/region/15647762300979/claire-hedon-on-a-tous-interet-a-ce-que-les-droits-de-tout-le-monde-soient-defendus": {
    "url": "https://www.laprovence.com/article/region/15647762300979/claire-hedon-on-a-tous-interet-a-ce-que-les-droits-de-tout-le-monde-soient-defendus",
    "title": "Claire Hédon : \"On a tous intérêt à ce que les droits de tout le monde soient défendus\"",
-   "desc": "",
+   "desc": "L’ancienne Défenseuse des droits sera ce 4 décembre à Marseille pour une conférence baptisée \"La République des droits\" comme son livre paru aux éditions du Seuil en février. Elle est invitée par la Cimade, dans le cadre du festival Migrant’scène.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/claire-hedon-defenseure-des-droits-acheve-son-mandat-de-six-ans-1796192321_352919aec74a6792919aec74a3d291v_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/podcasts/1342500023360215/podcast-maison-empereur-plongez-dans-l-arriere-boutique-de-la-plus-vieille-quincaillerie-de-france-1-2": {
    "url": "https://www.laprovence.com/article/podcasts/1342500023360215/podcast-maison-empereur-plongez-dans-l-arriere-boutique-de-la-plus-vieille-quincaillerie-de-france-1-2",
    "title": "PODCAST. Maison Empereur : plongez dans l’arrière-boutique de la plus vieille quincaillerie de France (1/2)",
-   "desc": "",
+   "desc": "\"CENTAURES\". Deux frères qui se font concurrence, une cave transformée en refuge ou encore un ancien salon de bal caché au-dessus des rayons… Dans ce podcast, plongez dans la riche histoire de Maison Empereur, en partenariat avec la CCI Aix-Marseille-Provence.",
    "img": "https://medialb.ultimedia.com/multi/sq0mz/3sxu58u-H.jpg",
    "rubric": "podcasts"
+  },
+  "https://www.laprovence.com/article/region/1785909763434814/les-salaries-de-la-blanchisserie-pamar-peuvent-retrouver-leur-emploi-a-marseille-au-terme-dune-lutte-historique": {
+   "url": "https://www.laprovence.com/article/region/1785909763434814/les-salaries-de-la-blanchisserie-pamar-peuvent-retrouver-leur-emploi-a-marseille-au-terme-dune-lutte-historique",
+   "title": "Les salariés de la blanchisserie Pamar peuvent retrouver leur emploi à Marseille au terme d'une \"lutte historique\"",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/salaries-de-pamar-le-vendredi-27-novembre-2027-1796217746_f2c17df1b90b637c17df1b90b4bc17v_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/societe/27112607698064/ils-comparent-le-chateau-a-la-bastille-le-proviseur-du-lycee-marseilleveyre-en-arret-epuise-par-lintrusion-des-eleves": {
+   "url": "https://www.laprovence.com/article/societe/27112607698064/ils-comparent-le-chateau-a-la-bastille-le-proviseur-du-lycee-marseilleveyre-en-arret-epuise-par-lintrusion-des-eleves",
+   "title": "“Ils comparent le château à la Bastille” : le proviseur du lycée Marseilleveyre en arrêt après une nouvelle intrusion",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/retour-des-blocus-lyceens-ici-le-lycee-marseilleveyre-retour-des-blocus-lyceens-021126dri02-1796210154_f587c97cc8ea6e987c97cc8eaad87cv_.jpg",
+   "rubric": "societe"
+  },
+  "https://www.laprovence.com/article/politique/10393421106585/travail-famille-patrie-martine-vassal-reconnait-une-connerie-lors-du-debat-des-municipales-a-marseille": {
+   "url": "https://www.laprovence.com/article/politique/10393421106585/travail-famille-patrie-martine-vassal-reconnait-une-connerie-lors-du-debat-des-municipales-a-marseille",
+   "title": "\"Travail, famille, patrie\" : Martine Vassal reconnaît une \"connerie\" lors du débat des municipales à Marseille",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/martine-vassal-a-reconnu-une-connerie-en-citant-la-devise-petainiste-lors-du-debat-des-municipales-o-1796208483_a2bd4d5aef0b6a6bd4d5aef0b8abd4v_.jpg",
+   "rubric": "politique"
+  },
+  "https://www.laprovence.com/article/sports/50763060955275/championnats-du-monde-en-petit-bassin-la-marseillaise-beryl-gastaldello-en-finale-du-50m-papillon-et-demi-finale-du-100m-ce-mercredi": {
+   "url": "https://www.laprovence.com/article/sports/50763060955275/championnats-du-monde-en-petit-bassin-la-marseillaise-beryl-gastaldello-en-finale-du-50m-papillon-et-demi-finale-du-100m-ce-mercredi",
+   "title": "Championnats du monde en petit bassin : la Marseillaise Béryl Gastaldello en finale du 50m papillon et demi-finale du 100m ce mercredi",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/la-francaise-beryl-gastaldello-lors-des-series-du-100-m-nage-libre-feminin-dans-le-cadre-des-champio-1796207951_5fa860e4ff0b673b860e4ff0b0dd86v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/economie/1681478291189614/marseille-la-cote-bleue-une-boucherie-devenue-pilier-de-convivialite-dans-son-quartier-de-bonneveine-8e": {
+   "url": "https://www.laprovence.com/article/economie/1681478291189614/marseille-la-cote-bleue-une-boucherie-devenue-pilier-de-convivialite-dans-son-quartier-de-bonneveine-8e",
+   "title": "Marseille : La Côte bleue, une boucherie devenue pilier de convivialité dans son quartier de Bonneveine (8e)",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/a-gauche-christophe-son-salarie-et-a-droite-alexandre-besozzi-photo-1-1796207303_f4f82e3b7cfa649f82e3b7cfa4df82v_.jpg",
+   "rubric": "economie"
+  },
+  "https://www.laprovence.com/article/societe/1591501918099114/marseille-amour-du-quartier-sequelles-du-17-octobre-et-contraste-social-le-portrait-de-belsunce-par-ceux-qui-y-vivent": {
+   "url": "https://www.laprovence.com/article/societe/1591501918099114/marseille-amour-du-quartier-sequelles-du-17-octobre-et-contraste-social-le-portrait-de-belsunce-par-ceux-qui-y-vivent",
+   "title": "Marseille : amour du quartier, séquelles du 17 octobre et contraste social… le portrait de Belsunce par ceux qui y vivent",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/les-habitants-de-belsunce-aiment-leur-quartier-et-esperent-pouvoir-participer-a-son-amelioration-en-1796198305_a38b5cfcfe0b6188b5cfcfe0b1c8b5v_.jpg",
+   "rubric": "societe"
+  },
+  "https://www.laprovence.com/article/region/1356026276944815/illuminations-creche-et-animations-les-festivites-de-noel-lancees-au-parc-de-maison-blanche-a-marseille": {
+   "url": "https://www.laprovence.com/article/region/1356026276944815/illuminations-creche-et-animations-les-festivites-de-noel-lancees-au-parc-de-maison-blanche-a-marseille",
+   "title": "Illuminations, crèche et animations : les festivités de Noël lancées au parc de Maison Blanche, à Marseille",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/parmi-les-animations-prevues-pour-lancer-la-periode-des-fetes-dans-les-9e-et-10e-arrondissements-de-1796205385_d8b70c37ef0b6dcb70c37ef0b90c70v_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/economie/31621813144342/soft-2026-la-region-sud-joue-son-money-time-pour-armer-ses-entreprises": {
+   "url": "https://www.laprovence.com/article/economie/31621813144342/soft-2026-la-region-sud-joue-son-money-time-pour-armer-ses-entreprises",
+   "title": "SOFT 2026 : la Région Sud joue son \"money time\" pour armer ses entreprises",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/x-1796205351_39660f28fe0b62e660f28fe0b62760v_.jpg",
+   "rubric": "economie"
+  },
+  "https://www.laprovence.com/article/om/2319644116740515/om-decryptage-du-jeu-au-pied-de-jeffrey-de-lange-l-un-des-meilleurs-gardiens-de-ligue-1-dans-le-domaine": {
+   "url": "https://www.laprovence.com/article/om/2319644116740515/om-decryptage-du-jeu-au-pied-de-jeffrey-de-lange-l-un-des-meilleurs-gardiens-de-ligue-1-dans-le-domaine",
+   "title": "OM : décryptage du jeu au pied de Jeffrey De Lange, l’un des \"meilleurs gardiens de Ligue 1\" dans le domaine",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/football-championnat-de-france-12e-journee-match-aj-auxerre-olympique-de-marseille-om-au-stade-de-la-1796202381_5a35483fce0b6ae35483fce0b82454v_.jpg",
+   "rubric": "om"
   }
  }
 }
