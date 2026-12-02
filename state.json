@@ -135,7 +135,10 @@
   "https://www.laprovence.com/article/france-monde/1340199846382614/presidentielle-les-dilemmes-de-gabriel-attal": "2026-12-02T06:03:46+00:00",
   "https://www.laprovence.com/article/france-monde/1321569157790515/lacteur-britannique-michael-caine-geant-du-cinema-est-mort-a-93-ans": "2026-12-02T06:03:45+00:00",
   "https://www.laprovence.com/article/france-monde/2289377477376615/retour-a-lelysee-macron-ne-dit-pas-non-sans-savoir-sil-sera-la-bonne-personne-au-bon-moment": "2026-12-02T06:03:44+00:00",
-  "https://www.laprovence.com/article/france-monde/1320164166591815/epr-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs": "2026-12-02T06:03:43+00:00"
+  "https://www.laprovence.com/article/france-monde/1320164166591815/epr-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs": "2026-12-02T06:03:43+00:00",
+  "https://www.laprovence.com/article/france-monde/32947896173013/warren-buffett-meurt-a-96-ans-le-monde-de-la-finance-en-deuil": "2026-12-02T08:49:51+00:00",
+  "https://www.laprovence.com/article/france-monde/1578459710808214/guerre-en-ukraine-852-drones-abattus-3-morts-la-russie-sous-une-vague-d-attaques": "2026-12-02T08:49:50+00:00",
+  "https://www.laprovence.com/article/france-monde/12125063937877/intrusion-de-francais-sur-un-site-archeologique-au-chili-tolle-possibles-degats-on-rembobine-l-affaire": "2026-12-02T08:49:49+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/16420789894179/albanie-nouvelle-manifestation-et-affrontements-a-tirana": {
@@ -855,7 +858,7 @@
   "https://www.laprovence.com/article/france-monde/1318960731121415/un-premier-sondage-donne-lisnard-au-second-tour-de-la-presidentielle": {
    "url": "https://www.laprovence.com/article/france-monde/1318960731121415/un-premier-sondage-donne-lisnard-au-second-tour-de-la-presidentielle",
    "title": "Un premier sondage donne Lisnard au second tour de la présidentielle",
-   "desc": "",
+   "desc": "Un sondage publié mardi soir donne pour la première fois le candidat libéral David Lisnard au second tour de l'élection présidentielle, s'il était le seul prétendant à l'Élysée de la droite et du centre",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/313b77bea017746f015f09cf98c3c4e3d7c55fb3.jpg",
    "rubric": "france-monde"
   },
@@ -1079,15 +1082,36 @@
   "https://www.laprovence.com/article/france-monde/2289377477376615/retour-a-lelysee-macron-ne-dit-pas-non-sans-savoir-sil-sera-la-bonne-personne-au-bon-moment": {
    "url": "https://www.laprovence.com/article/france-monde/2289377477376615/retour-a-lelysee-macron-ne-dit-pas-non-sans-savoir-sil-sera-la-bonne-personne-au-bon-moment",
    "title": "Retour à l'Élysée : Macron ne dit pas non, sans savoir s'il sera \"la bonne personne au bon moment\"",
-   "desc": "",
+   "desc": "Emmanuel Macron, qui achèvera en mai son second mandat, n'a pas fermé dans une interview diffusée mardi la porte à une nouvelle candidature à l'Élysée lorsqu'il le pourra, disant toutefois ne pas savoir encore s'il sera \"la bonne personne au bon moment\"",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/18cb6f02a1f1ce85f109e40b37c9ded13bd872f6.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1320164166591815/epr-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs": {
    "url": "https://www.laprovence.com/article/france-monde/1320164166591815/epr-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs",
    "title": "EPR : Macron va annoncer \"dans quelques jours\" huit nouveaux réacteurs",
-   "desc": "",
+   "desc": "Emmanuel Macron a affirmé mardi qu'il annoncerait \"dans quelques jours\" huit nouveaux grands réacteurs nucléaires, après les six annoncés en 2022, avec l'espoir de faire de l'électricité nucléaire l'un des \"atouts\" de la France dans la course à l'IA",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2cc3e16d2d9f328f86938db51521b44725efc054.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/32947896173013/warren-buffett-meurt-a-96-ans-le-monde-de-la-finance-en-deuil": {
+   "url": "https://www.laprovence.com/article/france-monde/32947896173013/warren-buffett-meurt-a-96-ans-le-monde-de-la-finance-en-deuil",
+   "title": "Warren Buffett meurt à 96 ans, le monde de la finance en deuil",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/999953abf2a74895c3a237268fc6d11ba12634a2.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1578459710808214/guerre-en-ukraine-852-drones-abattus-3-morts-la-russie-sous-une-vague-d-attaques": {
+   "url": "https://www.laprovence.com/article/france-monde/1578459710808214/guerre-en-ukraine-852-drones-abattus-3-morts-la-russie-sous-une-vague-d-attaques",
+   "title": "Guerre en Ukraine : 852 drones abattus, 3 morts, la Russie sous une vague d’attaques",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/an-employee-of-the-ukrainian-skyfall-company-demonstrates-possibilities-of-a-stargate-aerial-evacuat-1796200626_cf9dc8181afa615adc8181afa49adcv_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/12125063937877/intrusion-de-francais-sur-un-site-archeologique-au-chili-tolle-possibles-degats-on-rembobine-l-affaire": {
+   "url": "https://www.laprovence.com/article/france-monde/12125063937877/intrusion-de-francais-sur-un-site-archeologique-au-chili-tolle-possibles-degats-on-rembobine-l-affaire",
+   "title": "Intrusion de Français sur un site archéologique au Chili : tollé, possibles dégâts… on rembobine l’affaire",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/c-investigations-police-of-chile-handout-epa-maxppp-epa07276341-an-undated-handout-picture-made-avai-1796194982_64d5cc845c0b648d5cc845c0b1cd5cv_.jpg",
    "rubric": "france-monde"
   }
  },
@@ -1215,7 +1239,11 @@
   "https://www.laprovence.com/article/sports/28904214398421/le-reve-cest-detre-champion-olympique-un-jour-ambitionne-sauveur-cristofini-le-nouveau-phenomene-marseillais-de-la-natation": "2026-12-01T23:50:16+00:00",
   "https://www.laprovence.com/article/ecoplanete/16363148256169/on-peut-reapprendre-a-vivre-avec-la-nature-assure-le-directeur-general-de-l-office-francais-de-la-biodiversite": "2026-12-01T23:50:15+00:00",
   "https://www.laprovence.com/article/societe/5376686635333/violences-urbaines-comment-obtenir-laide-financiere-de-letat-en-soutien-aux-entreprises-et-commerces-les-plus-touches": "2026-12-01T23:50:14+00:00",
-  "https://www.laprovence.com/article/region/125864345780915/water-polo-ligue-des-champions-petar-tesanovic-la-valeur-sure-du-cn-marseille": "2026-12-01T23:50:13+00:00"
+  "https://www.laprovence.com/article/region/125864345780915/water-polo-ligue-des-champions-petar-tesanovic-la-valeur-sure-du-cn-marseille": "2026-12-01T23:50:13+00:00",
+  "https://www.laprovence.com/article/sports/2240448176736315/rallye-vainqueur-en-italie-le-marseillais-florent-todeschini-se-rapproche-de-son-reve-international": "2026-12-02T08:49:51+00:00",
+  "https://www.laprovence.com/article/culture-loisirs/2268510419396315/robin-renucci-directeur-de-la-criee-francois-morel-sait-tres-bien-jouer-l-idiot": "2026-12-02T08:49:50+00:00",
+  "https://www.laprovence.com/article/region/15647762300979/claire-hedon-on-a-tous-interet-a-ce-que-les-droits-de-tout-le-monde-soient-defendus": "2026-12-02T08:49:49+00:00",
+  "https://www.laprovence.com/article/podcasts/1342500023360215/podcast-maison-empereur-plongez-dans-l-arriere-boutique-de-la-plus-vieille-quincaillerie-de-france-1-2": "2026-12-02T08:49:48+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/sports/82286815623214/il-y-a-une-atmosphere-speciale-ici-malpasse-fief-de-circonstance-de-l-us-endoume-en-coupe-de-france": {
@@ -1942,28 +1970,28 @@
   "https://www.laprovence.com/article/economie/37591474452485/a-marseille-le-futur-data-center-mrs5-mise-sur-le-vert-et-lemploi-local": {
    "url": "https://www.laprovence.com/article/economie/37591474452485/a-marseille-le-futur-data-center-mrs5-mise-sur-le-vert-et-lemploi-local",
    "title": "VIDÉO. À Marseille, le futur data center MRS5 mise sur le vert et l'emploi local",
-   "desc": "",
+   "desc": "Alors que Marseille s’affirme comme le 6e hub Internet de la planète, Digital Realty achève sur le port le chantier de son cinquième site phocéen. Entre électricité renouvelable, refroidissement par eau issue des mines de Gardanne, reconversion d’une friche industrielle et 200 emplois dédiés annoncés pour la livraison au printemps 2027, le groupe veut concilier essor numérique et ancrage territorial.",
    "img": "https://medialb.ultimedia.com/multi/s3kku/3pvquqr-H.jpg",
    "rubric": "economie"
   },
   "https://www.laprovence.com/article/region/1114585199840714/marseille-a-la-friche-la-belle-de-mai-don-juan-comme-une-farce-cruelle": {
    "url": "https://www.laprovence.com/article/region/1114585199840714/marseille-a-la-friche-la-belle-de-mai-don-juan-comme-une-farce-cruelle",
    "title": "Marseille : à la Friche la Belle-de-Mai, \"Don Juan\" comme une farce cruelle",
-   "desc": "",
+   "desc": "L’Agence de voyages imaginaires présente son\" Don Juan\" à La Friche jusqu’au 4 décembre. Le classique de Molière est remastérisé par Philippe Car et Valérie Bournet.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/don-juan-agence-de-voyages-imaginaires-avec-valerie-bournet-1796150612_f2f91bf3ae0b617f91bf3ae0b0bf91v_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/societe/5427679486137414/il-faut-avoir-une-veste-dans-lappartement-des-residents-a-la-soude-a-marseille-alertent-sur-des-soucis-de-chauffage": {
    "url": "https://www.laprovence.com/article/societe/5427679486137414/il-faut-avoir-une-veste-dans-lappartement-des-residents-a-la-soude-a-marseille-alertent-sur-des-soucis-de-chauffage",
    "title": "\"Il faut avoir une veste dans l'appartement\" : des résidents à La Soude à Marseille alertent sur des soucis de chauffage",
-   "desc": "",
+   "desc": "Depuis début novembre, de nombreux habitants du quartier de La Soude dénoncent une situation \"intenable\" liée à des logements \"trop peu chauffés\". Le principal bailleur, 13 Habitat, est largement pointé du doigt.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/hlm-la-soude-1796143208_d5a7db7a990b6fba7db7a990bbdc7dv_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/region/2263643467781115/des-conditions-devenues-intenables-pourquoi-les-vtc-ont-organise-une-operation-escargot-a-marseille": {
    "url": "https://www.laprovence.com/article/region/2263643467781115/des-conditions-devenues-intenables-pourquoi-les-vtc-ont-organise-une-operation-escargot-a-marseille",
    "title": "\"Des conditions devenues intenables\" : pourquoi les VTC ont organisé une opération escargot à Marseille",
-   "desc": "",
+   "desc": "Une centaine de chauffeurs ont mené une opération escargot, ce mardi 1er décembre, entre les Terrasses du port et la mairie de Marseille. Ils demandent de \"revoir les commissions\" imposées par les plateformes, notamment Uber et Bolt, qui ne permettent plus de \"payer leur charge et de vivre de son travail\".",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/manif-vtc-quai-du-lazaret-terrasses-du-port-puis-une-operation-escargot-en-passant-par-la-gare-st-ch-1796146379_06adcad0de0b6f9adcad0de0bbdadcv_.jpg",
    "rubric": "region"
   },
@@ -2019,7 +2047,7 @@
   "https://www.laprovence.com/article/economie/1287563371666315/donnees-sensibles-et-cybersecurite-comment-free-pro-decroche-la-certification-cloud-la-plus-stricte-de-letat": {
    "url": "https://www.laprovence.com/article/economie/1287563371666315/donnees-sensibles-et-cybersecurite-comment-free-pro-decroche-la-certification-cloud-la-plus-stricte-de-letat",
    "title": "Données sensibles et cybersécurité : comment Free Pro décroche la certification cloud la plus stricte de l'État",
-   "desc": "À l'issue d'un chantier de plus de deux ans, l'opérateur B2B dirigé par Guillaume de la Vallade obtient la qualification SecNumCloud (dans sa version 3.2) délivrée par l'ANSSI pour son offre d'infrastructure cloud. Un sésame de sécurité et de souveraineté qui ouvre à l'entreprise, ancrée à Marseille, les portes d'un cercle très fermé.",
+   "desc": "À l'issue d'un chantier de plus de deux ans, l'opérateur B2B dirigé par Guillaume de Lavallade obtient la qualification SecNumCloud (dans sa version 3.2) délivrée par l'ANSSI pour son offre d'infrastructure cloud. Un sésame de sécurité et de souveraineté qui ouvre à l'entreprise, ancrée à Marseille, les portes d'un cercle très fermé.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/le-directeur-general-de-free-pro-guillaume-de-lavallade-est-fier-de-la-certification-obtenue-par-le-1796136922_c99e18349d0b6dd9e18349d0bd1ae1v_.jpg",
    "rubric": "economie"
   },
@@ -2085,6 +2113,34 @@
    "desc": "Leader naturel et très efficace dans sa cage, le Monténégrin est depuis trois ans l'un des piliers de l'effectif marseillais.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/gdsf-1796108003_6142f6ec6d0b68542f6ec6d0b5942fv_.jpg",
    "rubric": "region"
+  },
+  "https://www.laprovence.com/article/sports/2240448176736315/rallye-vainqueur-en-italie-le-marseillais-florent-todeschini-se-rapproche-de-son-reve-international": {
+   "url": "https://www.laprovence.com/article/sports/2240448176736315/rallye-vainqueur-en-italie-le-marseillais-florent-todeschini-se-rapproche-de-son-reve-international",
+   "title": "Rallye : vainqueur en Italie, le Marseillais Florent Todeschini se rapproche de son rêve international",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/01/jusqu-ici-cantonne-aux-epreuves-hexagonales-florent-todeschini-espere-desormais-avoir-les-moyens-de-1796123185_aeb3967b8d0b692c3967b8d0b29c39v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/culture-loisirs/2268510419396315/robin-renucci-directeur-de-la-criee-francois-morel-sait-tres-bien-jouer-l-idiot": {
+   "url": "https://www.laprovence.com/article/culture-loisirs/2268510419396315/robin-renucci-directeur-de-la-criee-francois-morel-sait-tres-bien-jouer-l-idiot",
+   "title": "Robin Renucci, directeur de La Criée : \"François Morel sait très bien jouer l’idiot\"",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/robin-renucci-directeur-de-la-criee-theatre-national-de-marseille-1796195938_64efa41931696e8efa4193169ccefav_.jpg",
+   "rubric": "culture-loisirs"
+  },
+  "https://www.laprovence.com/article/region/15647762300979/claire-hedon-on-a-tous-interet-a-ce-que-les-droits-de-tout-le-monde-soient-defendus": {
+   "url": "https://www.laprovence.com/article/region/15647762300979/claire-hedon-on-a-tous-interet-a-ce-que-les-droits-de-tout-le-monde-soient-defendus",
+   "title": "Claire Hédon : \"On a tous intérêt à ce que les droits de tout le monde soient défendus\"",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/claire-hedon-defenseure-des-droits-acheve-son-mandat-de-six-ans-1796192321_352919aec74a6792919aec74a3d291v_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/podcasts/1342500023360215/podcast-maison-empereur-plongez-dans-l-arriere-boutique-de-la-plus-vieille-quincaillerie-de-france-1-2": {
+   "url": "https://www.laprovence.com/article/podcasts/1342500023360215/podcast-maison-empereur-plongez-dans-l-arriere-boutique-de-la-plus-vieille-quincaillerie-de-france-1-2",
+   "title": "PODCAST. Maison Empereur : plongez dans l’arrière-boutique de la plus vieille quincaillerie de France (1/2)",
+   "desc": "",
+   "img": "https://medialb.ultimedia.com/multi/sq0mz/3sxu58u-H.jpg",
+   "rubric": "podcasts"
   }
  }
 }
