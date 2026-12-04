@@ -2,8 +2,6 @@
  "france-monde": {
   "https://www.laprovence.com/article/societe/3722139221998114/profanation-dun-site-archeologique-au-chili-a-limage-du-geant-de-tarapaca-quest-ce-quun-geoglyphe": "2026-11-29T19:09:32+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/10985224741844/quatorze-sportifs-francais-arretes-au-chili-pour-etre-entres-illegalement-sur-la-colline-sacree-du-geant-de-tarapaca": "2026-11-29T19:09:31+00:00",
-  "https://www.laprovence.com/article/france-monde/208454394639715/israel-la-peine-de-mort-va-etre-demandee-contre-un-palestinien-accuse-davoir-tue-un-colon-franco-israelien": "2026-11-29T19:09:30+00:00",
-  "https://www.laprovence.com/article/france-monde/2082696785052815/birmanie-une-cinquantaine-de-morts-apres-des-frappes-aeriennes": "2026-11-29T19:09:29+00:00",
   "https://www.laprovence.com/article/france-monde/1136817127325615/legislatives-anticipees-en-espagne-la-droite-en-tete-en-passe-dobtenir-la-majorite-absolue-avec-lextreme-droite": "2026-11-29T22:36:00+00:00",
   "https://www.laprovence.com/article/france-monde/23500293635235/incident-pour-un-airbus-320-de-lufthansa-a-roissy-lappareil-senlise-dans-lherbe-lors-dune-manoeuvre-aucun-blesse": "2026-11-29T22:35:59+00:00",
   "https://www.laprovence.com/article/france-monde/2097539471764115/championnat-des-nations-les-bleus-terrassent-les-boks-apres-un-final-de-folie": "2026-11-29T22:35:58+00:00",
@@ -199,7 +197,9 @@
   "https://www.laprovence.com/article/france-monde/2501502118615215/attentat-raciste-hommage-national-rendu-aux-victimes-outrees-par-la-presence-du-rn": "2026-12-04T19:40:56+00:00",
   "https://www.laprovence.com/article/france-monde/109439766006614/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-classee-sans-suite": "2026-12-04T19:40:55+00:00",
   "https://www.laprovence.com/article/france-monde/1084072162668214/inondation-au-nepal-des-familles-des-victimes-etrangeres-en-quete-de-reponses": "2026-12-04T19:40:54+00:00",
-  "https://www.laprovence.com/article/france-monde/2497743704617615/enquete-sur-les-campagnes-electorales-du-rn-frederic-chatillon-et-axel-loustau-presentes-a-la-justice": "2026-12-04T19:40:53+00:00"
+  "https://www.laprovence.com/article/france-monde/2497743704617615/enquete-sur-les-campagnes-electorales-du-rn-frederic-chatillon-et-axel-loustau-presentes-a-la-justice": "2026-12-04T19:40:53+00:00",
+  "https://www.laprovence.com/article/france-monde/26525037632815/claquettes-hermes-et-rolls-royce-les-biens-des-criminels-vendus-aux-encheres-au-palais-de-justice-de-paris": "2026-12-04T23:04:21+00:00",
+  "https://www.laprovence.com/article/france-monde/58319856569818/perils-climatiques-ia-et-pac-man-a-la-fete-des-lumieres-a-lyon": "2026-12-04T23:04:20+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/societe/3722139221998114/profanation-dun-site-archeologique-au-chili-a-limage-du-geant-de-tarapaca-quest-ce-quun-geoglyphe": {
@@ -215,20 +215,6 @@
    "desc": "Quatorze sportifs français ont été arrêtés au Chili pour la profanation de la colline sacrée du Géant de Tarapaca, un géoglyphe de plus de 600 ans situé dans le désert d'Atacama, au nord du pays, a annoncé ce dimanche 29 novembre 2026 la police locale.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/29/c-investigations-police-of-chile-handout-epa-maxppp-epa07276341-an-undated-handout-picture-made-avai-1795970232_64d5cc845c0b648d5cc845c0b1cd5cv_.jpg",
    "rubric": "faits-divers-justice"
-  },
-  "https://www.laprovence.com/article/france-monde/208454394639715/israel-la-peine-de-mort-va-etre-demandee-contre-un-palestinien-accuse-davoir-tue-un-colon-franco-israelien": {
-   "url": "https://www.laprovence.com/article/france-monde/208454394639715/israel-la-peine-de-mort-va-etre-demandee-contre-un-palestinien-accuse-davoir-tue-un-colon-franco-israelien",
-   "title": "Israël : la peine de mort va être demandée contre un Palestinien accusé d'avoir tué un colon franco-israélien",
-   "desc": "Les autorités israéliennes ont annoncé ce dimanche 29 novembre 2026 qu'elles allaient demander la peine de mort pour un Palestinien accusé d'avoir tué un colon franco-israélien, une première depuis l'entrée en vigueur d'une loi décriée permettant une telle mesure.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/29/un-assaillant-a-ete-abattu-par-la-police-a-israel-1795967281_660d022891ea66a0d022891ea2e0d0v_.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/2082696785052815/birmanie-une-cinquantaine-de-morts-apres-des-frappes-aeriennes": {
-   "url": "https://www.laprovence.com/article/france-monde/2082696785052815/birmanie-une-cinquantaine-de-morts-apres-des-frappes-aeriennes",
-   "title": "Birmanie : une cinquantaine de morts après des frappes aériennes",
-   "desc": "Des frappes aériennes en Birmanie, lors d'un mariage et dans un marché notamment, ont fait une cinquantaine de morts ce week-end, ont indiqué des témoins dimanche",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/c52cd11b0a7c80fe95b9f54d29f7f7c2b55c94da.jpg",
-   "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1136817127325615/legislatives-anticipees-en-espagne-la-droite-en-tete-en-passe-dobtenir-la-majorite-absolue-avec-lextreme-droite": {
    "url": "https://www.laprovence.com/article/france-monde/1136817127325615/legislatives-anticipees-en-espagne-la-droite-en-tete-en-passe-dobtenir-la-majorite-absolue-avec-lextreme-droite",
@@ -1324,7 +1310,7 @@
   },
   "https://www.laprovence.com/article/france-monde/2530216123945115/john-bolton-ex-conseiller-de-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison": {
    "url": "https://www.laprovence.com/article/france-monde/2530216123945115/john-bolton-ex-conseiller-de-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison",
-   "title": "John Bolton, ex-conseiller de Trump devenu son adversaire, condamné à six mois de prison",
+   "title": "John Bolton, ex-conseiller de Trump devenu son opposant, condamné à six mois de prison ferme",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/Part-GTY-2308293927-1-1-0.jpg",
    "rubric": "france-monde"
@@ -1352,7 +1338,7 @@
   },
   "https://www.laprovence.com/article/france-monde/2528793487912515/le-militant-suedois-andreas-malm-expulse-vers-stockholm": {
    "url": "https://www.laprovence.com/article/france-monde/2528793487912515/le-militant-suedois-andreas-malm-expulse-vers-stockholm",
-   "title": "Le militant suédois Andreas Malm expulsé vers Stockholm",
+   "title": "Le militant suédois Andreas Malm expulsé de France vers Stockholm",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/Part-GTY-1422672944-1-1-1.jpg",
    "rubric": "france-monde"
@@ -1373,16 +1359,16 @@
   },
   "https://www.laprovence.com/article/france-monde/1340918590518114/cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-a-lindependance-du-peuple": {
    "url": "https://www.laprovence.com/article/france-monde/1340918590518114/cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-a-lindependance-du-peuple",
-   "title": "Cuba : un avion lance sur La Havane des tracts appelant à \"l'indépendance du peuple\"",
-   "desc": "",
+   "title": "Cuba : un avion \"peace and love\" lance sur La Havane des tracts appelant à des \"élections\"",
+   "desc": "Un petit avion avec un cœur et un symbole \"peace and love\" dessinés sur les ailes a survolé La Havane vendredi et lancé des tracts appelant à des \"élections transparentes\" à Cuba, un acte qualifié de \"provocation\" par le président Miguel Diaz-Canel",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/1bc8329d223559592e252054c27d1189e4bd2d92.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/3667361098283/on-ne-toubliera-pas-a-paris-marche-en-hommage-a-pengo-bossio-wangi-tue-dans-lattentat-raciste-de-trappes": {
    "url": "https://www.laprovence.com/article/france-monde/3667361098283/on-ne-toubliera-pas-a-paris-marche-en-hommage-a-pengo-bossio-wangi-tue-dans-lattentat-raciste-de-trappes",
    "title": "\"On ne t'oubliera pas\" : à Paris, marche en hommage à Pengo Bossio Wangi, tué dans l'attentat raciste de Trappes",
-   "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d7bf6a426668921c864f84ce7e69ac42c53f3560.jpg",
+   "desc": "Le ciel est gris, les yeux sont embués de larmes et les voix brisées par l'émotion : un millier de personnes ont marché vendredi \"contre le racisme\" et en hommage à Pengo Bossio Wangi, tué dans l'attentat raciste de Trappes le 23 octobre",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/789eb042682695b55d5cb3bf33ea4cef5870adab.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/46797467155458/proces-duterte-a-la-cpi-bilan-de-la-premiere-semaine": {
@@ -1424,7 +1410,7 @@
    "url": "https://www.laprovence.com/article/france-monde/37792069242875/au-liban-de-nouvelles-manifestations-du-hezbollah-marquees-par-des-echauffourees",
    "title": "Au Liban, de nouvelles manifestations du Hezbollah marquées par des échauffourées",
    "desc": "Des manifestations du Hezbollah à Beyrouth ont donné lieu vendredi à des échauffourées avec les forces gouvernementales, le mouvement pro-iranien se disant déterminé à poursuivre sa mobilisation face aux pressions répétées des autorités",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/b36fcdfae310a1034981040349355d25e48d5b46.jpg",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9aa657d7bb2f1ef85506ca5146d24fb7f70961e7.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/35672852092482/la-france-favorable-au-systeme-de-conduite-assistee-de-tesla-en-europe": {
@@ -1527,8 +1513,8 @@
   },
   "https://www.laprovence.com/article/france-monde/25646893560436/ukraine-moscou-met-en-doute-un-dialogue-avec-les-europeens-en-pleines-tensions-avec-paris-et-londres": {
    "url": "https://www.laprovence.com/article/france-monde/25646893560436/ukraine-moscou-met-en-doute-un-dialogue-avec-les-europeens-en-pleines-tensions-avec-paris-et-londres",
-   "title": "Ukraine : Moscou met en doute un dialogue avec les Européens, en pleines tensions avec Paris et Londres",
-   "desc": "Le Kremlin a jugé vendredi \"problématique\" une éventuelle participation européenne aux pourparlers sur le conflit en Ukraine, après la publication d'une transcription présentée comme étant celle d'un échange entre les dirigeants français et britannique, un \"faux\" selon Londres et Paris",
+   "title": "\"Fausse\" conversation Macron-Burnham : Paris et Londres dénoncent une \"manœuvre\" de Moscou",
+   "desc": "La France et le Royaume-Uni ont dénoncé vendredi une \"manœuvre\" du Kremlin contre les \"efforts de paix\" sur l'Ukraine après la convocation de leurs ambassadeurs à Moscou sur la base d'une \"grossière tentative de désinformation\"",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/892bc0aaa99e230829d8748478b12fbe9e4a782a.jpg",
    "rubric": "france-monde"
   },
@@ -1601,6 +1587,20 @@
    "desc": "Frédéric Chatillon et Axel Loustau, figures emblématiques de l'ex-GUD et anciens proches de Marine Le Pen, sont présentés vendredi à la justice, soupçonnés de surfacturations dans de récentes campagnes du Rassemblement national, a appris l'AFP de source proche du dossier",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ba8ad817c77b6654830bc7d20cb966bcf82bd666.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/26525037632815/claquettes-hermes-et-rolls-royce-les-biens-des-criminels-vendus-aux-encheres-au-palais-de-justice-de-paris": {
+   "url": "https://www.laprovence.com/article/france-monde/26525037632815/claquettes-hermes-et-rolls-royce-les-biens-des-criminels-vendus-aux-encheres-au-palais-de-justice-de-paris",
+   "title": "Claquettes Hermès et Rolls-Royce : les biens des criminels vendus aux enchères au palais de justice de Paris",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/12e6b0b7e5bd918c4d73c0c37793a0b043b5457d.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/58319856569818/perils-climatiques-ia-et-pac-man-a-la-fete-des-lumieres-a-lyon": {
+   "url": "https://www.laprovence.com/article/france-monde/58319856569818/perils-climatiques-ia-et-pac-man-a-la-fete-des-lumieres-a-lyon",
+   "title": "Périls climatiques, IA et Pac-Man à la Fête des Lumières à Lyon",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/21b882fb56206f0c8b2441a62251447a15666e26.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
@@ -1636,9 +1636,6 @@
   "https://www.laprovence.com/article/om/30057705661046/incidents-en-marge-d-om-levski-sofia-pourquoi-des-supporters-bulgares-se-sont-ils-retrouves-en-tribune-jean-bouin": "2026-11-28T18:18:57+00:00",
   "https://www.laprovence.com/article/sante/2264187663423/cancer-du-sein-des-eleves-de-pastre-grande-bastide-remettent-un-cheque-de-6-170-e-a-lassociation-marseille-en-rose": "2026-11-28T18:18:56+00:00",
   "https://www.laprovence.com/article/societe/9407981134246714/colis-de-noel-2026-des-seniors-derniers-jours-pour-en-beneficier-pour-les-marseillais-des-13e-et-14e-arrondissements": "2026-11-28T18:18:55+00:00",
-  "https://www.laprovence.com/article/sports/13640062930869/video-les-cheerleaders-daix-marseille-universite-sur-le-toit-du-monde-pour-la-sixieme-fois": "2026-11-28T18:18:54+00:00",
-  "https://www.laprovence.com/article/om/1855961605742414/incidents-en-marge-dom-levski-sofia-luefa-a-charge-des-inspecteurs-en-ethique-et-discipline-de-mener-des-enquetes": "2026-11-28T18:18:53+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/1901035146925515/incidents-en-marge-d-om-levski-sofia-une-enquete-ouverte-pour-violences-volontaires-aggravees-par-le-parquet-de-marseille": "2026-11-28T18:18:52+00:00",
   "https://www.laprovence.com/article/sortie-loisirs/1911774251615/passionne-de-peche-a-carry-le-rouet-il-developpe-une-application-pour-trouver-les-meilleurs-spots-et-preparer-sa-sortie": "2026-11-29T07:42:44+00:00",
   "https://www.laprovence.com/article/sports/34340376135876/coupe-de-france-honnetement-jai-hesite-a-arreter-le-second-souffle-de-bosca-avec-lus-endoume": "2026-11-29T07:42:43+00:00",
   "https://www.laprovence.com/article/om/2016456443843415/om-apres-les-violences-contre-sofia-cest-lheure-du-retour-au-jeu-pour-les-olympiens-a-auxerre": "2026-11-29T07:42:42+00:00",
@@ -1803,7 +1800,10 @@
   "https://www.laprovence.com/article/societe/94281923940728/marseille-plus-dun-an-apres-lincendie-du-8-juillet-2025-les-sinistres-de-lestaque-denoncent-leur-abandon": "2026-12-04T19:41:14+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/7647292961417314/proces-en-appel-de-la-rue-d-aubagne-xavier-cachard-ancien-vice-president-du-conseil-regional-se-defend-d-etre-la-pieuvre": "2026-12-04T19:41:13+00:00",
   "https://www.laprovence.com/article/politique/1481703163772915/renovation-de-la-place-castellane-a-marseille-velos-en-ville-conteste-en-justice-l-absence-de-piste-cyclable": "2026-12-04T19:41:12+00:00",
-  "https://www.laprovence.com/article/societe/6988337119081814/telethon-a-marseille-emotion-solidarite-recherche-top-depart-de-la-40e-edition-ce-week-end-du-5-decembre": "2026-12-04T19:41:11+00:00"
+  "https://www.laprovence.com/article/societe/6988337119081814/telethon-a-marseille-emotion-solidarite-recherche-top-depart-de-la-40e-edition-ce-week-end-du-5-decembre": "2026-12-04T19:41:11+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/12795621815345/explosion-de-batterie-de-trottinette-a-la-plaine-a-marseille-5-blesses-dont-un-grievement-atteint-a-une-jambe": "2026-12-04T23:04:21+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/64834759257179/tuez-le-une-famille-jugee-pour-barbarie-devant-la-cour-d-assises-des-bouches-du-rhone": "2026-12-04T23:04:20+00:00",
+  "https://www.laprovence.com/article/om/22283649979745/om-amine-gouiri-nomme-pour-le-trophee-unfp-du-joueur-du-mois-de-novembre": "2026-12-04T23:04:19+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/sports/82286815623214/il-y-a-une-atmosphere-speciale-ici-malpasse-fief-de-circonstance-de-l-us-endoume-en-coupe-de-france": {
@@ -2029,27 +2029,6 @@
    "desc": "Jusqu’à lundi 30 novembre, les plus de 65 ans peuvent s’inscrire en mairie pour recevoir le colis de Noël 2026.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/27/distibution-des-colis-de-noel-aux-seniors-avec-quelque-pas-de-danse-photo-jose-bueno-colis-de-noel-0-1795790157_368aa7c8890b6ba8aa7c8890b9e8aav_.jpg",
    "rubric": "societe"
-  },
-  "https://www.laprovence.com/article/sports/13640062930869/video-les-cheerleaders-daix-marseille-universite-sur-le-toit-du-monde-pour-la-sixieme-fois": {
-   "url": "https://www.laprovence.com/article/sports/13640062930869/video-les-cheerleaders-daix-marseille-universite-sur-le-toit-du-monde-pour-la-sixieme-fois",
-   "title": "VIDÉO. Les cheerleaders d'Aix-Marseille Université sur le toit du monde pour la sixième fois",
-   "desc": "À Bratislava, les 24 étudiants de l'équipe de cheerleading d'Aix-Marseille Université ont remporté les championnats du monde universitaire dans la catégorie mixte. Quatre minutes sur le praticable pour plus de deux mois de préparation.",
-   "img": "https://medialb.ultimedia.com/multi/s3vxx/3p3prm5-H.jpg",
-   "rubric": "sports"
-  },
-  "https://www.laprovence.com/article/om/1855961605742414/incidents-en-marge-dom-levski-sofia-luefa-a-charge-des-inspecteurs-en-ethique-et-discipline-de-mener-des-enquetes": {
-   "url": "https://www.laprovence.com/article/om/1855961605742414/incidents-en-marge-dom-levski-sofia-luefa-a-charge-des-inspecteurs-en-ethique-et-discipline-de-mener-des-enquetes",
-   "title": "Incidents en marge d'OM-Levski Sofia : l'UEFA \"a chargé des inspecteurs en éthique et discipline de mener des enquêtes\"",
-   "desc": "L'UEFA a annoncé - par l'intermédiaire d'un communiqué de presse envoyé ce vendredi 27 novembre - l'ouverture d'une enquête disciplinaire après les violents affrontements au Vélodrome impliquant des supporters de l'OM et du Levski Sofia, jeudi soir en Ligue Europa.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/27/n1a2491-jpg-1795786036_5611dbae780b66a11dbae780b5e11dv_.jpg",
-   "rubric": "om"
-  },
-  "https://www.laprovence.com/article/faits-divers-justice/1901035146925515/incidents-en-marge-d-om-levski-sofia-une-enquete-ouverte-pour-violences-volontaires-aggravees-par-le-parquet-de-marseille": {
-   "url": "https://www.laprovence.com/article/faits-divers-justice/1901035146925515/incidents-en-marge-d-om-levski-sofia-une-enquete-ouverte-pour-violences-volontaires-aggravees-par-le-parquet-de-marseille",
-   "title": "Incidents en marge d’OM-Levski Sofia : une enquête ouverte pour \"violences volontaires aggravées\" par le parquet",
-   "desc": "Le parquet de Marseille a annoncé, ce vendredi 27 novembre 2026, l’ouverture de deux enquêtes à la suite de violents affrontements au stade Vélodrome impliquant des supporters de l’OM qui ont blessé des supporters du Levski Sofia, jeudi soir.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/27/football-uefa-europa-league-5e-journee-match-olympique-de-marseille-om-levski-sofia-bulgarie-au-stad-1795781982_73550964a80b677550964a80b4b550v_.jpg",
-   "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/sortie-loisirs/1911774251615/passionne-de-peche-a-carry-le-rouet-il-developpe-une-application-pour-trouver-les-meilleurs-spots-et-preparer-sa-sortie": {
    "url": "https://www.laprovence.com/article/sortie-loisirs/1911774251615/passionne-de-peche-a-carry-le-rouet-il-developpe-une-application-pour-trouver-les-meilleurs-spots-et-preparer-sa-sortie",
@@ -3068,9 +3047,9 @@
   },
   "https://www.laprovence.com/article/om/2524532761591615/om-mercato-garder-leffectif-tel-quil-est-le-message-de-bruno-genesio-a-sa-direction": {
    "url": "https://www.laprovence.com/article/om/2524532761591615/om-mercato-garder-leffectif-tel-quil-est-le-message-de-bruno-genesio-a-sa-direction",
-   "title": "OM mercato : \"Garder l'effectif tel qu'il est\", le message de Bruno Genesio à sa direction",
+   "title": "VIDÉO. Mercato OM : \"Garder l'effectif tel qu'il est\", le message de Bruno Genesio à sa direction",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/bruno-genesio-souhaite-conserver-son-effectif-1796407269_a9c2c009f21b6adc2c009f21b71d2cv_.jpg",
+   "img": "https://medialb.ultimedia.com/multi/s3kfm/3pkxqk3-H.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/politique/51102914646056/tarifs-des-equipements-municipaux-eleonore-bez-maire-rn-des-9-10-va-alerter-le-procureur-de-la-republique-de-marseille": {
@@ -3097,21 +3076,21 @@
   "https://www.laprovence.com/article/societe/8024650514939914/les-quartiers-dits-prioritaires-sont-les-plus-abandonnes-de-marseille-la-colere-des-habitants-des-cites-a-frais-vallon": {
    "url": "https://www.laprovence.com/article/societe/8024650514939914/les-quartiers-dits-prioritaires-sont-les-plus-abandonnes-de-marseille-la-colere-des-habitants-des-cites-a-frais-vallon",
    "title": "\"Les quartiers dits prioritaires sont les plus abandonnés de Marseille\" : la colère des habitants des cités à Frais Vallon",
-   "desc": "",
+   "desc": "L'association de locataires LOAM CLCV s'est réunie devant le siège du bailleur social PML, excédée par l'insalubrité, les nuisibles et l'insécurité. Les habitants se sentent une fois de plus méprisés.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/les-locataires-se-sont-unis-dans-la-bonne-humeur-avant-de-repartir-decus-du-siege-de-pml-1796402903_97b33900b11b69bb33900b11b9fb33v_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/faits-divers-justice/38830000767776/un-homme-de-29-ans-tue-par-balle-dans-le-15e-arrondissement-de-marseille": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/38830000767776/un-homme-de-29-ans-tue-par-balle-dans-le-15e-arrondissement-de-marseille",
    "title": "Un homme de 21 ans tué par balles dans le 15e arrondissement de Marseille",
-   "desc": "",
+   "desc": "Une fusillade a éclaté en début d'après-midi ce vendredi à la Cabucelle dans le 15e arrondissement de Marseille. Un homme d'une vingtaine d'années a succombé à ses blessures.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/bd-de-la-mediterranee-dans-le-15e-arrondissement-de-marseille-ou-un-homme-a-ete-tue-par-balle-vendre-1796403672_ec6839bec21b6d07839bec21ba4783v_.jpg",
    "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/sante/31172993078164/cest-un-choc-dune-violence-inouie-le-pere-delio-annonce-la-rechute-de-son-fils-apres-sa-greffe-realisee-a-marseille": {
    "url": "https://www.laprovence.com/article/sante/31172993078164/cest-un-choc-dune-violence-inouie-le-pere-delio-annonce-la-rechute-de-son-fils-apres-sa-greffe-realisee-a-marseille",
    "title": "\"C'est un choc d'une violence inouïe\" : le père d'Élio annonce la rechute de son fils après sa greffe réalisée à Marseille",
-   "desc": "",
+   "desc": "Six mois après une greffe de moelle osseuse réalisée à l'hôpital La Timone à Marseille, la maladie du petit Niçois est revenue. Élio, 5 ans, a été diagnostiqué d'une leucémie en début d'année. L'appel aux dons lancé par ses parents avait déclenché une vague de solidarité incroyable. Le combat reprend.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/elio-4-ans-est-atteint-d-une-leucemie-rare-et-agressive-ici-avec-ses-parents-thomas-et-juliette-1796394204_97195db8da0a69b195db8da0a8f195v_.jpg",
    "rubric": "sante"
   },
@@ -3205,6 +3184,27 @@
    "desc": "Chaque premier week-end de décembre, les animations du Téléthon permettent de rassembler les énergies et les dons au profit de l'Association française contre la myopathie. Comme ce samedi 5 décembre à 14 heures, sur les jeux de boules du Pharo.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/03/cette-annee-encore-pour-la-quarantieme-edition-du-telethon-la-ville-et-les-marseillais-seront-au-ren-1796299274_21f45d5f311b605f45d5f311b19f45v_.jpg",
    "rubric": "societe"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/12795621815345/explosion-de-batterie-de-trottinette-a-la-plaine-a-marseille-5-blesses-dont-un-grievement-atteint-a-une-jambe": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/12795621815345/explosion-de-batterie-de-trottinette-a-la-plaine-a-marseille-5-blesses-dont-un-grievement-atteint-a-une-jambe",
+   "title": "Explosion de batterie de trottinette à La Plaine, à Marseille : 5 blessés dont un grièvement atteint à une jambe",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/xxx-1796424171_08af5931431b61caf5931431bffaf5v_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/64834759257179/tuez-le-une-famille-jugee-pour-barbarie-devant-la-cour-d-assises-des-bouches-du-rhone": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/64834759257179/tuez-le-une-famille-jugee-pour-barbarie-devant-la-cour-d-assises-des-bouches-du-rhone",
+   "title": "\"Tuez-le\" : une famille jugée pour barbarie devant la Cour d’assises des Bouches-du-Rhône",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/illustration-patrouille-de-nuit-avec-la-bac-030125fbi01-1796420523_ea9f22a1331b60f9f22a1331bc2af2v_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/om/22283649979745/om-amine-gouiri-nomme-pour-le-trophee-unfp-du-joueur-du-mois-de-novembre": {
+   "url": "https://www.laprovence.com/article/om/22283649979745/om-amine-gouiri-nomme-pour-le-trophee-unfp-du-joueur-du-mois-de-novembre",
+   "title": "OM : Amine Gouiri nommé pour le trophée UNFP du joueur du mois de novembre",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/1j6a5882-jpg-1796413603_a8e3ac4f780b69ce3ac4f780b60f3av_.jpg",
+   "rubric": "om"
   }
  }
 }
