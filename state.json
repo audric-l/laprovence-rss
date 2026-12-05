@@ -1,11 +1,6 @@
 {
  "france-monde": {
   "https://www.laprovence.com/article/france-monde/64531396212955/le-gouvernement-canadien-cible-par-une-cyberattaque-menee-avec-laide-de-lia": "2026-12-01T06:36:07+00:00",
-  "https://www.laprovence.com/article/france-monde/4991170725439814/en-afghanistan-la-crainte-dune-tragedie-de-la-faim": "2026-12-01T06:36:06+00:00",
-  "https://www.laprovence.com/article/france-monde/50424326775361/sous-pression-le-patron-de-nvidia-jensen-huang-sexplique-devant-le-congres-americain": "2026-12-01T06:36:05+00:00",
-  "https://www.laprovence.com/article/france-monde/84537228240558/le-dirigeant-nord-coreen-kim-jong-un-attendu-en-visite-detat-a-pekin": "2026-12-01T06:36:04+00:00",
-  "https://www.laprovence.com/article/france-monde/45797328856265/cpi-au-tour-de-la-defense-de-duterte-de-presenter-ses-arguments": "2026-12-01T06:36:03+00:00",
-  "https://www.laprovence.com/article/france-monde/45272186752723/macron-appelle-trump-a-ne-pas-singerer-dans-la-presidentielle-francaise": "2026-12-01T06:36:02+00:00",
   "https://www.laprovence.com/article/france-monde/1318960731121415/un-premier-sondage-donne-lisnard-au-second-tour-de-la-presidentielle": "2026-12-01T23:50:38+00:00",
   "https://www.laprovence.com/article/france-monde/47214493773376/mort-de-warren-buffett-celebre-investisseur-americain-a-lage-de-96-ans": "2026-12-01T23:50:37+00:00",
   "https://www.laprovence.com/article/france-monde/46459897341464/lecornu-pret-a-engager-sa-responsabilite-pour-faire-passer-le-budget": "2026-12-01T23:50:36+00:00",
@@ -199,7 +194,12 @@
   "https://www.laprovence.com/article/france-monde/8490138642093614/lauteur-dun-attentat-mortel-contre-des-soldats-americains-sur-le-point-detre-fusille-au-texas": "2026-12-05T14:20:06+00:00",
   "https://www.laprovence.com/article/france-monde/8888036553752/cap-sur-lantarctique-a-bord-du-brise-glace-francais": "2026-12-05T14:20:05+00:00",
   "https://www.laprovence.com/article/france-monde/30545332534463/trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche": "2026-12-05T14:20:04+00:00",
-  "https://www.laprovence.com/article/france-monde/8452075673445814/un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-liran": "2026-12-05T14:20:03+00:00"
+  "https://www.laprovence.com/article/france-monde/8452075673445814/un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-liran": "2026-12-05T14:20:03+00:00",
+  "https://www.laprovence.com/article/france-monde/8857391382616114/hippodromes-amenes-a-disparaitre-un-compromis-trouve-avec-france-galop": "2026-12-05T19:12:49+00:00",
+  "https://www.laprovence.com/article/france-monde/28492373625320/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting": "2026-12-05T19:12:48+00:00",
+  "https://www.laprovence.com/article/france-monde/43586509242072/un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-liran": "2026-12-05T19:12:47+00:00",
+  "https://www.laprovence.com/article/france-monde/259957280975715/en-estonie-le-chef-de-la-diplomatie-francaise-durcit-le-ton-face-a-moscou": "2026-12-05T19:12:46+00:00",
+  "https://www.laprovence.com/article/france-monde/40796381925426/cet-homme-est-fou-marchand-encore-stratospherique-aux-mondiaux-en-petit-bassin": "2026-12-05T19:12:45+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/64531396212955/le-gouvernement-canadien-cible-par-une-cyberattaque-menee-avec-laide-de-lia": {
@@ -207,41 +207,6 @@
    "title": "Le gouvernement canadien ciblé par une cyberattaque menée avec l'aide de l'IA",
    "desc": "Le gouvernement canadien a annoncé lundi avoir détecté une cyberattaque visant ses réseaux menée par des \"entités malveillantes\" utilisant l'intelligence artificielle, une menace grandissante à l'échelle mondiale",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ba6797abf7a137fdb2aac25b2bace6407443e2b0.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/4991170725439814/en-afghanistan-la-crainte-dune-tragedie-de-la-faim": {
-   "url": "https://www.laprovence.com/article/france-monde/4991170725439814/en-afghanistan-la-crainte-dune-tragedie-de-la-faim",
-   "title": "En Afghanistan, la crainte d'une \"tragédie\" de la faim",
-   "desc": "Dans une cour en terre battue de Ghazni, dans l'est de l'Afghanistan, une adolescente alimente un poêle avec des déchets plastiques, pour cuire des galettes de pain. \"Aujourd'hui, nous avons de la chance, quelqu'un nous a donné de la farine\", murmure sa mère",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/34bf0ee7458bf7171fced073958dbf146b1e597b.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/50424326775361/sous-pression-le-patron-de-nvidia-jensen-huang-sexplique-devant-le-congres-americain": {
-   "url": "https://www.laprovence.com/article/france-monde/50424326775361/sous-pression-le-patron-de-nvidia-jensen-huang-sexplique-devant-le-congres-americain",
-   "title": "Jensen Huang jugé \"très naïf\" et peu transparent par des poids lourds du Congrès",
-   "desc": "Des élus américains ont accusé mardi Jensen Huang d'avoir fait preuve de naïveté envers le Parti communiste chinois à l'issue d'une audition marathon à huis-clos au Congrès, au cours de laquelle le patron de Nvidia a tenté de convaincre qu'il n'avait révélé aucune information sensible à sa maîtresse, une femme d'affaires soupçonnée d'espionnage pour Pékin",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/eab148fe9e8fe7d5aae2615d35caffda578fa951.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/84537228240558/le-dirigeant-nord-coreen-kim-jong-un-attendu-en-visite-detat-a-pekin": {
-   "url": "https://www.laprovence.com/article/france-monde/84537228240558/le-dirigeant-nord-coreen-kim-jong-un-attendu-en-visite-detat-a-pekin",
-   "title": "Kim poursuit son séjour en Chine, fort du \"soutien indéfectible\" de Pékin",
-   "desc": "Le leader nord-coréen Kim Jong Un poursuit mercredi dans la plus grande discrétion sa visite d'Etat chez le puissant voisin chinois où il a reçu un accueil plein de pompe, mais aussi le \"soutien indéfectible\" de Pékin et la promesse d'une coopération et d'échanges renforcés",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/29740ab74cfdce1e314501aa38a8a60f6373d77a.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/45797328856265/cpi-au-tour-de-la-defense-de-duterte-de-presenter-ses-arguments": {
-   "url": "https://www.laprovence.com/article/france-monde/45797328856265/cpi-au-tour-de-la-defense-de-duterte-de-presenter-ses-arguments",
-   "title": "L'affaire Duterte \"n'a pas sa place\" à la CPI, selon l'avocat de la défense",
-   "desc": "L'avocat de la défense de l'ancien président philippin, Rodrigo Duterte, a déclaré mardi que l'affaire le concernant pour crimes contre l'humanité devant la Cour pénale internationale devait être classée sans suite et jugée au niveau national",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ce1e2277b8b104f93592187f04a6e947074e1734.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/45272186752723/macron-appelle-trump-a-ne-pas-singerer-dans-la-presidentielle-francaise": {
-   "url": "https://www.laprovence.com/article/france-monde/45272186752723/macron-appelle-trump-a-ne-pas-singerer-dans-la-presidentielle-francaise",
-   "title": "Macron appelle Trump à ne pas \"s'ingérer\" dans la présidentielle française",
-   "desc": "Emmanuel Macron a appelé lundi Donald Trump à ne pas \"s'ingérer\" dans la présidentielle française, où la candidate du Rassemblement national (extrême droite) Marine Le Pen, présentée par le président américain comme la \"voix conservatrice\" en France, est pour l'heure favorite",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/beda7eb65819212b48d77a6c8f022d6bb3c205e6.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1318960731121415/un-premier-sondage-donne-lisnard-au-second-tour-de-la-presidentielle": {
@@ -1479,35 +1444,35 @@
   "https://www.laprovence.com/article/france-monde/32864280981637/en-haiti-le-tournant-salvadorien-nourrit-lespoir-mais-suscite-aussi-des-doutes": {
    "url": "https://www.laprovence.com/article/france-monde/32864280981637/en-haiti-le-tournant-salvadorien-nourrit-lespoir-mais-suscite-aussi-des-doutes",
    "title": "En Haïti, le tournant salvadorien nourrit l'espoir mais suscite aussi des doutes",
-   "desc": "",
+   "desc": "Le déploiement fin octobre de 2.500 soldats salvadoriens en Haïti a initié une nouvelle dynamique dans la lutte contre les gangs, confrontés à des offensives d'une ampleur sans précédent depuis des années qui suscitent un grand espoir au sein de la population",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/1a2385cabd34b93977bea2515b3e1e41e0e1ef2f.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/27885888296218/larchitecte-shigeru-ban-se-raconte-dans-son-centre-pompidou-metz": {
    "url": "https://www.laprovence.com/article/france-monde/27885888296218/larchitecte-shigeru-ban-se-raconte-dans-son-centre-pompidou-metz",
    "title": "L'architecte Shigeru Ban se raconte dans son Centre Pompidou-Metz",
-   "desc": "",
+   "desc": "Shigeru Ban, l'architecte japonais qui a conçu, avec Jean de Gastines, le Centre Pompidou-Metz, reprend possession de ses murs à partir de samedi, 16 ans après l'inauguration du musée, avec une première rétrospective française",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/1cfe4d2ad368e71498d653004e5288c9231e1c1c.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/258188239113415/melenchon-lance-au-havre-un-gros-week-end-de-meetings-a-gauche": {
    "url": "https://www.laprovence.com/article/france-monde/258188239113415/melenchon-lance-au-havre-un-gros-week-end-de-meetings-a-gauche",
-   "title": "Mélenchon lance au Havre un gros week-end de meetings à gauche",
-   "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/6a4c660971ba81ba9b39f663d1d431f3f35c7640.jpg",
+   "title": "Au Havre, Mélenchon étrille Philippe... et Lisnard",
+   "desc": "En meeting samedi au Havre, le candidat des Insoumis Jean-Luc Mélenchon s'en est pris au projet d'Édouard Philippe, mais également à celui du candidat libéral David Lisnard, en pleine ascension dans les sondages, qu'il a mis sur le même plan que la candidate du Rassemblement national, Marine Le Pen",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/b448dba8000dd32ada3dae057f913c7e59f80ea3.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/17983571731401/a-lapproche-des-fetes-les-huitres-sous-haute-surveillance": {
    "url": "https://www.laprovence.com/article/france-monde/17983571731401/a-lapproche-des-fetes-les-huitres-sous-haute-surveillance",
    "title": "À l'approche des fêtes, les huîtres sous haute surveillance",
-   "desc": "",
+   "desc": "Équipé de jumelles, un gendarme surveille les parcs à huîtres depuis l’embarcation de la brigade nautique, au-dessus de lui un hélicoptère en survol et à terre des contrôles routiers : dans le Golfe du Morbihan, la gendarmerie renforce la surveillance ostréicole à l'approche des fêtes",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/799260fe53a297c2dbc847ff0affa7b8623ca584.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/31034281282764/dans-les-villes-rn-a-lapproche-de-noel-des-creches-omnipresentes": {
    "url": "https://www.laprovence.com/article/france-monde/31034281282764/dans-les-villes-rn-a-lapproche-de-noel-des-creches-omnipresentes",
    "title": "Dans les villes RN, à l'approche de Noël, des crèches omniprésentes",
-   "desc": "",
+   "desc": "Au nom de la défense des \"traditions\", les villes dirigées par le Rassemblement national (RN), notamment celles conquises au printemps dans le sud de la France, mènent une nouvelle offensive pour imposer la crèche de Noël dans l'espace public, au grand dam des défenseurs de la laïcité",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/88baa98e9a51579cc5117bbc5a72b304e7ebfd55.jpg",
    "rubric": "france-monde"
   },
@@ -1520,9 +1485,9 @@
   },
   "https://www.laprovence.com/article/france-monde/1609951677733915/gambie-debut-du-vote-pour-la-presidentielle-trois-candidats-dont-le-sortant-juges-favoris": {
    "url": "https://www.laprovence.com/article/france-monde/1609951677733915/gambie-debut-du-vote-pour-la-presidentielle-trois-candidats-dont-le-sortant-juges-favoris",
-   "title": "Les Gambiens votent dans le calme pour la présidentielle, trois favoris dont le sortant",
-   "desc": "Près de dix ans après la fin de la dictature, les Gambiens votent samedi dans le calme pour décider s'ils réélisent le président sortant Adama Barrow pour un troisième mandat ou s'ils choisissent un de ses opposants, un scrutin dont l'issue pourrait être serrée",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/eb5128c1ef2f1ace6e194a2753b735d98deca139.jpg",
+   "title": "Présidentielle en Gambie: les bureaux de vote commencent à fermer après un vote disputé",
+   "desc": "Les bureaux de vote ont commencé à fermer samedi et le comptage des voix a débuté en Gambie, dont les électeurs devaient choisir entre accorder un troisième mandat au président sortant Adama Barrow ou donner sa chance à l'un de ses opposants, un scrutin dont l'issue pourrait être serrée",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/56a476b53c6a8c76d19a4d64631f9e9f7d6c8050.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/8563365453960214/en-guyane-une-veillee-aux-accents-politiques-pour-celebrer-le-retour-des-depouilles-amerindiennes": {
@@ -1548,8 +1513,8 @@
   },
   "https://www.laprovence.com/article/france-monde/12959327505578/pakistan-30-personnes-dont-des-etrangers-prises-en-otage-dans-un-camp-minier-au-baloutchistan": {
    "url": "https://www.laprovence.com/article/france-monde/12959327505578/pakistan-30-personnes-dont-des-etrangers-prises-en-otage-dans-un-camp-minier-au-baloutchistan",
-   "title": "Pakistan : au moins cinq morts dans l'attaque d'une mine suivie d'une prise d'otages",
-   "desc": "Au moins cinq personnes ont été tuées et 14 blessées lors d'une attaque par un groupe séparatiste, suivie d'une prise d'otages, sur un site minier du géant canadien Barrick au Baloutchistan, dans le sud-ouest du Pakistan, ont annoncé samedi les autorités",
+   "title": "Pakistan : cinq morts, 30 otages dans l'attaque d'un site minier",
+   "desc": "Une attaque menée par un groupe séparatiste contre le site minier du géant canadien Barrick dans la province pakistanaise du Baloutchistan a fait cinq morts et conduit à une prise d'otages, ont annoncé samedi les autorités, l'Australie confirmant que deux de ses ressortissants figurent parmi une trentaine de mineurs capturés",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/bb03c9004f96dcf69583ca4577eb757d21bee611.jpg",
    "rubric": "france-monde"
   },
@@ -1569,14 +1534,14 @@
   },
   "https://www.laprovence.com/article/france-monde/19456198209475/manifestation-et-banquet-du-canon-francais-samedi-sous-tension-a-vannes": {
    "url": "https://www.laprovence.com/article/france-monde/19456198209475/manifestation-et-banquet-du-canon-francais-samedi-sous-tension-a-vannes",
-   "title": "Tensions autour du banquet du Canon français à Vannes",
-   "desc": "Un millier de manifestants, selon la préfecture, se sont mobilisés samedi à Vannes contre un banquet du Canon français placé sous haute sécurité pour éviter une répétition des violences qui ont fait 12 blessés à Biarritz le week-end dernier",
+   "title": "Vannes : banquet du Canon français et manifestation des opposants s'achèvent dans le calme",
+   "desc": "Placé sous haute sécurité, le banquet organisé samedi à Vannes par le Canon français et la manifestation des opposants qui l'accusent de véhiculer des valeurs d'extrême droite se sont déroulés sans incident majeur, une semaine après des violences qui avaient fait douze blessés à Biarritz",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d6462d59a37199524689c4fbcae5c8b22dcef254.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/8490138642093614/lauteur-dun-attentat-mortel-contre-des-soldats-americains-sur-le-point-detre-fusille-au-texas": {
    "url": "https://www.laprovence.com/article/france-monde/8490138642093614/lauteur-dun-attentat-mortel-contre-des-soldats-americains-sur-le-point-detre-fusille-au-texas",
-   "title": "L'auteur d'un attentat mortel contre des soldats américains sur le point d'être fusillé au Texas",
+   "title": "Au Texas, l'armée américaine s'apprête à fusiller l'auteur d'un attentat contre des militaires",
    "desc": "L'auteur d'un attentat mortel contre des soldats américains sur une base militaire au Texas en 2009 doit être fusillé samedi, la première exécution réalisée par l'armée américaine depuis 1961",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/56ad395539bacafb7e4e0ad6fbb4670c20abaa88.jpg",
    "rubric": "france-monde"
@@ -1601,6 +1566,41 @@
    "desc": "Un pilote de F-16 a été secouru vendredi après le crash de son avion aux abords du détroit d'Ormuz, près de l'Iran, a annoncé le président américain, Donald Trump, le commandement iranien affirmant pour sa part que l'appareil avait été visé par un tir américain",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2f4f32c6abfd9e56bc7a650e409deaf8ab6ae288.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/8857391382616114/hippodromes-amenes-a-disparaitre-un-compromis-trouve-avec-france-galop": {
+   "url": "https://www.laprovence.com/article/france-monde/8857391382616114/hippodromes-amenes-a-disparaitre-un-compromis-trouve-avec-france-galop",
+   "title": "Hippodromes amenés à disparaître : un compromis trouvé avec France Galop",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/7ae6e041cb7bb14dade54a02d486e16fd0602375.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/28492373625320/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting": {
+   "url": "https://www.laprovence.com/article/france-monde/28492373625320/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting",
+   "title": "Présidentielle : LFI doit \"impérativement élargir\" sa base électorale, lance Mélenchon en meeting",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/11fb82fc7dde94527da0594642e9a55523f02642.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/43586509242072/un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-liran": {
+   "url": "https://www.laprovence.com/article/france-monde/43586509242072/un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-liran",
+   "title": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2f4f32c6abfd9e56bc7a650e409deaf8ab6ae288.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/259957280975715/en-estonie-le-chef-de-la-diplomatie-francaise-durcit-le-ton-face-a-moscou": {
+   "url": "https://www.laprovence.com/article/france-monde/259957280975715/en-estonie-le-chef-de-la-diplomatie-francaise-durcit-le-ton-face-a-moscou",
+   "title": "En Estonie, le chef de la diplomatie française durcit le ton face à Moscou",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/911cc2549fe8f5298fc29f3146fb645a9907174f.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/40796381925426/cet-homme-est-fou-marchand-encore-stratospherique-aux-mondiaux-en-petit-bassin": {
+   "url": "https://www.laprovence.com/article/france-monde/40796381925426/cet-homme-est-fou-marchand-encore-stratospherique-aux-mondiaux-en-petit-bassin",
+   "title": "\"Cet homme est fou !\" Marchand encore stratosphérique aux Mondiaux en petit bassin",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/24ba5a45a193f5fc482b483c5a05cd8659aa94a0.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
@@ -1613,14 +1613,6 @@
   "https://www.laprovence.com/article/culture-loisirs/1015151711191315/mon-mari-me-dit-darreter-de-faire-ma-marine-leonardi-les-lecteurs-de-la-provence-ont-pu-rencontrer-lhumoriste": "2026-11-28T18:19:20+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/37560105769569/vol-a-main-armee-dans-une-station-service-a-marseille-le-braqueur-repart-avec-340-euros": "2026-11-28T18:19:19+00:00",
   "https://www.laprovence.com/article/culture-loisirs/1003065374391215/le-rire-a-toujours-ete-une-obsession-marine-leonardi-a-rencontre-les-lecteurs-de-la-provence": "2026-11-28T18:19:18+00:00",
-  "https://www.laprovence.com/article/sante/1975314288618615/des-perspectives-nouvelles-comment-des-professionnels-de-sante-ukrainiens-renforcent-leurs-savoirs-a-marseille": "2026-11-28T18:19:17+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/10182979661071/tentative-d-extorsion-a-marseille-une-cartouche-de-7-65-dans-la-boite-aux-lettres-contre-1000-euros": "2026-11-28T18:19:16+00:00",
-  "https://www.laprovence.com/article/sante/1004716599730815/podcast-video-le-combat-de-fanny-pour-son-fils-gabin-3-ans-en-attente-dune-greffe-de-moelle-osseuse": "2026-11-28T18:19:15+00:00",
-  "https://www.laprovence.com/article/societe/197279806059915/illuminations-ballet-aerien-marche-de-noel-le-coup-denvoi-des-festivites-a-marseille-est-lance-ce-samedi-28-novembre": "2026-11-28T18:19:14+00:00",
-  "https://www.laprovence.com/article/sports/949019023283414/volley-n2-masculine-mauricio-bezner-comme-un-air-de-samba-a-marseille": "2026-11-28T18:19:13+00:00",
-  "https://www.laprovence.com/article/region/93040371998209/basket-n2-masculine-marseille-veut-rester-maitre-a-domicile": "2026-11-28T18:19:12+00:00",
-  "https://www.laprovence.com/article/sports/9974319981133314/violences-au-velodrome-pendant-om-levski-sofia-comment-en-est-on-arrive-la": "2026-11-28T18:19:11+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/1927734264575115/a-la-fete-de-sainte-genevieve-les-gendarmes-celebrent-lesprit-de-cohesion": "2026-11-28T18:19:10+00:00",
   "https://www.laprovence.com/article/sortie-loisirs/1911774251615/passionne-de-peche-a-carry-le-rouet-il-developpe-une-application-pour-trouver-les-meilleurs-spots-et-preparer-sa-sortie": "2026-11-29T07:42:44+00:00",
   "https://www.laprovence.com/article/sports/34340376135876/coupe-de-france-honnetement-jai-hesite-a-arreter-le-second-souffle-de-bosca-avec-lus-endoume": "2026-11-29T07:42:43+00:00",
   "https://www.laprovence.com/article/om/2016456443843415/om-apres-les-violences-contre-sofia-cest-lheure-du-retour-au-jeu-pour-les-olympiens-a-auxerre": "2026-11-29T07:42:42+00:00",
@@ -1803,7 +1795,15 @@
   "https://www.laprovence.com/article/region/8133257468017814/la-grande-bastide-cest-le-quartier-reve-jean-charles-de-bono-ancien-minot-de-lom-raconte-son-marseille": "2026-12-05T14:20:13+00:00",
   "https://www.laprovence.com/article/societe/1435681786937214/partager-sa-voiture-quand-on-lutilise-peu-a-marseille-citiz-lance-lautopartage-entre-particuliers": "2026-12-05T14:20:12+00:00",
   "https://www.laprovence.com/article/sports/13187448723378/rugby-la-federation-francaise-trouve-un-nouveau-partenaire-premium-avec-cma-cgm": "2026-12-05T14:20:11+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/72071707049239/nous-redoutions-un-drame-depuis-longtemps-le-collectif-des-riverains-de-la-plaine-en-colere-apres-lexplosion-place-jean-jaures": "2026-12-05T14:20:10+00:00"
+  "https://www.laprovence.com/article/faits-divers-justice/72071707049239/nous-redoutions-un-drame-depuis-longtemps-le-collectif-des-riverains-de-la-plaine-en-colere-apres-lexplosion-place-jean-jaures": "2026-12-05T14:20:10+00:00",
+  "https://www.laprovence.com/article/om/164730067907915/om-en-inferiorite-numerique-la-reserve-concede-le-nul-face-a-ales": "2026-12-05T19:12:49+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/1643731798826815/un-homme-grievement-blesse-apres-setre-jete-sous-un-train-a-marseille": "2026-12-05T19:12:48+00:00",
+  "https://www.laprovence.com/article/sports/46917344655473/rugby-les-ambitions-communes-de-la-federation-francaise-et-cma-cgm-lies-par-un-nouveau-partenariat": "2026-12-05T19:12:47+00:00",
+  "https://www.laprovence.com/article/region/57499194938139/en-images-explosion-mortelle-a-la-plaine-a-marseille-des-bougies-et-des-fleurs-deposees-par-des-passants": "2026-12-05T19:12:46+00:00",
+  "https://www.laprovence.com/article/om/20853636296429/incidents-om-levski-sofia-les-groupes-de-supporters-organisent-un-rassemblement-contre-le-racisme-dimanche-avant-le-match-de-nice": "2026-12-05T19:12:45+00:00",
+  "https://www.laprovence.com/article/region/8849663339923214/je-dois-rappeler-que-je-suis-legitime-des-collegiennes-a-marseille-sensibilisees-a-la-mixite-dans-lindustrie": "2026-12-05T19:12:44+00:00",
+  "https://www.laprovence.com/article/region/25321609933285/une-centaine-de-manifestants-controles-a-marseille-des-objets-saisis-mais-aucune-interpellation": "2026-12-05T19:12:43+00:00",
+  "https://www.laprovence.com/article/sports/2524511236786815/nage-en-eau-libre-defi-sportif-et-nettoyage-de-la-plage-au-menu-de-la-traversee-de-la-corniche": "2026-12-05T19:12:42+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/sports/82286815623214/il-y-a-une-atmosphere-speciale-ici-malpasse-fief-de-circonstance-de-l-us-endoume-en-coupe-de-france": {
@@ -1868,62 +1868,6 @@
    "desc": "Sept lecteurs de \"La Provence\" ont échangé pendant une heure avec l’humoriste, attendue au Dôme, à Marseille, le 20 février 2027. Avec le naturel qu’elle affiche sur scène comme dans ses formats vidéo, celle qui a tout plaqué pour le stand-up a raconté les coulisses de son succès et sa vie de famille sans filtres, non sans rires.",
    "img": "https://medialb.ultimedia.com/multi/s3vq3/3p3vvkr-H.jpg",
    "rubric": "culture-loisirs"
-  },
-  "https://www.laprovence.com/article/sante/1975314288618615/des-perspectives-nouvelles-comment-des-professionnels-de-sante-ukrainiens-renforcent-leurs-savoirs-a-marseille": {
-   "url": "https://www.laprovence.com/article/sante/1975314288618615/des-perspectives-nouvelles-comment-des-professionnels-de-sante-ukrainiens-renforcent-leurs-savoirs-a-marseille",
-   "title": "VIDÉO. Comment des professionnels de santé ukrainiens renforcent leurs savoirs à Marseille",
-   "desc": "Pendant deux semaines, des spécialistes en poste dans le nouveau centre de réadaptation fonctionnelle d’Odessa dédié à la prise en charge des personnes blessées de guerre sont venus échanger avec les équipes médicales et paramédicales de l’Institut universitaire de réadaptation de l’UGECAM PACA et Corse. Notre reportage.",
-   "img": "https://medialb.ultimedia.com/multi/s3vx5/3p3fqff-H.jpg",
-   "rubric": "sante"
-  },
-  "https://www.laprovence.com/article/faits-divers-justice/10182979661071/tentative-d-extorsion-a-marseille-une-cartouche-de-7-65-dans-la-boite-aux-lettres-contre-1000-euros": {
-   "url": "https://www.laprovence.com/article/faits-divers-justice/10182979661071/tentative-d-extorsion-a-marseille-une-cartouche-de-7-65-dans-la-boite-aux-lettres-contre-1000-euros",
-   "title": "Tentative d’extorsion à Marseille : une cartouche de 7,65 dans la boîte aux lettres contre 1000 euros",
-   "desc": "Deux hommes de 21 ans ont été interpellés dans le quartier des Arnavaux dans la nuit du jeudi 26 au vendredi 27 novembre, alors qu’ils semblaient revenir \"mettre un coup de pression\" à la cible d’une tentative d’extorsion.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/28/quelques-heures-avant-que-la-victime-ne-repere-des-individus-cagoules-en-bas-de-son-immeuble-elle-av-1795857253_da77912af90b6de77912af90b92879v_.jpg",
-   "rubric": "faits-divers-justice"
-  },
-  "https://www.laprovence.com/article/sante/1004716599730815/podcast-video-le-combat-de-fanny-pour-son-fils-gabin-3-ans-en-attente-dune-greffe-de-moelle-osseuse": {
-   "url": "https://www.laprovence.com/article/sante/1004716599730815/podcast-video-le-combat-de-fanny-pour-son-fils-gabin-3-ans-en-attente-dune-greffe-de-moelle-osseuse",
-   "title": "PODCAST VIDÉO. Le combat de Fanny pour son fils Gabin, 3 ans, en attente d'une greffe de moelle osseuse",
-   "desc": "\"ÇA PARLE SANTÉ\". Dans ce nouvel épisode de notre podcast vidéo \"Ça parle santé\", retrouvez le témoignage bouleversant de Fanny, la mère de Gabin, 3 ans, atteint d'une leucémie agressive et en attente d'une greffe de moelle osseuse.",
-   "img": "https://medialb.ultimedia.com/multi/s3v5p/3psmfku-H.jpg",
-   "rubric": "sante"
-  },
-  "https://www.laprovence.com/article/societe/197279806059915/illuminations-ballet-aerien-marche-de-noel-le-coup-denvoi-des-festivites-a-marseille-est-lance-ce-samedi-28-novembre": {
-   "url": "https://www.laprovence.com/article/societe/197279806059915/illuminations-ballet-aerien-marche-de-noel-le-coup-denvoi-des-festivites-a-marseille-est-lance-ce-samedi-28-novembre",
-   "title": "Illuminations, ballet aérien, marché de Noël : le coup d'envoi des festivités à Marseille est lancé ce samedi 28 novembre",
-   "desc": "Deux semaines après l'ouverture de la Foire aux santons, la Ville de Marseille lance ce samedi 28 novembre un mois de festivités avec l'ouverture du marché de Noël, l'inauguration des illuminations du centre-ville et un spectacle de ballet.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/28/spectacle-de-noel-sur-le-quai-de-la-mairie-spectacle-de-noel-271126dri04-1795853745_0a43f81fd90b61e43f81fd90bd153fv_.jpg",
-   "rubric": "societe"
-  },
-  "https://www.laprovence.com/article/sports/949019023283414/volley-n2-masculine-mauricio-bezner-comme-un-air-de-samba-a-marseille": {
-   "url": "https://www.laprovence.com/article/sports/949019023283414/volley-n2-masculine-mauricio-bezner-comme-un-air-de-samba-a-marseille",
-   "title": "Volley - N2 masculine : Mauricio Bezner, comme un air de samba à Marseille",
-   "desc": "Le colosse brésilien d'1m98 apporte toute son expérience au MV13, à ses coéquipiers mais aussi aux plus jeunes. Un leader naturel.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/27/sfsq-1795798378_fa5c2b7aa90b63f5c2b7aa90b666c2v_.jpg",
-   "rubric": "sports"
-  },
-  "https://www.laprovence.com/article/region/93040371998209/basket-n2-masculine-marseille-veut-rester-maitre-a-domicile": {
-   "url": "https://www.laprovence.com/article/region/93040371998209/basket-n2-masculine-marseille-veut-rester-maitre-a-domicile",
-   "title": "Basket - N2 masculine : Marseille veut rester maître à domicile",
-   "desc": "Après plusieurs semaines perturbées par les blessures, les Marseillais retrouvent leur public ce samedi soir pour défier La Pontoise.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/27/les-marseillais-ne-sont-pas-encore-au-complet-mais-vont-retrouver-des-forces-vives-1795801008_73c0110ab90b667c0110ab90b4bc01v_.jpg",
-   "rubric": "region"
-  },
-  "https://www.laprovence.com/article/sports/9974319981133314/violences-au-velodrome-pendant-om-levski-sofia-comment-en-est-on-arrive-la": {
-   "url": "https://www.laprovence.com/article/sports/9974319981133314/violences-au-velodrome-pendant-om-levski-sofia-comment-en-est-on-arrive-la",
-   "title": "Violences au Vélodrome pendant OM-Levski Sofia : comment en est-on arrivé là ?",
-   "desc": "Les scènes de chaos observées au Vélodrome jeudi soir sont la conséquence de plusieurs facteurs, avec pour étincelle la présence de Bulgares en tribune Jean-Bouin.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/28/football-uefa-europa-league-5e-journee-match-olympique-de-marseille-om-levski-sofia-bulgarie-au-stad-1795846791_a8da71bea80b6ccda71bea80b90ea7v_.jpg",
-   "rubric": "sports"
-  },
-  "https://www.laprovence.com/article/faits-divers-justice/1927734264575115/a-la-fete-de-sainte-genevieve-les-gendarmes-celebrent-lesprit-de-cohesion": {
-   "url": "https://www.laprovence.com/article/faits-divers-justice/1927734264575115/a-la-fete-de-sainte-genevieve-les-gendarmes-celebrent-lesprit-de-cohesion",
-   "title": "À la fête de Sainte-Geneviève, les gendarmes célèbrent l'esprit de cohésion",
-   "desc": "La patronne et protectrice de la gendarmerie nationale a été commémorée ce vendredi 27 novembre. À Marseille, la cérémonie s’est déroulée à la basilique Notre-Dame de la Garde.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/27/la-messe-a-ete-celebree-a-la-basilique-notre-dame-de-la-garde-1795810470_230dce2fa90b6370dce2fa90bfb0dcv_.jpg",
-   "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/sortie-loisirs/1911774251615/passionne-de-peche-a-carry-le-rouet-il-developpe-une-application-pour-trouver-les-meilleurs-spots-et-preparer-sa-sortie": {
    "url": "https://www.laprovence.com/article/sortie-loisirs/1911774251615/passionne-de-peche-a-carry-le-rouet-il-developpe-une-application-pour-trouver-les-meilleurs-spots-et-preparer-sa-sortie",
@@ -3111,56 +3055,56 @@
   "https://www.laprovence.com/article/region/48059767213610/marseille-une-operation-coup-de-neuf-dans-le-quartier-du-camas-pour-ameliorer-le-cadre-de-vie": {
    "url": "https://www.laprovence.com/article/region/48059767213610/marseille-une-operation-coup-de-neuf-dans-le-quartier-du-camas-pour-ameliorer-le-cadre-de-vie",
    "title": "Marseille : une opération \"coup de neuf\" dans le quartier du Camas pour \"améliorer le cadre de vie\"",
-   "desc": "",
+   "desc": "Ce jeudi 3 décembre, c'est dans une dizaine de rues du 5e arrondissement de Marseille que l'opération de propreté, portée par la Métropole et la Ville, s'est déroulée.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/les-agents-techniques-effacent-les-tags-des-murs-de-la-rue-des-clairistes-5e-arrondissement-dans-le-1796478711_3a59e930411b6de59e930411b2369ev_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/faits-divers-justice/35322420561047/explosion-mortelle-quartier-de-la-plaine-a-marseille-une-bouteille-de-gaz-pour-rechaud-a-lorigine-du-drame": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/35322420561047/explosion-mortelle-quartier-de-la-plaine-a-marseille-une-bouteille-de-gaz-pour-rechaud-a-lorigine-du-drame",
    "title": "Explosion mortelle quartier de la Plaine à Marseille : une bouteille de gaz pour réchaud à l'origine du drame",
-   "desc": "",
+   "desc": "Au lendemain du drame, les enquêteurs continuent de recueillir les témoignages des témoins du drame. Une chose est sûre, c’est une petite bouteille de gaz \"jetée dans le feu de joie\" qui a provoqué l’explosion.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/xxx-1796475474_08af5931431b61caf5931431bffaf5v_.jpg",
    "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/sports/35721188169924/la-section-feminine-comme-nouveau-fer-de-lance-du-rugby-club-marseillais": {
    "url": "https://www.laprovence.com/article/sports/35721188169924/la-section-feminine-comme-nouveau-fer-de-lance-du-rugby-club-marseillais",
    "title": "La section féminine comme nouveau fer de lance du Rugby Club Marseillais",
-   "desc": "",
+   "desc": "Succédant à Robert Andrieu, Laurent Bernard a repris les rênes du club pour le redynamiser sur les aspects financier et sportif. Depuis six mois, le développement de la section féminine est devenu l'un des priorités du club.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/l-equipe-cadette-veut-devenir-championne-de-france-1796397070_ccebb03b511b601fbb03b511bd4fbbv_.jpg",
    "rubric": "sports"
   },
   "https://www.laprovence.com/article/sports/2528723997805315/futsal-regional-1-un-derby-entre-les-minots-de-marseille-et-le-marseille-futsal-club-pour-affirmer-ses-ambitions": {
    "url": "https://www.laprovence.com/article/sports/2528723997805315/futsal-regional-1-un-derby-entre-les-minots-de-marseille-et-le-marseille-futsal-club-pour-affirmer-ses-ambitions",
    "title": "Futsal - Régional 1 : un derby entre les Minots de Marseille et le Marseille Futsal Club pour affirmer ses ambitions",
-   "desc": "",
+   "desc": "Au coude à coude au classement, les Minots de Marseille et le Marseille Futsal Club s’affrontent ce samedi soir à 20h avec des objectifs différents.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/le-marseille-futsal-club-fera-partie-des-5-clubs-marseillais-a-evoluer-en-r1-la-saison-prochaine-1796409671_a2467599383a6a6467599383a8a467v_.jpg",
    "rubric": "sports"
   },
   "https://www.laprovence.com/article/region/2533024082123715/bijoux-sacs-tableaux-215-000e-d-objets-de-luxe-adjuges-a-la-vente-aux-encheres-du-credit-municipal-de-marseille": {
    "url": "https://www.laprovence.com/article/region/2533024082123715/bijoux-sacs-tableaux-215-000e-d-objets-de-luxe-adjuges-a-la-vente-aux-encheres-du-credit-municipal-de-marseille",
    "title": "Bijoux, sacs, tableaux : 215 000€ d’objets de luxe adjugés à la vente aux enchères du Crédit municipal de Marseille",
-   "desc": "",
+   "desc": "Le \"mont-de-piété\" de la cité phocéenne proposait ce vendredi 4 décembre 2026 au palais du Pharo un catalogue de 197 articles, mis en gage et jamais récupérés, mis à prix entre 10 et 7 000 €.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/la-vente-prestige-du-credit-municipal-de-marseille-au-palais-du-pharo-ce-vendredi-4-decembre-2026-a-1796415761_460cd7e7f21b6aa0cd7e7f21bde0cdv_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/region/156761941351215/incendie-de-lestaque-a-marseille-un-an-et-demi-apres-nouvel-hiver-en-vue-dans-les-bungalows-de-chateau-bovis": {
    "url": "https://www.laprovence.com/article/region/156761941351215/incendie-de-lestaque-a-marseille-un-an-et-demi-apres-nouvel-hiver-en-vue-dans-les-bungalows-de-chateau-bovis",
    "title": "Incendie de l'Estaque à Marseille : un an et demi après, nouvel hiver en vue dans les bungalows de Château-Bovis",
-   "desc": "",
+   "desc": "Depuis l'incendie de leur immeuble le 8 juillet 2025, les anciens locataires vivent dans des mobil-homes, sur un terrain en contrebas.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/stigmates-de-l-incendie-du-08-juillet-2025-sur-l-estaque-quartier-chateau-bovis-a-l-estaque-gare-sti-1796416977_1cca53a0c21b600da53a0c21bc3da5v_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/societe/20893459282135/un-appel-a-la-greve-lance-a-marseille-vers-deux-journees-noires-a-la-rtm-les-16-et-17-decembre": {
    "url": "https://www.laprovence.com/article/societe/20893459282135/un-appel-a-la-greve-lance-a-marseille-vers-deux-journees-noires-a-la-rtm-les-16-et-17-decembre",
    "title": "Un appel à la grève lancé à Marseille : vers deux \"journées noires\" à la RTM les 16 et 17 décembre ?",
-   "desc": "",
+   "desc": "Un communiqué, diffusé sur les réseaux sociaux par l'intersyndicale de la RTM, appelle le personnel à se mobiliser les 16 et 17 décembre prochains, face à un risque de \"déséquilibre financier\" qui compromettrait \"l'avenir\" de l'opérateur de transports. Ce dernier indique que des discussions sont toujours en cours.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/l-appel-a-la-mobilisation-pourrait-concerner-les-differents-reseaux-de-transports-de-la-rtm-metro-tr-1796461045_8a66257bc31b6ce66257bc31bb2762v_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/culture-loisirs/18235062798577/video-christophe-willem-de-passage-a-marseille-je-ne-sais-pas-etre-un-personnage": {
    "url": "https://www.laprovence.com/article/culture-loisirs/18235062798577/video-christophe-willem-de-passage-a-marseille-je-ne-sais-pas-etre-un-personnage",
    "title": "VIDÉO. Christophe Willem de passage à Marseille : \"Je ne sais pas être un personnage\"",
-   "desc": "",
+   "desc": "Le chanteur était à Marseille, mardi 1er décembre 2026, pour un showcase organisé par Radio Star. L’occasion de le rencontrer pour parler de son nouvel album tout juste sorti, \"Es-tu libre ?\", et de sa définition de la liberté.",
    "img": "https://medialb.ultimedia.com/multi/s3kfr/3pkq5l5-H.jpg",
    "rubric": "culture-loisirs"
   },
@@ -3205,6 +3149,62 @@
    "desc": "Après l'explosion qui a fait 5 blessés dont un grave sur la place Jean-Jaurès ce vendredi soir, le collectif des riverains de La Plaine a apporté son soutien aux victimes et a envoyé un mail aux autorités pour dénoncer la situation dans le quartier.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/manifestation-du-31-octobre-2026-a-marseille-fin-de-manifestation-feu-de-joie-sur-la-place-jean-jaur-1796427760_253515a236ea6393515a236ea0d351v_.jpg",
    "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/om/164730067907915/om-en-inferiorite-numerique-la-reserve-concede-le-nul-face-a-ales": {
+   "url": "https://www.laprovence.com/article/om/164730067907915/om-en-inferiorite-numerique-la-reserve-concede-le-nul-face-a-ales",
+   "title": "OM : en infériorité numérique, la réserve concède le nul face à Alès",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/football-national-2-om-vs-ales-au-stade-francis-turcan-a-martigues-051226pln02-1796496660_5f9c020f441b63dcc020f441b983d0v_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/1643731798826815/un-homme-grievement-blesse-apres-setre-jete-sous-un-train-a-marseille": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/1643731798826815/un-homme-grievement-blesse-apres-setre-jete-sous-un-train-a-marseille",
+   "title": "Un homme grièvement blessé après s'être jeté sous un train à Marseille",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/polytraumatisee-la-victime-a-ete-transportee-aux-urgences-avec-un-pronostic-vital-engage-1796493089_58d092dd441b66cd092dd441b40e09v_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/sports/46917344655473/rugby-les-ambitions-communes-de-la-federation-francaise-et-cma-cgm-lies-par-un-nouveau-partenariat": {
+   "url": "https://www.laprovence.com/article/sports/46917344655473/rugby-les-ambitions-communes-de-la-federation-francaise-et-cma-cgm-lies-par-un-nouveau-partenariat",
+   "title": "Rugby : les ambitions communes de la Fédération française et CMA CGM, liés par un nouveau partenariat",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/a-partir-du-1er-juillet-2027-le-maillot-des-bleus-d-antoine-dupont-sera-barre-du-nom-de-cma-cgm-1796487069_262e6b78f21b61a2e6b78f21bfd2e6v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/region/57499194938139/en-images-explosion-mortelle-a-la-plaine-a-marseille-des-bougies-et-des-fleurs-deposees-par-des-passants": {
+   "url": "https://www.laprovence.com/article/region/57499194938139/en-images-explosion-mortelle-a-la-plaine-a-marseille-des-bougies-et-des-fleurs-deposees-par-des-passants",
+   "title": "EN IMAGES. Explosion mortelle à la Plaine à Marseille : des bougies et des fleurs déposées par des passants",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/une-centaine-de-personnes-se-sont-reunies-a-la-plaine-pour-rendre-hommage-au-jeune-etudiant-britanni-1796488468_87011f4c341b6ab011f4c341b8f011v_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/om/20853636296429/incidents-om-levski-sofia-les-groupes-de-supporters-organisent-un-rassemblement-contre-le-racisme-dimanche-avant-le-match-de-nice": {
+   "url": "https://www.laprovence.com/article/om/20853636296429/incidents-om-levski-sofia-les-groupes-de-supporters-organisent-un-rassemblement-contre-le-racisme-dimanche-avant-le-match-de-nice",
+   "title": "Incidents OM-Levski Sofia : les groupes de supporters organisent un rassemblement contre le racisme dimanche avant le match de Nice",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/football-uefa-europa-league-5e-journee-match-olympique-de-marseille-om-levski-sofia-bulgarie-au-stad-1796486294_c379a565a80b60879a565a80bfb79av_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/region/8849663339923214/je-dois-rappeler-que-je-suis-legitime-des-collegiennes-a-marseille-sensibilisees-a-la-mixite-dans-lindustrie": {
+   "url": "https://www.laprovence.com/article/region/8849663339923214/je-dois-rappeler-que-je-suis-legitime-des-collegiennes-a-marseille-sensibilisees-a-la-mixite-dans-lindustrie",
+   "title": "\"Je dois rappeler que je suis légitime\": des collégiennes à Marseille sensibilisées à la mixité dans l'industrie",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/17-eleves-de-3eme-recoivent-deux-marraines-de-l-association-elles-bougent-pour-l-orientation-1796485406_b7141e80a21b69b141e80a21b5e141v_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/region/25321609933285/une-centaine-de-manifestants-controles-a-marseille-des-objets-saisis-mais-aucune-interpellation": {
+   "url": "https://www.laprovence.com/article/region/25321609933285/une-centaine-de-manifestants-controles-a-marseille-des-objets-saisis-mais-aucune-interpellation",
+   "title": "Une centaine de manifestants contrôlés à Marseille, des objets saisis mais aucune interpellation",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/des-policiers-de-la-bac-ont-stoppe-le-cortege-compose-de-100-a-150-manifestants-a-marseille-1796481076_ee68b78f141b62378b78f141bf678bv_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/sports/2524511236786815/nage-en-eau-libre-defi-sportif-et-nettoyage-de-la-plage-au-menu-de-la-traversee-de-la-corniche": {
+   "url": "https://www.laprovence.com/article/sports/2524511236786815/nage-en-eau-libre-defi-sportif-et-nettoyage-de-la-plage-au-menu-de-la-traversee-de-la-corniche",
+   "title": "Nage en eau libre : défi sportif et nettoyage de la plage au menu de la Traversée de la Corniche",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/04/entre-deux-courses-les-participants-participeront-a-des-operations-de-nettoyage-de-la-plage-du-proph-1796405458_3d9e9b95f21b621ae9b95f21be4ae9v_.jpg",
+   "rubric": "sports"
   }
  }
 }
