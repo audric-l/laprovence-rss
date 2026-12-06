@@ -1,14 +1,10 @@
 {
  "france-monde": {
-  "https://www.laprovence.com/article/france-monde/1318960731121415/un-premier-sondage-donne-lisnard-au-second-tour-de-la-presidentielle": "2026-12-01T23:50:38+00:00",
   "https://www.laprovence.com/article/france-monde/1473985236094514/la-papouasie-nouvelle-guinee-rejette-lindependance-de-lile-de-bougainville": "2026-12-02T06:03:50+00:00",
   "https://www.laprovence.com/article/france-monde/2295249732042215/salvador-plus-de-500-membres-dun-gang-juges-collectivement": "2026-12-02T06:03:49+00:00",
   "https://www.laprovence.com/article/france-monde/2293986088560115/venezuela-la-presidente-annonce-des-graces-politiques-veut-renegocier-la-dette-exterieure": "2026-12-02T06:03:48+00:00",
   "https://www.laprovence.com/article/france-monde/2291406607529415/les-interdictions-de-fusils-dassaut-dans-la-ligne-de-mire-de-la-cour-supreme-americaine": "2026-12-02T06:03:47+00:00",
   "https://www.laprovence.com/article/france-monde/1340199846382614/presidentielle-les-dilemmes-de-gabriel-attal": "2026-12-02T06:03:46+00:00",
-  "https://www.laprovence.com/article/france-monde/1321569157790515/lacteur-britannique-michael-caine-geant-du-cinema-est-mort-a-93-ans": "2026-12-02T06:03:45+00:00",
-  "https://www.laprovence.com/article/france-monde/2289377477376615/retour-a-lelysee-macron-ne-dit-pas-non-sans-savoir-sil-sera-la-bonne-personne-au-bon-moment": "2026-12-02T06:03:44+00:00",
-  "https://www.laprovence.com/article/france-monde/1320164166591815/epr-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs": "2026-12-02T06:03:43+00:00",
   "https://www.laprovence.com/article/france-monde/32947896173013/warren-buffett-meurt-a-96-ans-le-monde-de-la-finance-en-deuil": "2026-12-02T08:49:51+00:00",
   "https://www.laprovence.com/article/france-monde/1578459710808214/guerre-en-ukraine-852-drones-abattus-3-morts-la-russie-sous-une-vague-d-attaques": "2026-12-02T08:49:50+00:00",
   "https://www.laprovence.com/article/france-monde/12125063937877/intrusion-de-francais-sur-un-site-archeologique-au-chili-tolle-possibles-degats-on-rembobine-l-affaire": "2026-12-02T08:49:49+00:00",
@@ -199,16 +195,13 @@
   "https://www.laprovence.com/article/france-monde/81623561428346/venezuela-le-convoi-de-lopposante-machado-caillasse-rodriguez-appelle-au-calme": "2026-12-06T14:23:02+00:00",
   "https://www.laprovence.com/article/france-monde/53230913756927/budget-le-senat-soppose-frontalement-au-gouvernement-sur-le-photovoltaique": "2026-12-06T19:12:38+00:00",
   "https://www.laprovence.com/article/france-monde/2688351183083615/paris-rend-hommage-et-donne-une-avenue-a-malik-oussekine-tue-par-la-police-il-y-a-40-ans": "2026-12-06T19:12:37+00:00",
-  "https://www.laprovence.com/article/france-monde/9676772720830914/en-croatie-le-celebre-carnet-du-paysan-parti-chasser-les-autographes": "2026-12-06T19:12:36+00:00"
+  "https://www.laprovence.com/article/france-monde/9676772720830914/en-croatie-le-celebre-carnet-du-paysan-parti-chasser-les-autographes": "2026-12-06T19:12:36+00:00",
+  "https://www.laprovence.com/article/france-monde/1640708769435814/ligue-1-lom-assomme-nice-sur-le-fil-et-passe-deuxieme": "2026-12-06T22:42:27+00:00",
+  "https://www.laprovence.com/article/france-monde/59209697115456/qualifications-de-leuro-2028-la-france-dans-le-groupe-de-la-tchequie-ou-de-lirlande": "2026-12-06T22:42:26+00:00",
+  "https://www.laprovence.com/article/france-monde/59562405372192/gambie-au-pouvoir-depuis-10-ans-le-president-barrow-rempile-pour-cinq-ans": "2026-12-06T22:42:25+00:00",
+  "https://www.laprovence.com/article/france-monde/41255003595282/un-petit-avion-transportant-trois-personnes-s-abime-en-mer-au-large-de-l-espagne-les-passagers-recherches": "2026-12-06T22:42:24+00:00"
  },
  "france-monde_items": {
-  "https://www.laprovence.com/article/france-monde/1318960731121415/un-premier-sondage-donne-lisnard-au-second-tour-de-la-presidentielle": {
-   "url": "https://www.laprovence.com/article/france-monde/1318960731121415/un-premier-sondage-donne-lisnard-au-second-tour-de-la-presidentielle",
-   "title": "Un premier sondage donne Lisnard au second tour de la présidentielle",
-   "desc": "Un sondage publié mardi soir donne pour la première fois le candidat libéral David Lisnard au second tour de l'élection présidentielle, s'il était le seul prétendant à l'Élysée de la droite et du centre",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/313b77bea017746f015f09cf98c3c4e3d7c55fb3.jpg",
-   "rubric": "france-monde"
-  },
   "https://www.laprovence.com/article/france-monde/1473985236094514/la-papouasie-nouvelle-guinee-rejette-lindependance-de-lile-de-bougainville": {
    "url": "https://www.laprovence.com/article/france-monde/1473985236094514/la-papouasie-nouvelle-guinee-rejette-lindependance-de-lile-de-bougainville",
    "title": "La Papouasie-Nouvelle-Guinée rejette l'indépendance de l'île de Bougainville",
@@ -242,27 +235,6 @@
    "title": "Présidentielle : Attal veut donner \"un temps d'avance\" à la France et justifie les raisons de sa candidature",
    "desc": "Testé à 3 % d'intentions de vote dans les hypothèses sondagières les moins favorables, Gabriel Attal entend mener sa campagne présidentielle \"jusqu'à son terme\", présentant mercredi sa \"vision pour la France\" et militant de nouveau pour une primaire avec la droite, alors que la question de son retrait alimente déjà les conversations, y compris parmi ses soutiens",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d4d120c89b22cc5ec60989e9cbe12f4d30154104.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1321569157790515/lacteur-britannique-michael-caine-geant-du-cinema-est-mort-a-93-ans": {
-   "url": "https://www.laprovence.com/article/france-monde/1321569157790515/lacteur-britannique-michael-caine-geant-du-cinema-est-mort-a-93-ans",
-   "title": "L'acteur britannique Michael Caine, \"géant\" du cinéma, est mort à 93 ans",
-   "desc": "\"Géant\", \"titan\" : les hommages se multiplient après l'annonce de la mort mardi à Londres à l'âge de 93 ans de l'acteur britannique Michael Caine, une légende du cinéma",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/83dbe33da6a7d208c92409e54aa8006f24964c50.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/2289377477376615/retour-a-lelysee-macron-ne-dit-pas-non-sans-savoir-sil-sera-la-bonne-personne-au-bon-moment": {
-   "url": "https://www.laprovence.com/article/france-monde/2289377477376615/retour-a-lelysee-macron-ne-dit-pas-non-sans-savoir-sil-sera-la-bonne-personne-au-bon-moment",
-   "title": "Retour à l'Élysée : Macron ne dit pas non, sans savoir s'il sera \"la bonne personne au bon moment\"",
-   "desc": "Emmanuel Macron, qui achèvera en mai son second mandat, n'a pas fermé dans une interview diffusée mardi la porte à une nouvelle candidature à l'Élysée lorsqu'il le pourra, disant toutefois ne pas savoir encore s'il sera \"la bonne personne au bon moment\"",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/18cb6f02a1f1ce85f109e40b37c9ded13bd872f6.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1320164166591815/epr-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs": {
-   "url": "https://www.laprovence.com/article/france-monde/1320164166591815/epr-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs",
-   "title": "EPR : Macron va annoncer \"dans quelques jours\" huit nouveaux réacteurs",
-   "desc": "Emmanuel Macron a affirmé mardi qu'il annoncerait \"dans quelques jours\" huit nouveaux grands réacteurs nucléaires, après les six annoncés en 2022, avec l'espoir de faire de l'électricité nucléaire l'un des \"atouts\" de la France dans la course à l'IA",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2cc3e16d2d9f328f86938db51521b44725efc054.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/32947896173013/warren-buffett-meurt-a-96-ans-le-monde-de-la-finance-en-deuil": {
@@ -1451,35 +1423,35 @@
   "https://www.laprovence.com/article/france-monde/36686940454464/le-chef-de-lunrwa-appelle-les-pays-du-golfe-a-laide-face-au-deficit-de-financement": {
    "url": "https://www.laprovence.com/article/france-monde/36686940454464/le-chef-de-lunrwa-appelle-les-pays-du-golfe-a-laide-face-au-deficit-de-financement",
    "title": "Le chef de l'UNRWA appelle les pays du Golfe à l'aide face au déficit de financement",
-   "desc": "",
+   "desc": "Le chef de l'agence de l'ONU pour les réfugiés palestiniens (UNRWA) a dit dimanche espérer une aide des pays du Golfe, alors qu'un déficit de financement menace la capacité de l'organisation à poursuivre ses activités",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/904b316f59679aa3f6d3ae4a1cd9a86f70989b1a.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/2681887896301815/inondations-au-nepal-les-premieres-victimes-identifiees-par-adn-rendues-a-leurs-proches": {
    "url": "https://www.laprovence.com/article/france-monde/2681887896301815/inondations-au-nepal-les-premieres-victimes-identifiees-par-adn-rendues-a-leurs-proches",
    "title": "Inondations au Népal : les premières victimes identifiées par ADN rendues à leurs proches",
-   "desc": "",
+   "desc": "Des familles ont reçu dimanche les dépouilles de leurs proches décédés dans les inondations géantes survenues en août au Népal, après les premiers résultats de tests ADN, plus de trois mois après la catastrophe",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ff46a5444c3bd80563841e61d4b66a6e7cce21e3.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/25238924105897/rdc-lescalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola": {
    "url": "https://www.laprovence.com/article/france-monde/25238924105897/rdc-lescalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola",
    "title": "RDC : l'escalade de la violence rend \"presque impossible\" la lutte contre Ebola",
-   "desc": "",
+   "desc": "L'Organisation mondiale de la santé (OMS) a averti dimanche que l'escalade de la violence en République démocratique du Congo rendait \"presque impossible\" la lutte contre l'épidémie d'Ebola qui fait rage dans le pays",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/4269c9e22e7184feb7755940695080b2e1a62972.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/21943866110738/un-an-apres-laustralie-rend-hommage-aux-victimes-de-la-fusillade-de-bondi": {
    "url": "https://www.laprovence.com/article/france-monde/21943866110738/un-an-apres-laustralie-rend-hommage-aux-victimes-de-la-fusillade-de-bondi",
    "title": "Un an après, l'Australie rend hommage aux victimes de la fusillade de Bondi",
-   "desc": "",
+   "desc": "Des milliers de personnes se sont rassemblées dimanche sur la plage de Bondi à Sydney pour rendre hommage aux victimes de l'attentat lors d'une fête juive il y a bientôt un an, la pire fusillade de masse en Australie depuis des décennies",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ccb671a83075f454a48873e0919b4ccd15f2ea0b.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1250405703186214/israel-annoncer-un-gouvernement-ou-poursuivre-les-tractations-lheure-du-choix-pour-eisenkot": {
    "url": "https://www.laprovence.com/article/france-monde/1250405703186214/israel-annoncer-un-gouvernement-ou-poursuivre-les-tractations-lheure-du-choix-pour-eisenkot",
-   "title": "Israël: annoncer un gouvernement ou poursuivre les tractations, l'heure du choix pour Eisenkot",
-   "desc": "L'ancien général israélien Gadi Eisenkot doit annoncer dimanche s'il a réussi à former un gouvernement ou s'il a besoin d'un délai supplémentaire pour continuer les tractations, alors que la réponse de potentiels partenaires de coalition ultra-orthodoxes juifs se fait attendre",
+   "title": "Israël : Eisenkot annonce un gouvernement minoritaire pour remplacer Netanyahu",
+   "desc": "L'ancien général israélien Gadi Eisenkot a annoncé dimanche être en mesure de succéder au Premier ministre sortant Benjamin Netanyahu en formant dans les prochains jours un \"gouvernement d'urgence\" minoritaire, qu'il chercherait à élargir par la suite",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8b19cb815f10de29173ca02930a418821b46af4a.jpg",
    "rubric": "france-monde"
   },
@@ -1493,7 +1465,7 @@
   "https://www.laprovence.com/article/france-monde/96685617944857/le-president-libanais-avertit-des-consequences-dune-escalade-apres-les-manifestations-du-hezbollah": {
    "url": "https://www.laprovence.com/article/france-monde/96685617944857/le-president-libanais-avertit-des-consequences-dune-escalade-apres-les-manifestations-du-hezbollah",
    "title": "Liban: nouvelles manifestations de partisans du Hezbollah après une mise en garde du président",
-   "desc": "Des partisans du Hezbollah ont mené dimanche soir, pour la sixième journée consécutive, des actions de protestation à Beyrouth contre un durcissement gouvernemental envers leur mouvement, malgré un appel du président libanais à ne pas aggraver les tensions dans le pays",
+   "desc": "Des partisans du Hezbollah ont bloqué dimanche soir la route de l'aéroport international de Beyrouth, protestant, pour la sixième journée consécutive, contre un durcissement gouvernemental envers leur mouvement, malgré un appel du président à ne pas aggraver les tensions dans le pays",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/dcbf38ffacee689f268a88615d5f54f40fbd0ec3.jpg",
    "rubric": "france-monde"
   },
@@ -1601,14 +1573,39 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/e1e782e2a37df7b3e6b20c9224864837ab7b7a21.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1640708769435814/ligue-1-lom-assomme-nice-sur-le-fil-et-passe-deuxieme": {
+   "url": "https://www.laprovence.com/article/france-monde/1640708769435814/ligue-1-lom-assomme-nice-sur-le-fil-et-passe-deuxieme",
+   "title": "Ligue 1 : l'OM assomme Nice sur le fil et passe deuxième",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/e55610a1c5040e270c3ecbb5d7feb6c7c2845be7.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/59209697115456/qualifications-de-leuro-2028-la-france-dans-le-groupe-de-la-tchequie-ou-de-lirlande": {
+   "url": "https://www.laprovence.com/article/france-monde/59209697115456/qualifications-de-leuro-2028-la-france-dans-le-groupe-de-la-tchequie-ou-de-lirlande",
+   "title": "Qualifications de l'Euro-2028 : la France dans le groupe de la Tchéquie ou de l'Irlande",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/178dde8958a37da844ac9b1ec9896c242cadf9c7.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/59562405372192/gambie-au-pouvoir-depuis-10-ans-le-president-barrow-rempile-pour-cinq-ans": {
+   "url": "https://www.laprovence.com/article/france-monde/59562405372192/gambie-au-pouvoir-depuis-10-ans-le-president-barrow-rempile-pour-cinq-ans",
+   "title": "Gambie : le président Barrow, réélu pour cinq ans, félicité par ses principaux rivaux",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/44431e4958c230a034a77eec7c09b49a7f02ed9b.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/41255003595282/un-petit-avion-transportant-trois-personnes-s-abime-en-mer-au-large-de-l-espagne-les-passagers-recherches": {
+   "url": "https://www.laprovence.com/article/france-monde/41255003595282/un-petit-avion-transportant-trois-personnes-s-abime-en-mer-au-large-de-l-espagne-les-passagers-recherches",
+   "title": "Un petit avion transportant trois personnes s’abîme en mer au large de l’Espagne, les passagers recherchés",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/l-avion-s-est-crashe-au-large-de-la-galice-en-espagne-1796584428_899f2363b51b67e9f2363b51bc3af2v_.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
   "https://www.laprovence.com/article/economie/2077744842600515/street-food-a-marseille-linventeur-du-crousty-et-un-celebre-kebab-debarquent-bientot-aux-terrasses-du-port": "2026-11-29T14:13:37+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/3453534457075614/mobilisation-du-28-novembre-a-marseille-16-interpellations-selon-la-prefecture-et-la-magie-de-noel-preservee": "2026-11-29T14:13:36+00:00",
-  "https://www.laprovence.com/article/politique/2016063147079515/la-semaine-a-marseille-prefete-mise-au-vert-om-en-transit-politiques-a-fond-sur-gta-l-heure-etait-aux-transhumances": "2026-11-29T14:13:35+00:00",
-  "https://www.laprovence.com/article/region/62572404854811/hockey-sur-glace-ligue-magnus-le-bout-du-tunnel-pour-marseille": "2026-11-29T14:13:34+00:00",
-  "https://www.laprovence.com/article/culture-loisirs/2058054734005815/dans-une-histoire-de-serial-killers-dantoine-renand-un-tueur-en-serie-peut-en-cacher-un-autre": "2026-11-29T14:13:33+00:00",
   "https://www.laprovence.com/article/om/41473916551565/les-supporters-de-lom-qualifies-de-sales-singes-dans-une-banderole-raciste-des-ultras-de-la-lazio-rome": "2026-11-29T19:09:32+00:00",
   "https://www.laprovence.com/article/culture-loisirs/2094599005789515/marseille-au-chambord-la-braderie-solidaire-d-affiches-de-cinema-fait-le-plein-au-profit-de-cultures-du-coeur-13": "2026-11-29T19:09:31+00:00",
   "https://www.laprovence.com/article/om/3731462190789314/om-enchainer-les-matches-me-fait-beaucoup-de-bien-savoure-ulisses-garcia-apres-la-victoire-contre-auxerre": "2026-11-29T19:09:30+00:00",
@@ -1803,7 +1800,10 @@
   "https://www.laprovence.com/article/faits-divers-justice/2697157413696715/deux-superettes-braquees-en-quelques-heures-a-marseille": "2026-12-06T19:12:31+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/1467334019354714/explosion-a-la-plaine-a-marseille-lexploitation-des-cameras-na-rien-donne-de-probant": "2026-12-06T19:12:30+00:00",
   "https://www.laprovence.com/article/sports/1723001532627915/football-regional-2-septemes-arrache-un-nul-frustrant-face-a-l-ua-valettoise": "2026-12-06T19:12:29+00:00",
-  "https://www.laprovence.com/article/sports/34944780313076/combat-le-marseillais-nordine-mahieddine-remporte-le-senshi-34-a-varna-en-bulgarie": "2026-12-06T19:12:28+00:00"
+  "https://www.laprovence.com/article/sports/34944780313076/combat-le-marseillais-nordine-mahieddine-remporte-le-senshi-34-a-varna-en-bulgarie": "2026-12-06T19:12:28+00:00",
+  "https://www.laprovence.com/article/sports/61988063110131/rugby-top-14-toulon-assure-lessentiel-contre-lubb": "2026-12-06T22:42:27+00:00",
+  "https://www.laprovence.com/article/region/1728974713759815/au-musee-dhistoire-marseille-une-ville-avec-une-histoire-exceptionnelle-se-raconte-par-ses-visages": "2026-12-06T22:42:26+00:00",
+  "https://www.laprovence.com/article/sports/2704123064679815/football-regional-3-score-de-parite-dans-le-duel-au-sommet-entre-l-etoile-huveaune-et-gap": "2026-12-06T22:42:25+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/economie/2077744842600515/street-food-a-marseille-linventeur-du-crousty-et-un-celebre-kebab-debarquent-bientot-aux-terrasses-du-port": {
@@ -1819,27 +1819,6 @@
    "desc": "Au lendemain de l’acte VII de la mobilisation contre la vie chère, le bilan de la préfecture de police déléguée fait état de 16 personnes interpellées, essentiellement pour attroupement, visage dissimulé, rébellion, infraction à la législation sur les armes, mais aussi violences contre personne dépositaire de l’autorité publique et outrage.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/29/acte-vii-des-manifestations-contre-la-vie-chere-autour-du-bd-longchamp-a-marseille-manifestation-281-1795945794_9dbd85540b0b681cd85540b0b55cd8v_.jpg",
    "rubric": "faits-divers-justice"
-  },
-  "https://www.laprovence.com/article/politique/2016063147079515/la-semaine-a-marseille-prefete-mise-au-vert-om-en-transit-politiques-a-fond-sur-gta-l-heure-etait-aux-transhumances": {
-   "url": "https://www.laprovence.com/article/politique/2016063147079515/la-semaine-a-marseille-prefete-mise-au-vert-om-en-transit-politiques-a-fond-sur-gta-l-heure-etait-aux-transhumances",
-   "title": "La semaine à Marseille : préfète mise au vert, OM en transit, politiques à fond sur GTA… L’heure était aux transhumances",
-   "desc": "Chaque dimanche, on refait le tour de l’actualité locale à Marseille. Morceaux choisis de différentes nouvelles de cette semaine du 23 novembre 2026 avec un brin de dérision (ou pas).",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/28/centre-d-entrainement-rld-la-commanderie-nouveau-nouveau-logo-de-l-om-entrainement-de-l-om-nouveau-l-1795897010_0fd59d7fe50b6f2e59d7fe50bd6e59v_.jpg",
-   "rubric": "politique"
-  },
-  "https://www.laprovence.com/article/region/62572404854811/hockey-sur-glace-ligue-magnus-le-bout-du-tunnel-pour-marseille": {
-   "url": "https://www.laprovence.com/article/region/62572404854811/hockey-sur-glace-ligue-magnus-le-bout-du-tunnel-pour-marseille",
-   "title": "Hockey sur glace - Ligue Magnus : le bout du tunnel pour Marseille ?",
-   "desc": "Rassurés par leur victoire à Nice vendredi (1-4), les Spartiates reçoivent ce dimanche les Boxers de Bordeaux, giflés à Rouen (9-2).",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/28/suppleant-libor-kasik-blesse-florian-gourdin-a-livre-une-solide-prestation-a-nice-1795887949_aac63b060b0b69ec63b060b0b62d63v_.jpg",
-   "rubric": "region"
-  },
-  "https://www.laprovence.com/article/culture-loisirs/2058054734005815/dans-une-histoire-de-serial-killers-dantoine-renand-un-tueur-en-serie-peut-en-cacher-un-autre": {
-   "url": "https://www.laprovence.com/article/culture-loisirs/2058054734005815/dans-une-histoire-de-serial-killers-dantoine-renand-un-tueur-en-serie-peut-en-cacher-un-autre",
-   "title": "Dans \"Une histoire de serial killers\" d'Antoine Renand, un tueur en série peut en cacher un autre",
-   "desc": "Un tueur en série découvre qu'on imite ses crimes. Il pourchasse celui qui ose signer à sa place. Et Antoine Renand de signer, avec \"Une histoire de serial killers\", un polar vertigineux d'inventivité.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/29/antoine-renand-1795939001_3ba7e16b590b63fa7e16b590be5b7ev_.jpg",
-   "rubric": "culture-loisirs"
   },
   "https://www.laprovence.com/article/om/41473916551565/les-supporters-de-lom-qualifies-de-sales-singes-dans-une-banderole-raciste-des-ultras-de-la-lazio-rome": {
    "url": "https://www.laprovence.com/article/om/41473916551565/les-supporters-de-lom-qualifies-de-sales-singes-dans-une-banderole-raciste-des-ultras-de-la-lazio-rome",
@@ -3145,9 +3124,9 @@
   },
   "https://www.laprovence.com/article/om/2699851904420215/direct-laprovence-direct-om-nice-un-choc-pour-retrouver-le-podium-suivez-lavant-match": {
    "url": "https://www.laprovence.com/article/om/2699851904420215/direct-laprovence-direct-om-nice-un-choc-pour-retrouver-le-podium-suivez-lavant-match",
-   "title": "DIRECT. OM-Nice : Gouiri en pointe, Paixao sur l'aile gauche, Genesio aligne son équipe type… suivez l'avant-match",
+   "title": "OM-Nice : un bijou d’Hojbjerg permet aux Marseillais de grimper à la deuxième place",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/amine-gouiri-igor-paixao-et-les-olympiens-doivent-repartir-de-l-avant-en-ligue-1-1796583246_658b08daea0b6498b08daea0b0d8b0v_.jpg",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/l-olympique-de-marseille-om-vs-l-ogc-nice-au-cepac-velodrome-pour-la-13e-journee-de-ligue-1-061226pl-1796593948_a4f15af8d51b6b8f15af8d51b8cf15v_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/faits-divers-justice/80977042495545/piotr-etudiant-britannique-dans-tous-les-coeurs-apres-son-deces-ce-vendredi-a-la-plaine-a-marseille": {
@@ -3174,21 +3153,21 @@
   "https://www.laprovence.com/article/societe/47282010142983/lassociation-le-chant-des-voiles-engagee-a-rendre-la-mer-accessible-aux-marseillais": {
    "url": "https://www.laprovence.com/article/societe/47282010142983/lassociation-le-chant-des-voiles-engagee-a-rendre-la-mer-accessible-aux-marseillais",
    "title": "L'association \"Le Chant des Voiles\" engagée à \"rendre la mer accessible aux Marseillais\"",
-   "desc": "",
+   "desc": "L'association marseillaise le Chant des Voiles propose depuis deux ans des sorties nocturnes d'été et d'hiver. C'est l'occasion pour tous les Marseillais, de découvrir la cité phocéenne autrement ainsi que la mer et ses fonds marins.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/c-1796578372_98a5c01b851b6bca5c01b851b70b5cv_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/faits-divers-justice/2697157413696715/deux-superettes-braquees-en-quelques-heures-a-marseille": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/2697157413696715/deux-superettes-braquees-en-quelques-heures-a-marseille",
    "title": "Deux supérettes braquées en quelques heures à Marseille",
-   "desc": "",
+   "desc": "Un magasin Spar dans le 13e arrondissement et le Carrefour City du boulevard Baille, dans le 5e, ont fait l’objet d’un vol à main armée coup sur coup samedi après-midi 5 décembre dernier.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/au-carrefour-city-du-boulevard-baille-l-homme-qui-s-est-fait-remettre-la-caisse-a-pretendu-avoir-une-1796578104_8d164bc1951b651264bc1951b35264v_.jpg",
    "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/faits-divers-justice/1467334019354714/explosion-a-la-plaine-a-marseille-lexploitation-des-cameras-na-rien-donne-de-probant": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/1467334019354714/explosion-a-la-plaine-a-marseille-lexploitation-des-cameras-na-rien-donne-de-probant",
    "title": "Explosion à la Plaine à Marseille : \"L'exploitation des caméras n'a rien donné de probant\"",
-   "desc": "",
+   "desc": "Au surlendemain du drame de la place Jean Jaurès, les investigations se poursuivent, mais à ce stade ni les témoignages recueillis ni les images de vidéosurveillance n’ont permis d’avancées majeures.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/manifestation-du-5-decembre-2026-a-marseille-avec-hommage-a-la-personne-decede-place-jean-jaures-hie-1796577384_365d984a541b63a5d984a541b0e5d9v_.jpg",
    "rubric": "faits-divers-justice"
   },
@@ -3204,6 +3183,27 @@
    "title": "Combat : le Marseillais Nordine Mahieddine remporte le Senshi 34 à Varna, en Bulgarie",
    "desc": "Le marseillais de 36 ans, combattant le plus expérimenté du plateau, a remporté le trophée du Senshi 34. Il s'est imposé en finale face au Néerlandais Sem van der Lans, au terme d'un parcours remarquable.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/a-36-ans-nordine-mahieddine-fait-preuve-d-une-longevite-remarquable-1796568931_775ebdc6751b68b5ebdc6751b5f5ebv_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/sports/61988063110131/rugby-top-14-toulon-assure-lessentiel-contre-lubb": {
+   "url": "https://www.laprovence.com/article/sports/61988063110131/rugby-top-14-toulon-assure-lessentiel-contre-lubb",
+   "title": "Rugby - Top 14 : Toulon assure l'essentiel contre l'UBB",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/toulon-1796595974_15d116fed51b649d116fed51b0dd11v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/region/1728974713759815/au-musee-dhistoire-marseille-une-ville-avec-une-histoire-exceptionnelle-se-raconte-par-ses-visages": {
+   "url": "https://www.laprovence.com/article/region/1728974713759815/au-musee-dhistoire-marseille-une-ville-avec-une-histoire-exceptionnelle-se-raconte-par-ses-visages",
+   "title": "Au Musée d'Histoire, Marseille, \"une ville avec une histoire exceptionnelle\" se raconte par ses visages",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/l-exposition-retrace-l-identite-collective-de-marseille-chacun-peut-s-y-reconnaitre-1796578333_522dd254c21b6362dd254c21b0a2ddv_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/sports/2704123064679815/football-regional-3-score-de-parite-dans-le-duel-au-sommet-entre-l-etoile-huveaune-et-gap": {
+   "url": "https://www.laprovence.com/article/sports/2704123064679815/football-regional-3-score-de-parite-dans-le-duel-au-sommet-entre-l-etoile-huveaune-et-gap",
+   "title": "Football - Régional 3 : score de parité dans le duel au sommet entre l’Étoile Huveaune et Gap",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/06/gap-foot-a-pris-un-bon-point-chez-son-concurrent-direct-1796585070_4cf6b821b51b63007b821b51b0407bv_.jpg",
    "rubric": "sports"
   }
  }
