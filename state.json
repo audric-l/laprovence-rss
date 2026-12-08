@@ -26,9 +26,6 @@
   "https://www.laprovence.com/article/france-monde/2406544146567415/indonesie-appel-a-la-retenue-apres-11-morts-en-lien-avec-des-revendications-independantistes-en-papouasie": "2026-12-03T13:16:50+00:00",
   "https://www.laprovence.com/article/france-monde/2404616227950515/a-mayotte-policiers-et-gendarmes-mobilises-pour-insecuriser-les-delinquants": "2026-12-03T13:16:49+00:00",
   "https://www.laprovence.com/article/france-monde/1437166872716915/le-sri-lanka-obtient-une-tranche-de-340-millions-de-dollars-du-fmi": "2026-12-03T13:16:48+00:00",
-  "https://www.laprovence.com/article/france-monde/13625381191845/le-patron-du-medef-salue-la-philosophie-liberale-de-david-lisnard": "2026-12-03T13:16:47+00:00",
-  "https://www.laprovence.com/article/sports/76336055467013/mondiaux-petit-bassin-on-a-ete-battus-par-dieu-leon-marchand-fait-tomber-le-record-de-france-du-200m-papillon": "2026-12-03T13:16:46+00:00",
-  "https://www.laprovence.com/article/france-monde/2404159181513115/une-marche-aux-flambeaux-des-travailleurs-du-commerce-reunit-800-personnes-a-paris": "2026-12-03T13:16:45+00:00",
   "https://www.laprovence.com/article/france-monde/1471141408471815/corruption-contrebande-trump-les-points-cles-de-laudition-de-jensen-huang-au-congres-americain": "2026-12-03T17:58:12+00:00",
   "https://www.laprovence.com/article/france-monde/42578105915656/au-proces-des-dubai-papers-la-defense-sindigne-de-requisitions-excessives": "2026-12-03T17:58:11+00:00",
   "https://www.laprovence.com/article/france-monde/1470657062737415/proces-dun-double-homicide-a-lyon-cest-pas-moi-le-fou-qui-ai-fait-ca": "2026-12-03T17:58:10+00:00",
@@ -199,7 +196,10 @@
   "https://www.laprovence.com/article/france-monde/58191930155535/au-nigeria-la-desolation-dans-les-villages-cibles-dattaques-meurtrieres": "2026-12-08T00:26:55+00:00",
   "https://www.laprovence.com/article/france-monde/52172092515771/venezuela-des-eglises-vandalisees-en-represailles-au-pelerinage-de-machado": "2026-12-08T00:26:54+00:00",
   "https://www.laprovence.com/article/france-monde/2337930715789614/detention-prolongee-dun-letton-pour-le-boitier-espion-sur-un-ferry": "2026-12-08T00:26:53+00:00",
-  "https://www.laprovence.com/article/france-monde/2331378633851414/genocide-en-birmanie-lonu-appelle-a-briser-le-cycle-de-limpunite": "2026-12-08T00:26:52+00:00"
+  "https://www.laprovence.com/article/france-monde/2331378633851414/genocide-en-birmanie-lonu-appelle-a-briser-le-cycle-de-limpunite": "2026-12-08T00:26:52+00:00",
+  "https://www.laprovence.com/article/france-monde/2718618483866914/tokyo-sous-leau-comme-jamais-en-2026": "2026-12-08T04:53:13+00:00",
+  "https://www.laprovence.com/article/france-monde/2627206130196/zelensky-juge-la-russie-affaiblie-trump-menace-de-reduire-laide-a-lukraine": "2026-12-08T04:53:12+00:00",
+  "https://www.laprovence.com/article/france-monde/1841990610148715/en-saxe-anhalt-lextreme-droite-allemande-aux-portes-du-pouvoir-pour-la-premiere-fois": "2026-12-08T04:53:11+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/25568748089374/le-secteur-du-logement-depite-apres-labsence-de-compromis-sur-la-loi-logement": {
@@ -382,27 +382,6 @@
    "title": "Le Sri Lanka obtient une tranche de 340 millions de dollars du FMI",
    "desc": "Le Fonds monétaire international (FMI) a débloqué une tranche de prêt de 340 millions pour le Sri Lanka malgré le fait que le pays n'a pas rempli certaines de ses obligations prévues dans un accord conclu en 2023",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/6fe85971922cd7f2312b5551f537fafe4587e626.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/13625381191845/le-patron-du-medef-salue-la-philosophie-liberale-de-david-lisnard": {
-   "url": "https://www.laprovence.com/article/france-monde/13625381191845/le-patron-du-medef-salue-la-philosophie-liberale-de-david-lisnard",
-   "title": "Le patron du Medef salue la \"philosophie\" libérale de David Lisnard",
-   "desc": "\"La philosophie\" libérale du programme de David Lisnard, désormais en tête des sondages à droite pour la présidentielle, est conforme à la \"perspective de liberté\" économique souhaitée par le président du Medef, Patrick Martin, a déclaré ce dernier jeudi",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/242e8f7f9d1bc1c97cbf061ba6ee12dbbedadb4f.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/sports/76336055467013/mondiaux-petit-bassin-on-a-ete-battus-par-dieu-leon-marchand-fait-tomber-le-record-de-france-du-200m-papillon": {
-   "url": "https://www.laprovence.com/article/sports/76336055467013/mondiaux-petit-bassin-on-a-ete-battus-par-dieu-leon-marchand-fait-tomber-le-record-de-france-du-200m-papillon",
-   "title": "Mondiaux petit bassin : \"On a été battus par Dieu !\", Léon Marchand fait tomber le record de France du 200m papillon",
-   "desc": "Léon Marchand a battu le record de France du 200m papillon, ce jeudi 3 décembre lors des séries des Championnats du monde de natation en petit bassin de Pékin, envoyant un signal prometteur pour la finale.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/03/le-francais-leon-marchand-participe-a-sa-serie-du-200-m-papillon-masculin-lors-des-championnats-du-m-1796285487_3bc0b4e3211b62fc0b4e3211b03d0bv_.jpg",
-   "rubric": "sports"
-  },
-  "https://www.laprovence.com/article/france-monde/2404159181513115/une-marche-aux-flambeaux-des-travailleurs-du-commerce-reunit-800-personnes-a-paris": {
-   "url": "https://www.laprovence.com/article/france-monde/2404159181513115/une-marche-aux-flambeaux-des-travailleurs-du-commerce-reunit-800-personnes-a-paris",
-   "title": "Une marche aux flambeaux des travailleurs du commerce réunit 800 personnes à Paris",
-   "desc": "Une manifestation de salariés du commerce a réuni environ 800 personnes mercredi après-midi à Paris, sous forme d'une marche aux flambeaux qui n'a pas suscité d'incident, a indiqué une source policière",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/effb51b3c961984470bb1ce4b5993a7451403eb3.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1471141408471815/corruption-contrebande-trump-les-points-cles-de-laudition-de-jensen-huang-au-congres-americain": {
@@ -1563,21 +1542,21 @@
   "https://www.laprovence.com/article/france-monde/1438113403545514/genocide-en-birmanie-lonu-appelle-a-briser-le-cycle-de-limpunite": {
    "url": "https://www.laprovence.com/article/france-monde/1438113403545514/genocide-en-birmanie-lonu-appelle-a-briser-le-cycle-de-limpunite",
    "title": "Génocide en Birmanie : l'ONU appelle à \"briser le cycle de l'impunité\"",
-   "desc": "",
+   "desc": "Le Haut-Commissaire de l'ONU aux droits de l'homme a appelé lundi la Birmanie à \"briser le cycle de l'impunité\" après le jugement de la Cour internationale de justice (CIJ) reconnaissant le génocide des Rohingyas",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9c4db73f09c5f365fa1aebb3595929eba3c819d3.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/2789276562921115/zone-euro-le-futur-president-de-la-bce-appelle-les-pays-a-assainir-leurs-finances-publiques": {
    "url": "https://www.laprovence.com/article/france-monde/2789276562921115/zone-euro-le-futur-president-de-la-bce-appelle-les-pays-a-assainir-leurs-finances-publiques",
    "title": "Zone euro : le futur président de la BCE appelle les pays à assainir leurs finances publiques",
-   "desc": "",
+   "desc": "Les pays de la zone euro doivent assainir leurs finances publiques pour préserver la stabilité économique, a averti lundi Pablo Hernandez de Cos, appelé à prendre la tête de la Banque centrale européenne en février 2027",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/3ce9dc003b9863192a019bfdd756898e7f7b4365.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/58191930155535/au-nigeria-la-desolation-dans-les-villages-cibles-dattaques-meurtrieres": {
    "url": "https://www.laprovence.com/article/france-monde/58191930155535/au-nigeria-la-desolation-dans-les-villages-cibles-dattaques-meurtrieres",
    "title": "Au Nigeria, la désolation dans les villages cibles d'attaques meurtrières",
-   "desc": "",
+   "desc": "Un silence inquiétant a succédé à la bruyante animation de la vie villageoise. Au milieu des habitations en ruines, des postes de contrôle ont été érigés lundi par les forces de sécurité, après les attaques ayant fait plus de 80 morts dans le centre du Nigeria",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f1545974c9186ea102929c22ca5f8d58ea2e4a25.jpg",
    "rubric": "france-monde"
   },
@@ -1600,6 +1579,27 @@
    "title": "Génocide en Birmanie : l'ONU appelle à \"briser le cycle de l'impunité\"",
    "desc": "Le Haut-Commissaire de l'ONU aux droits de l'homme a appelé lundi la Birmanie à \"briser le cycle de l'impunité\" après le jugement de la Cour internationale de justice (CIJ) reconnaissant le génocide des Rohingyas",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9c4db73f09c5f365fa1aebb3595929eba3c819d3.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/2718618483866914/tokyo-sous-leau-comme-jamais-en-2026": {
+   "url": "https://www.laprovence.com/article/france-monde/2718618483866914/tokyo-sous-leau-comme-jamais-en-2026",
+   "title": "Tokyo sous l'eau comme jamais en 2026",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/4dc62ae1462ec4067cb01d0405ab8bb3c6bbc3bd.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/2627206130196/zelensky-juge-la-russie-affaiblie-trump-menace-de-reduire-laide-a-lukraine": {
+   "url": "https://www.laprovence.com/article/france-monde/2627206130196/zelensky-juge-la-russie-affaiblie-trump-menace-de-reduire-laide-a-lukraine",
+   "title": "Zelensky juge la Russie affaiblie, Trump menace de réduire l'aide à l'Ukraine",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/40f98d81e775238958bd1a98453766a6a0904a0c.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1841990610148715/en-saxe-anhalt-lextreme-droite-allemande-aux-portes-du-pouvoir-pour-la-premiere-fois": {
+   "url": "https://www.laprovence.com/article/france-monde/1841990610148715/en-saxe-anhalt-lextreme-droite-allemande-aux-portes-du-pouvoir-pour-la-premiere-fois",
+   "title": "En Saxe-Anhalt, l'extrême droite allemande aux portes du pouvoir pour la première fois",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f8eb1ec26c0eea1389db6f3573251ad12037c196.jpg",
    "rubric": "france-monde"
   }
  },
