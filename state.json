@@ -1,9 +1,6 @@
 {
  "france-monde": {
-  "https://www.laprovence.com/article/france-monde/8857391382616114/hippodromes-amenes-a-disparaitre-un-compromis-trouve-avec-france-galop": "2026-12-05T19:12:49+00:00",
-  "https://www.laprovence.com/article/france-monde/28492373625320/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting": "2026-12-05T19:12:48+00:00",
   "https://www.laprovence.com/article/france-monde/1659975703875615/espagne-le-barca-senvole-avant-de-defier-manchester-city-raphinha-centenaire": "2026-12-05T22:39:13+00:00",
-  "https://www.laprovence.com/article/france-monde/1659384364749915/ligue-1-le-paris-fc-et-lille-patinent-monaco-remonte": "2026-12-05T22:39:12+00:00",
   "https://www.laprovence.com/article/france-monde/1717102281910715/leurope-na-pas-lintention-disoler-lexclave-russe-de-kaliningrad-assure-barrot": "2026-12-06T14:23:22+00:00",
   "https://www.laprovence.com/article/france-monde/1341462518276214/mondiaux-petit-bassin-marchand-conclut-son-recital-le-relais-francais-en-bronze": "2026-12-06T14:23:21+00:00",
   "https://www.laprovence.com/article/france-monde/36686940454464/le-chef-de-lunrwa-appelle-les-pays-du-golfe-a-laide-face-au-deficit-de-financement": "2026-12-06T14:23:20+00:00",
@@ -199,35 +196,17 @@
   "https://www.laprovence.com/article/france-monde/1526864353153/proces-bollore-une-deuxieme-journee-consacree-aux-debats-proceduraux": "2026-12-10T01:25:59+00:00",
   "https://www.laprovence.com/article/france-monde/1260360151474514/paraguay-au-moins-onze-morts-dans-une-violente-tempete-nocturne": "2026-12-10T01:25:58+00:00",
   "https://www.laprovence.com/article/france-monde/29643919035515/maprimerenov-la-machine-a-renover-les-logements-a-lheure-des-economies-drastiques": "2026-12-10T01:25:57+00:00",
-  "https://www.laprovence.com/article/france-monde/2964256088929315/cest-pour-de-vrai-un-grave-accident-simule-au-mont-saint-michel": "2026-12-10T01:25:56+00:00"
+  "https://www.laprovence.com/article/france-monde/2964256088929315/cest-pour-de-vrai-un-grave-accident-simule-au-mont-saint-michel": "2026-12-10T01:25:56+00:00",
+  "https://www.laprovence.com/article/france-monde/1533327513262214/climat-2027-sera-tres-probablement-lannee-la-plus-chaude-sur-la-planete-selon-la-meteo-britannique": "2026-12-10T06:10:13+00:00",
+  "https://www.laprovence.com/article/france-monde/2985877861648715/israel-eisenkot-en-passe-de-detroner-netanyahu": "2026-12-10T06:10:12+00:00",
+  "https://www.laprovence.com/article/france-monde/1173826926520414/fragilise-le-patron-de-nvidia-jensen-huang-de-retour-au-congres": "2026-12-10T06:10:11+00:00"
  },
  "france-monde_items": {
-  "https://www.laprovence.com/article/france-monde/8857391382616114/hippodromes-amenes-a-disparaitre-un-compromis-trouve-avec-france-galop": {
-   "url": "https://www.laprovence.com/article/france-monde/8857391382616114/hippodromes-amenes-a-disparaitre-un-compromis-trouve-avec-france-galop",
-   "title": "Hippodromes amenés à disparaître : un compromis trouvé avec France Galop",
-   "desc": "Une des deux sociétés mères du PMU, qui avait prévu la suppression de nombreux hippodromes pour des raisons financières, a finalement revu sa copie, validée cette semaine par le gouvernement, après avoir provoqué une bronca dans le secteur hippique",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/7ae6e041cb7bb14dade54a02d486e16fd0602375.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/28492373625320/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting": {
-   "url": "https://www.laprovence.com/article/france-monde/28492373625320/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting",
-   "title": "Présidentielle : LFI doit \"impérativement élargir\" sa base électorale, lance Mélenchon en meeting",
-   "desc": "La France insoumise doit \"impérativement élargir\" sa \"base électorale\", qui lui permet \"pour l'instant (...) d'être au deuxième tour\" de l'élection présidentielle de 2027, a prévenu samedi le candidat insoumis Jean-Luc Mélenchon, lors d'un meeting au Havre (Seine-Maritime)",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/11fb82fc7dde94527da0594642e9a55523f02642.jpg",
-   "rubric": "france-monde"
-  },
   "https://www.laprovence.com/article/france-monde/1659975703875615/espagne-le-barca-senvole-avant-de-defier-manchester-city-raphinha-centenaire": {
    "url": "https://www.laprovence.com/article/france-monde/1659975703875615/espagne-le-barca-senvole-avant-de-defier-manchester-city-raphinha-centenaire",
    "title": "Espagne: le Barça s'envole avant de défier Manchester City, Raphinha centenaire",
    "desc": "Privé de son prodige Lamine Yamal, blessé à la cuisse droite, le FC Barcelone a logiquement balayé le Celta Vigo samedi (4-1) et s’est envolé en tête de la Liga en prenant provisoirement neuf points d’avance sur le Real Madrid",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/03a524cdd129d1990c6752465fb17cddea449b5b.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1659384364749915/ligue-1-le-paris-fc-et-lille-patinent-monaco-remonte": {
-   "url": "https://www.laprovence.com/article/france-monde/1659384364749915/ligue-1-le-paris-fc-et-lille-patinent-monaco-remonte",
-   "title": "Ligue 1 : le Paris FC et Lille patinent, Monaco remonte",
-   "desc": "Le Paris FC, face au Mans (0-0), et Lille, contre Auxerre (1-1), ont laissé filer des points et le Paris SG s'envoler en tête de la Ligue 1 samedi lors de la 13e journée, tandis que Monaco s'est invité sur le podium",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9a1ce0dbcd21a8959c582ffedb05534e36b649cb.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1717102281910715/leurope-na-pas-lintention-disoler-lexclave-russe-de-kaliningrad-assure-barrot": {
@@ -1527,22 +1506,22 @@
   },
   "https://www.laprovence.com/article/france-monde/62422566546051/colombie-le-president-denonce-un-attentat-dirige-contre-son-helicoptere-et-qui-a-fait-un-mort": {
    "url": "https://www.laprovence.com/article/france-monde/62422566546051/colombie-le-president-denonce-un-attentat-dirige-contre-son-helicoptere-et-qui-a-fait-un-mort",
-   "title": "Colombie: le président dénonce un attentat dirigé contre son hélicoptère et qui a fait un mort",
-   "desc": "",
+   "title": "Le président colombien dénonce un attentat dirigé contre son hélicoptère",
+   "desc": "Le président colombien Abelardo de la Espriella a annoncé mercredi qu'une personne avait été tuée et une autre grièvement blessée lors d'une attaque manquée au drone visant son hélicoptère, alors qu'il se rendait dans une région du sud-ouest du pays en proie à la violence",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/aa53675769aed2eec03a04f970af6435b1b8be52.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1328462070148514/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans": {
    "url": "https://www.laprovence.com/article/france-monde/1328462070148514/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
    "title": "Ginette Kolinka, survivante d'Auschwitz-Birkenau, est morte à 101 ans",
-   "desc": "",
+   "desc": "\"Une grande voix de la mémoire de la Shoah s’éteint\" : Ginette Kolinka, l'une des dernières survivantes du camp d'extermination d'Auschwitz-Birkenau, est décédée mercredi à l'âge de 101 ans, laissant un témoignage \"immortel\"",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/26fb3f9e20aa7d50270359e521d8874df95733d4.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/2969166298611615/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans-annonce-macron": {
    "url": "https://www.laprovence.com/article/france-monde/2969166298611615/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans-annonce-macron",
    "title": "Ginette Kolinka, survivante d'Auschwitz-Birkenau, est morte à 101 ans, annonce Macron",
-   "desc": "",
+   "desc": "Ginette Kolinka, l'une des dernières survivantes du camp d'extermination d'Auschwitz-Birkenau, est décédée mercredi à l'âge de 101 ans, a annoncé Emmanuel Macron, saluant sur X celle qui \"était la conscience d'un siècle\"",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/26fb3f9e20aa7d50270359e521d8874df95733d4.jpg",
    "rubric": "france-monde"
   },
@@ -1601,6 +1580,27 @@
    "desc": "\"C'est pour de vrai ?\" : les quelques touristes étrangers s'étant aventurés à pied mercredi sur la passerelle menant au Mont-Saint-Michel, ont assisté, surpris, à un exercice simulant un grave accident de circulation avec 46 victimes",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/7180523eb4d42619cb790b2b382e002672317e37.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1533327513262214/climat-2027-sera-tres-probablement-lannee-la-plus-chaude-sur-la-planete-selon-la-meteo-britannique": {
+   "url": "https://www.laprovence.com/article/france-monde/1533327513262214/climat-2027-sera-tres-probablement-lannee-la-plus-chaude-sur-la-planete-selon-la-meteo-britannique",
+   "title": "Climat: 2027 sera \"très probablement\" l'année la plus chaude sur la planète, selon la météo britannique",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9de9c2d3f26ae6f1d4252df193a7ac2f0d1eb1f8.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/2985877861648715/israel-eisenkot-en-passe-de-detroner-netanyahu": {
+   "url": "https://www.laprovence.com/article/france-monde/2985877861648715/israel-eisenkot-en-passe-de-detroner-netanyahu",
+   "title": "Israël : Eisenkot en passe de détrôner Netanyahu",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/1b51b305e56298d9c18d4b3cf36ad4ca292923af.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1173826926520414/fragilise-le-patron-de-nvidia-jensen-huang-de-retour-au-congres": {
+   "url": "https://www.laprovence.com/article/france-monde/1173826926520414/fragilise-le-patron-de-nvidia-jensen-huang-de-retour-au-congres",
+   "title": "Fragilisé, le patron de Nvidia Jensen Huang de retour au Congrès",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/90144448f5690b15bde23b9345a77c30286f660e.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
@@ -1609,8 +1609,6 @@
   "https://www.laprovence.com/article/politique/10393421106585/travail-famille-patrie-martine-vassal-reconnait-une-connerie-lors-du-debat-des-municipales-a-marseille": "2026-12-02T13:43:31+00:00",
   "https://www.laprovence.com/article/sports/50763060955275/championnats-du-monde-en-petit-bassin-la-marseillaise-beryl-gastaldello-en-finale-du-50m-papillon-et-demi-finale-du-100m-ce-mercredi": "2026-12-02T13:43:30+00:00",
   "https://www.laprovence.com/article/economie/1681478291189614/marseille-la-cote-bleue-une-boucherie-devenue-pilier-de-convivialite-dans-son-quartier-de-bonneveine-8e": "2026-12-02T13:43:29+00:00",
-  "https://www.laprovence.com/article/societe/1591501918099114/marseille-amour-du-quartier-sequelles-du-17-octobre-et-contraste-social-le-portrait-de-belsunce-par-ceux-qui-y-vivent": "2026-12-02T13:43:28+00:00",
-  "https://www.laprovence.com/article/region/1356026276944815/illuminations-creche-et-animations-les-festivites-de-noel-lancees-au-parc-de-maison-blanche-a-marseille": "2026-12-02T13:43:27+00:00",
   "https://www.laprovence.com/article/culture-loisirs/2368860534518215/a-marseille-du-rire-et-des-talents-avec-le-jamel-comedy-club": "2026-12-03T04:59:48+00:00",
   "https://www.laprovence.com/article/sports/2082827634695514/football-regional-1-leuga-ardziv-en-colle-dix-et-repart-de-lavant": "2026-12-03T04:59:47+00:00",
   "https://www.laprovence.com/article/region/76224028723154/marseille-les-seniors-remontes-par-laugmentation-du-prix-des-activites-par-le-maire-rn-des-11e-et-12e": "2026-12-03T04:59:46+00:00",
@@ -1803,7 +1801,9 @@
   "https://www.laprovence.com/article/economie/52533795791382/comment-sauver-le-commerce-a-marseille-les-professionnels-reclament-l-union-sacree-aux-elus-locaux": "2026-12-09T18:56:11+00:00",
   "https://www.laprovence.com/article/podcasts/78658239455448/podcast-concurrence-e-commerce-digitalisation-comment-maison-empereur-a-releve-les-defis-de-la-modernite": "2026-12-09T18:56:10+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/17739202813612/un-ex-policier-marseillais-juge-pour-la-vente-de-pres-de-2000-fichiers-risque-dix-ans-de-prison": "2026-12-10T01:26:12+00:00",
-  "https://www.laprovence.com/article/region/2960796527935915/marseille-une-residence-neuve-pensee-pour-le-vivre-ensemble-inauguree-a-malpasse": "2026-12-10T01:26:11+00:00"
+  "https://www.laprovence.com/article/region/2960796527935915/marseille-une-residence-neuve-pensee-pour-le-vivre-ensemble-inauguree-a-malpasse": "2026-12-10T01:26:11+00:00",
+  "https://www.laprovence.com/article/podcasts/1047592236522214/podcast-video-immobilier-neuf-le-bon-plan-est-il-devenu-introuvable-en-provence": "2026-12-10T06:10:13+00:00",
+  "https://www.laprovence.com/article/region/47631485272148/tramway-vers-la-belle-de-mai-a-marseille-le-projet-va-aboutir-mais-plus-tard-que-prevu": "2026-12-10T06:10:12+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/region/1785909763434814/les-salaries-de-la-blanchisserie-pamar-peuvent-retrouver-leur-emploi-a-marseille-au-terme-dune-lutte-historique": {
@@ -1840,20 +1840,6 @@
    "desc": "Alexandre Besozzi, à la tête de ce commerce et 25 ans de métier, élargit son prisme, en proposant à ses clients des rendez-vous festifs, comme une dégustation de foie gras d’Alsace prévue ce samedi 5 décembre.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/a-gauche-christophe-son-salarie-et-a-droite-alexandre-besozzi-photo-1-1796207303_f4f82e3b7cfa649f82e3b7cfa4df82v_.jpg",
    "rubric": "economie"
-  },
-  "https://www.laprovence.com/article/societe/1591501918099114/marseille-amour-du-quartier-sequelles-du-17-octobre-et-contraste-social-le-portrait-de-belsunce-par-ceux-qui-y-vivent": {
-   "url": "https://www.laprovence.com/article/societe/1591501918099114/marseille-amour-du-quartier-sequelles-du-17-octobre-et-contraste-social-le-portrait-de-belsunce-par-ceux-qui-y-vivent",
-   "title": "Marseille : amour du quartier, séquelles du 17 octobre et contraste social… le portrait de Belsunce par ceux qui y vivent",
-   "desc": "Autour de la présidente du CIQ Belsunce, Marie-Christine Bizot, les habitants pointent le manque de \"projets structurants\" et l’absence de \"concertation\" en plaidant pour \"plus d’attention\" à l’égard de leur quartier, centre malmené de la deuxième ville de France.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/les-habitants-de-belsunce-aiment-leur-quartier-et-esperent-pouvoir-participer-a-son-amelioration-en-1796198305_a38b5cfcfe0b6188b5cfcfe0b1c8b5v_.jpg",
-   "rubric": "societe"
-  },
-  "https://www.laprovence.com/article/region/1356026276944815/illuminations-creche-et-animations-les-festivites-de-noel-lancees-au-parc-de-maison-blanche-a-marseille": {
-   "url": "https://www.laprovence.com/article/region/1356026276944815/illuminations-creche-et-animations-les-festivites-de-noel-lancees-au-parc-de-maison-blanche-a-marseille",
-   "title": "Illuminations, crèche et animations : les festivités de Noël lancées au parc de Maison Blanche, à Marseille",
-   "desc": "La mairie des 9e et 10e arrondissements a ouvert la période des fêtes de fin d’année ce samedi 28 novembre 2026 avec une parade lumineuse, une crèche provençale et la présence du Père Noël, pour la plus grande joie des enfants.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/02/parmi-les-animations-prevues-pour-lancer-la-periode-des-fetes-dans-les-9e-et-10e-arrondissements-de-1796205385_d8b70c37ef0b6dcb70c37ef0b90c70v_.jpg",
-   "rubric": "region"
   },
   "https://www.laprovence.com/article/culture-loisirs/2368860534518215/a-marseille-du-rire-et-des-talents-avec-le-jamel-comedy-club": {
    "url": "https://www.laprovence.com/article/culture-loisirs/2368860534518215/a-marseille-du-rire-et-des-talents-avec-le-jamel-comedy-club",
@@ -3055,14 +3041,14 @@
   "https://www.laprovence.com/article/region/40164336984120/comment-sauver-le-commerce-a-marseille-pas-de-cheques-cadeaux-mais-des-aides-fiscales": {
    "url": "https://www.laprovence.com/article/region/40164336984120/comment-sauver-le-commerce-a-marseille-pas-de-cheques-cadeaux-mais-des-aides-fiscales",
    "title": "Comment sauver le commerce à Marseille :  pas de chèques-cadeaux mais des aides fiscales ?",
-   "desc": "",
+   "desc": "Invités à débattre dans les locaux de Grand Central ce lundi 7 décembre sur le thème \"comment sauver le commerce à Marseille ?\", les commerçants, qui tentent de mettre en place une tombola, demandent une zone franche urbaine. À défaut, ils pourraient bénéficier d'exonérations de charges.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/09/debat-de-la-provence-a-grand-central-sur-le-theme-comment-sauver-nos-commercants-apres-les-pillages-1796837001_8bbdcce5281b6ef8fcce5281bc980dv_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/om/1984509388384115/om-pierre-emile-hojbjerg-absent-de-lentrainement-avant-la-reception-du-celta-vigo-en-ligue-europa": {
    "url": "https://www.laprovence.com/article/om/1984509388384115/om-pierre-emile-hojbjerg-absent-de-lentrainement-avant-la-reception-du-celta-vigo-en-ligue-europa",
    "title": "VIDÉO OM : Pierre-Emile Højbjerg absent de l'entraînement avant la réception du Celta Vigo en Ligue Europa",
-   "desc": "",
+   "desc": "Le milieu danois de l'OM Pierre-Emile Højbjerg était absent de l'entraînement ce mercredi 9 décembre, à la veille de la réception du Celta Vigo en Ligue Europa.",
    "img": "https://medialb.ultimedia.com/multi/s3zrq/3fq5ul5-H.jpg",
    "rubric": "om"
   },
@@ -3204,6 +3190,20 @@
    "title": "Marseille : une résidence neuve pensée \"pour le vivre-ensemble\" inaugurée à Malpassé",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/09/urban-park-immeuble-13-eme-1796843533_2c9cdcb8181b600acdcb8181bd3acdv_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/podcasts/1047592236522214/podcast-video-immobilier-neuf-le-bon-plan-est-il-devenu-introuvable-en-provence": {
+   "url": "https://www.laprovence.com/article/podcasts/1047592236522214/podcast-video-immobilier-neuf-le-bon-plan-est-il-devenu-introuvable-en-provence",
+   "title": "PODCAST VIDÉO. Immobilier neuf : le bon plan est-il devenu introuvable en Provence ?",
+   "desc": "",
+   "img": "https://medialb.ultimedia.com/multi/s3z88/3fq3l53-H.jpg",
+   "rubric": "podcasts"
+  },
+  "https://www.laprovence.com/article/region/47631485272148/tramway-vers-la-belle-de-mai-a-marseille-le-projet-va-aboutir-mais-plus-tard-que-prevu": {
+   "url": "https://www.laprovence.com/article/region/47631485272148/tramway-vers-la-belle-de-mai-a-marseille-le-projet-va-aboutir-mais-plus-tard-que-prevu",
+   "title": "Tramway vers la Belle-de-Mai à Marseille : le projet va aboutir mais plus tard que prévu",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/09/un-temps-freine-le-projet-du-tramway-vers-la-belle-de-mai-3e-arrondissement-de-marseille-doit-etre-v-1796844458_a162a49aa91b60662a49aa91b0a62av_.jpg",
    "rubric": "region"
   }
  }
