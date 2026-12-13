@@ -23,8 +23,6 @@
   "https://www.laprovence.com/article/france-monde/96152975852109/le-gouvernement-coupe-de-moitie-sa-prevision-de-croissance-pour-2027-dans-la-derniere-ligne-droite-du-budget": "2026-12-09T18:56:14+00:00",
   "https://www.laprovence.com/article/france-monde/2933770832717715/trois-a-dix-ans-de-prison-pour-une-vaste-escroquerie-aux-cryptomonnaies": "2026-12-09T18:56:13+00:00",
   "https://www.laprovence.com/article/france-monde/65565870449924/israel-le-parlement-appele-a-voter-jeudi-sur-le-gouvernement-deisenkot": "2026-12-09T18:56:12+00:00",
-  "https://www.laprovence.com/article/france-monde/196343720861815/inde-deux-elephants-enroles-pour-traquer-un-tigre-en-cavale": "2026-12-09T18:56:11+00:00",
-  "https://www.laprovence.com/article/france-monde/63062684285378/liban-larmee-rouvre-des-routes-bloquees-par-les-partisans-du-hezbollah": "2026-12-09T18:56:10+00:00",
   "https://www.laprovence.com/article/france-monde/2984816816635115/fonction-publique-les-resultats-des-elections-professionnelles-attendus-sur-fond-de-crise-sociale": "2026-12-10T01:26:12+00:00",
   "https://www.laprovence.com/article/france-monde/67401324932438/les-ecologistes-votent-jusqua-dimanche-sur-laccord-de-coalition-avec-lfi": "2026-12-10T01:26:11+00:00",
   "https://www.laprovence.com/article/france-monde/1432929159777814/lukraine-et-leconomie-au-menu-de-la-conference-annuelle-de-vladimir-poutine": "2026-12-10T01:26:10+00:00",
@@ -199,7 +197,9 @@
   "https://www.laprovence.com/article/france-monde/399472735091414/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente": "2026-12-13T02:45:36+00:00",
   "https://www.laprovence.com/article/france-monde/1751079978250614/ligue-1-le-psg-roi-du-derby-lens-se-relance-a-nice": "2026-12-13T02:45:35+00:00",
   "https://www.laprovence.com/article/france-monde/49459357713691/israel-deux-manifestations-rivales-pour-et-contre-le-gouvernement-eisenkot": "2026-12-13T02:45:34+00:00",
-  "https://www.laprovence.com/article/france-monde/1715843990806914/budget-letat-et-ses-operateurs-a-nouveau-a-contribution-detaille-lescure": "2026-12-13T02:45:33+00:00"
+  "https://www.laprovence.com/article/france-monde/1715843990806914/budget-letat-et-ses-operateurs-a-nouveau-a-contribution-detaille-lescure": "2026-12-13T02:45:33+00:00",
+  "https://www.laprovence.com/article/france-monde/3256795902179115/echecs-le-nouveau-champion-du-monde-ouzbek-pret-a-ecrire-un-nouveau-chapitre": "2026-12-13T06:19:06+00:00",
+  "https://www.laprovence.com/article/france-monde/2281008885960615/macron-a-marie-galante-premier-president-sur-lile-depuis-giscard-destaing": "2026-12-13T06:19:05+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/44720992667849/deces-dune-jeune-femme-appelant-le-samu-rist-veut-soutenir-laugmentation-des-effectifs-doperateurs": {
@@ -361,20 +361,6 @@
    "title": "Israël : le Parlement appelé à voter jeudi sur le gouvernement d'Eisenkot",
    "desc": "Le Parlement israélien doit se prononcer jeudi sur le gouvernement formé par Gadi Eisenkot, en passe de détrôner Benjamin Netanyahu après avoir arraché de haute lutte un accord de coalition avec un parti ultra-orthodoxe",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8b19cb815f10de29173ca02930a418821b46af4a.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/196343720861815/inde-deux-elephants-enroles-pour-traquer-un-tigre-en-cavale": {
-   "url": "https://www.laprovence.com/article/france-monde/196343720861815/inde-deux-elephants-enroles-pour-traquer-un-tigre-en-cavale",
-   "title": "Inde: deux éléphants enrôlés pour traquer un tigre en cavale",
-   "desc": "Des commandos armés, des chèvres en guise d'appât et maintenant des éléphants. Les autorités du sud de l'Inde ont annoncé mercredi avoir enrôlé deux pachydermes dans la traque, toujours vaine, engagée pour rattraper un tigre en cavale",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/cbd7852e3a584132e7a4b346c73ab10da2ba8c09.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/63062684285378/liban-larmee-rouvre-des-routes-bloquees-par-les-partisans-du-hezbollah": {
-   "url": "https://www.laprovence.com/article/france-monde/63062684285378/liban-larmee-rouvre-des-routes-bloquees-par-les-partisans-du-hezbollah",
-   "title": "Liban : le Hezbollah bloque des routes plusieurs heures dans une démonstration de force",
-   "desc": "Le Hezbollah a bloqué mercredi pendant plusieurs heures des routes à Beyrouth et dans ses environs dans une démonstration de force contre les autorités qui \"menace la paix civile\", selon le président libanais Joseph Aoun",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/fcaf965d5863886d1469e1924498e8cea2223ad4.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/2984816816635115/fonction-publique-les-resultats-des-elections-professionnelles-attendus-sur-fond-de-crise-sociale": {
@@ -1569,9 +1555,9 @@
   },
   "https://www.laprovence.com/article/france-monde/2270048591112615/les-dirigeants-du-g20-arrivent-a-miami-pour-un-sommet-dans-le-golf-prive-de-trump": {
    "url": "https://www.laprovence.com/article/france-monde/2270048591112615/les-dirigeants-du-g20-arrivent-a-miami-pour-un-sommet-dans-le-golf-prive-de-trump",
-   "title": "Les dirigeants du G20 arrivent à Miami pour un sommet dans le golf privé de Trump",
+   "title": "Les dirigeants du G20 arrivent à Miami, Poutine attendu en visioconférence",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/91832fd29d5be9cd1958c5a588fe373e4ed1e6a9.jpg",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/Part-GTY-2309587427-1-1-0.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/399472735091414/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente": {
@@ -1584,14 +1570,14 @@
   "https://www.laprovence.com/article/france-monde/1751079978250614/ligue-1-le-psg-roi-du-derby-lens-se-relance-a-nice": {
    "url": "https://www.laprovence.com/article/france-monde/1751079978250614/ligue-1-le-psg-roi-du-derby-lens-se-relance-a-nice",
    "title": "Ligue 1: le PSG roi du derby, Lens se relance à Nice",
-   "desc": "",
+   "desc": "Le PSG a fait respecter sa loi à Paris et a facilement remporté le derby face au PFC au Parc des Princes (2-0), creusant l'écart en tête de la Ligue 1, alors que Lens s'est relancé avec une victoire à Nice (2-1), samedi lors de la 14e journée",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/3c3d97b2fcaeab802e638b7bcc88e6cae1bdaa73.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/49459357713691/israel-deux-manifestations-rivales-pour-et-contre-le-gouvernement-eisenkot": {
    "url": "https://www.laprovence.com/article/france-monde/49459357713691/israel-deux-manifestations-rivales-pour-et-contre-le-gouvernement-eisenkot",
    "title": "Israël : deux manifestations rivales pour et contre le gouvernement Eisenkot",
-   "desc": "",
+   "desc": "Des milliers de personnes ont participé samedi soir à Tel-Aviv à deux manifestations rivales, l'une en soutien au nouveau gouvernement du Premier ministre Gadi Eisenkot, l'autre contre, à l'appel de son prédécesseur, Benjamin Netanyahu",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f2c803f3de8702e7a9a1f6fffd7fab72b74f1a00.jpg",
    "rubric": "france-monde"
   },
@@ -1601,12 +1587,25 @@
    "desc": "Roland Lescure a détaillé samedi soir \"l'effort\" supplémentaire annoncé dans la semaine par Sébastien Lecornu pour tenir l'objectif des 5 % de déficit public dans le budget 2027. Un effort qui sera largement porté par l’État et ses opérateurs, avec plusieurs milliers de suppressions de postes en plus par rapport à la copie initiale",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5ebf31b5c1fcf0e73face617746d48774644434d.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/3256795902179115/echecs-le-nouveau-champion-du-monde-ouzbek-pret-a-ecrire-un-nouveau-chapitre": {
+   "url": "https://www.laprovence.com/article/france-monde/3256795902179115/echecs-le-nouveau-champion-du-monde-ouzbek-pret-a-ecrire-un-nouveau-chapitre",
+   "title": "Echecs : le nouveau champion du monde ouzbek prêt à écrire \"un nouveau chapitre\"",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/65d3ca808991d09a82c98d6814e5798f19bd7706.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/2281008885960615/macron-a-marie-galante-premier-president-sur-lile-depuis-giscard-destaing": {
+   "url": "https://www.laprovence.com/article/france-monde/2281008885960615/macron-a-marie-galante-premier-president-sur-lile-depuis-giscard-destaing",
+   "title": "Macron à Marie-Galante, premier président sur l'île depuis Giscard d'Estaing",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/73b3600525df87b25cf2e1972132c09cdf10d9fe.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
   "https://www.laprovence.com/article/sports/96017638902298/futsal-le-marseille-football-club-frappe-fort-dans-le-derby-face-aux-minots": "2026-12-05T22:39:13+00:00",
   "https://www.laprovence.com/article/region/64330482923664/manifestants-non-violents-important-dispositif-policier-brav-m-deployee-nouveau-samedi-de-mobilisation-a-marseille": "2026-12-05T22:39:12+00:00",
-  "https://www.laprovence.com/article/region/57927458319776/a-la-plaine-le-feu-de-joie-sest-transforme-en-cauchemar-comment-le-drame-est-survenu-ce-vendredi-a-marseille": "2026-12-05T22:39:11+00:00",
   "https://www.laprovence.com/article/om/1248860125534214/om-nice-jul-sinvite-sur-le-flocage-des-olympiens-pour-celebrer-la-sortie-de-son-dernier-album": "2026-12-06T14:23:22+00:00",
   "https://www.laprovence.com/article/sports/2614670486269715/football-regional-1-lus-endoume-et-leuga-ardziv-a-la-reconquete-des-coeurs": "2026-12-06T14:23:21+00:00",
   "https://www.laprovence.com/article/om/94802528801488/om-nice-kondogbia-fait-son-retour-dans-le-groupe-pour-le-derby": "2026-12-06T14:23:20+00:00",
@@ -1803,7 +1802,8 @@
   "https://www.laprovence.com/article/podcasts/28532142686378/podcast-jeux-olympiques-2030-rechauffement-climatique-les-grands-defis-de-montgenevre": "2026-12-12T20:42:48+00:00",
   "https://www.laprovence.com/article/om/3185851871604515/om-il-a-ce-cote-federateur-lancien-olympien-pierre-emerick-aubameyang-encense-bruno-genesio": "2026-12-12T20:42:47+00:00",
   "https://www.laprovence.com/article/sports/2157810437498115/football-regional-1-leuga-ardziv-veut-asseoir-sa-position-face-a-pertuis": "2026-12-12T20:42:46+00:00",
-  "https://www.laprovence.com/article/sports/1743333110965914/football-regional-1-leuga-ardziv-simpose-au-caractere-face-a-pertuis": "2026-12-13T02:45:42+00:00"
+  "https://www.laprovence.com/article/sports/1743333110965914/football-regional-1-leuga-ardziv-simpose-au-caractere-face-a-pertuis": "2026-12-13T02:45:42+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/84898658006248/jai-beaucoup-discute-avec-mes-parents-interpelle-cet-ete-a-marseille-ce-jeune-jobeur-sest-repenti": "2026-12-13T06:19:06+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/sports/96017638902298/futsal-le-marseille-football-club-frappe-fort-dans-le-derby-face-aux-minots": {
@@ -1818,13 +1818,6 @@
    "title": "Manifestants non violents, important dispositif policier, Brav-M déployée : nouveau samedi de mobilisation à Marseille",
    "desc": "Un cortège de 150 à 200 manifestants s'est élancé des Réformés. Des gaz lacrymogènes ont été utilisés. Dix-neuf personnes ont été interpellées.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/au-son-des-tambours-aux-couleurs-des-deguisements-plusieurs-centaines-de-manifestants-ont-deambule-d-1796504481_bda641ec541b6b1b641ec541b85b64v_.jpg",
-   "rubric": "region"
-  },
-  "https://www.laprovence.com/article/region/57927458319776/a-la-plaine-le-feu-de-joie-sest-transforme-en-cauchemar-comment-le-drame-est-survenu-ce-vendredi-a-marseille": {
-   "url": "https://www.laprovence.com/article/region/57927458319776/a-la-plaine-le-feu-de-joie-sest-transforme-en-cauchemar-comment-le-drame-est-survenu-ce-vendredi-a-marseille",
-   "title": "À La Plaine, le feu de joie s'est transformé en cauchemar : comment le drame est survenu ce vendredi à Marseille",
-   "desc": "Un étudiant britannique de 21 ans a perdu la vie ce vendredi 4 décembre au soir sur la place Jean-Jaurès après une explosion au milieu du brasier. Un drame qui bouleverse Marseille.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/05/manifestation-du-5-decembre-2026-a-marseille-avec-hommage-a-la-personne-decede-place-jean-jaures-hie-1796501039_0cbf890a541b6e0cf890a541b05cf8v_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/om/1248860125534214/om-nice-jul-sinvite-sur-le-flocage-des-olympiens-pour-celebrer-la-sortie-de-son-dernier-album": {
@@ -3097,7 +3090,7 @@
   "https://www.laprovence.com/article/om/30944252624779/ol-om-pierre-emile-hojbjerg-bien-present-a-lentrainement-a-la-veille-de-lolympico": {
    "url": "https://www.laprovence.com/article/om/30944252624779/ol-om-pierre-emile-hojbjerg-bien-present-a-lentrainement-a-la-veille-de-lolympico",
    "title": "VIDÉO. OL-OM : Pierre-Émile Hojbjerg bien présent à l'entraînement à la veille de l'Olympico",
-   "desc": "",
+   "desc": "Malgré son forfait en milieu de semaine lors de la rencontre face au Celta Vigo, le milieu danois était bien présent à l'entrainement ce samedi 12 décembre.",
    "img": "https://medialb.ultimedia.com/multi/s3pxu/3f3rr3r-H.jpg",
    "rubric": "om"
   },
@@ -3205,6 +3198,13 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/12/match-de-football-de-regional-1-opposant-luga-ardziz-vs-pertuis-au-stade-sevan-a-marseille-le-12-dec-1797112318_ed790046bd1b6e1890046bd1bb5890v_.jpg",
    "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/84898658006248/jai-beaucoup-discute-avec-mes-parents-interpelle-cet-ete-a-marseille-ce-jeune-jobeur-sest-repenti": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/84898658006248/jai-beaucoup-discute-avec-mes-parents-interpelle-cet-ete-a-marseille-ce-jeune-jobeur-sest-repenti",
+   "title": "\"J'ai beaucoup discuté avec mes parents\" : interpellé cet été à Marseille, ce jeune jobeur s'est repenti",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/12/une-dizaine-de-nouveaux-suspects-ont-ete-arretes-dans-l-affaire-de-la-guerre-de-la-paternelle-des-fu-1797091518_3781454b327a68b81454b327a9f814v_.jpg",
+   "rubric": "faits-divers-justice"
   }
  }
 }
