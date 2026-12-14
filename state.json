@@ -1,6 +1,5 @@
 {
  "france-monde": {
-  "https://www.laprovence.com/article/france-monde/1533327513262214/climat-2027-sera-tres-probablement-lannee-la-plus-chaude-sur-la-planete-selon-la-meteo-britannique": "2026-12-10T06:10:13+00:00",
   "https://www.laprovence.com/article/france-monde/3054611713189115/harcelement-ayant-conduit-au-suicide-dune-salariee-dun-burger-king-prison-ferme-requise": "2026-12-10T20:51:41+00:00",
   "https://www.laprovence.com/article/france-monde/2133218616375914/sept-tonnes-de-cocaine-saisies-dans-latlantique-coup-majeur-porte-aux-narcotrafiquants-selon-macron": "2026-12-10T20:51:40+00:00",
   "https://www.laprovence.com/article/france-monde/40805280281372/vincent-bollore-a-trompe-tout-le-monde-assure-a-lafp-lhomme-qui-a-gifle-le-milliardaire": "2026-12-10T20:51:39+00:00",
@@ -38,9 +37,6 @@
   "https://www.laprovence.com/article/france-monde/1867358221771614/macron-appelle-a-un-effort-existentiel-pour-les-armees-a-lere-de-lia": "2026-12-10T20:51:07+00:00",
   "https://www.laprovence.com/article/france-monde/10275640013332/la-sante-de-paul-de-roumanie-au-coeur-dune-bataille-judiciaire-a-paris": "2026-12-10T20:51:06+00:00",
   "https://www.laprovence.com/article/france-monde/14552751032258/petits-colis-bruxelles-veut-financer-davantage-de-controles-via-une-nouvelle-redevance": "2026-12-10T20:51:05+00:00",
-  "https://www.laprovence.com/article/france-monde/302323558007915/prison-avec-sursis-pour-deux-femmes-ayant-organise-un-trafic-de-teckels-nains": "2026-12-10T20:51:04+00:00",
-  "https://www.laprovence.com/article/france-monde/301932521718715/centres-de-donnees-greve-sur-un-site-francais-dovhcloud-une-premiere-selon-la-cgt": "2026-12-10T20:51:03+00:00",
-  "https://www.laprovence.com/article/france-monde/1814480268179214/lia-ouvre-un-cinquieme-age-de-la-guerre-impliquant-un-effort-existentiel-de-larmee-selon-macron": "2026-12-10T20:51:02+00:00",
   "https://www.laprovence.com/article/france-monde/12881703383918/on-respire-enfin-la-joie-a-tel-aviv-apres-la-chute-de-netanyahu": "2026-12-11T04:19:29+00:00",
   "https://www.laprovence.com/article/france-monde/3066353331712515/budget-lecornu-devrait-franchir-une-premiere-haie-mais-reste-menace-sur-le-budget-de-letat": "2026-12-11T04:19:28+00:00",
   "https://www.laprovence.com/article/france-monde/1922718656398114/en-haiti-des-centaines-dhabitants-fuient-les-combats-entre-gangs-et-forces-de-securite": "2026-12-11T04:19:27+00:00",
@@ -199,16 +195,13 @@
   "https://www.laprovence.com/article/france-monde/3327366038836415/trump-chez-lui-pour-un-sommet-du-g20-sous-haute-securite": "2026-12-14T02:25:39+00:00",
   "https://www.laprovence.com/article/france-monde/2358898119694915/en-afghanistan-le-spectre-dun-pays-sans-femmes-medecins": "2026-12-14T02:25:38+00:00",
   "https://www.laprovence.com/article/france-monde/78534248672094/canada-deces-de-paul-martin-premier-ministre-de-2003-a-2006": "2026-12-14T02:25:37+00:00",
-  "https://www.laprovence.com/article/france-monde/73553723152651/comment-elargir-tout-en-clivant-le-defi-de-melenchon-pour-la-presidentielle": "2026-12-14T02:25:36+00:00"
+  "https://www.laprovence.com/article/france-monde/73553723152651/comment-elargir-tout-en-clivant-le-defi-de-melenchon-pour-la-presidentielle": "2026-12-14T02:25:36+00:00",
+  "https://www.laprovence.com/article/france-monde/5076222346126114/trump-et-kim-desireux-de-se-revoir-selon-le-president-sud-coreen": "2026-12-14T06:14:39+00:00",
+  "https://www.laprovence.com/article/france-monde/2370118710868115/coree-du-sud-la-popularite-du-president-lee-jae-myung-au-plus-bas": "2026-12-14T06:14:38+00:00",
+  "https://www.laprovence.com/article/france-monde/2793137392127314/nouveau-bain-de-sang-en-colombie-six-militaires-tues-dans-une-attaque-aux-drones": "2026-12-14T06:14:37+00:00",
+  "https://www.laprovence.com/article/france-monde/80783287139218/jugement-attendu-pour-le-navigateur-kevin-escoffier-poursuivi-pour-agressions-sexuelles": "2026-12-14T06:14:36+00:00"
  },
  "france-monde_items": {
-  "https://www.laprovence.com/article/france-monde/1533327513262214/climat-2027-sera-tres-probablement-lannee-la-plus-chaude-sur-la-planete-selon-la-meteo-britannique": {
-   "url": "https://www.laprovence.com/article/france-monde/1533327513262214/climat-2027-sera-tres-probablement-lannee-la-plus-chaude-sur-la-planete-selon-la-meteo-britannique",
-   "title": "Climat: 2027 sera \"très probablement\" l'année la plus chaude sur la planète, selon la météo britannique",
-   "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9de9c2d3f26ae6f1d4252df193a7ac2f0d1eb1f8.jpg",
-   "rubric": "france-monde"
-  },
   "https://www.laprovence.com/article/france-monde/3054611713189115/harcelement-ayant-conduit-au-suicide-dune-salariee-dun-burger-king-prison-ferme-requise": {
    "url": "https://www.laprovence.com/article/france-monde/3054611713189115/harcelement-ayant-conduit-au-suicide-dune-salariee-dun-burger-king-prison-ferme-requise",
    "title": "Prison ferme pour harcèlement ayant conduit au suicide d'une salariée d'un Burger King",
@@ -466,27 +459,6 @@
    "title": "\"Petits colis\": Bruxelles veut financer davantage de contrôles via une nouvelle redevance",
    "desc": "Jouets dangereux, produits non conformes, contrefaçons... : l'Union européenne veut mieux contrôler la montagne de produits importés sur son territoire via les plateformes de commerce en ligne, avec à la clé un projet de nouvelle taxe sur les \"petits colis\"",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8de5b258cbe724ae5b591aaf536c2971d6d84d66.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/302323558007915/prison-avec-sursis-pour-deux-femmes-ayant-organise-un-trafic-de-teckels-nains": {
-   "url": "https://www.laprovence.com/article/france-monde/302323558007915/prison-avec-sursis-pour-deux-femmes-ayant-organise-un-trafic-de-teckels-nains",
-   "title": "Prison avec sursis pour deux femmes ayant organisé un trafic de teckels nains",
-   "desc": "Deux femmes ont été condamnées mercredi respectivement à des peines de trois ans et un an de prison, assorties de sursis, par le tribunal d'Evry (Essonne) pour avoir participé à un trafic de teckels nains, a-t-on appris auprès du parquet jeudi",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/298162539c6d9b48eae577aad5a93fb20ba71381.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/301932521718715/centres-de-donnees-greve-sur-un-site-francais-dovhcloud-une-premiere-selon-la-cgt": {
-   "url": "https://www.laprovence.com/article/france-monde/301932521718715/centres-de-donnees-greve-sur-un-site-francais-dovhcloud-une-premiere-selon-la-cgt",
-   "title": "Centres de données : grève sur un site français d'OVHcloud, une première selon la CGT",
-   "desc": "La moitié des salariés du centre de données d'OVHcloud à Gravelines (Nord) font grève jeudi pour réclamer une amélioration de leurs conditions de travail, a annoncé à l'AFP un représentant syndical, selon qui c'est une première dans l'histoire du groupe en France",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/c2dcd2564027336c2da4d3790117fa31fecfe7f4.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1814480268179214/lia-ouvre-un-cinquieme-age-de-la-guerre-impliquant-un-effort-existentiel-de-larmee-selon-macron": {
-   "url": "https://www.laprovence.com/article/france-monde/1814480268179214/lia-ouvre-un-cinquieme-age-de-la-guerre-impliquant-un-effort-existentiel-de-larmee-selon-macron",
-   "title": "L'IA ouvre un \"cinquième âge de la guerre\" impliquant un \"effort existentiel\" de l'armée, selon Macron",
-   "desc": "Le président français Emmanuel Macron a appelé jeudi à un \"effort existentiel\" de transformation des armées face à la \"révolution technologique\" de l'intelligence artificielle qui ouvre un \"cinquième âge de la guerre\", comme le nucléaire l'avait fait",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/855aba99612a5e09d1463d78dd0647023366421e.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/12881703383918/on-respire-enfin-la-joie-a-tel-aviv-apres-la-chute-de-netanyahu": {
@@ -1311,21 +1283,21 @@
   "https://www.laprovence.com/article/france-monde/4677733770679814/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron": {
    "url": "https://www.laprovence.com/article/france-monde/4677733770679814/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron",
    "title": "A Mayotte, Le Pen multiplie les promesses et met un coup de pression à Macron",
-   "desc": "",
+   "desc": "Un hôpital pédiatrique, un port de pêche et \"l'eau potable partout\" en 18 mois : au second jour de sa visite à Mayotte, Marine Le Pen a déroulé son catalogue de promesses. Sans perdre de vue ce qui se joue en Europe, où Emmanuel Macron est selon elle \"illégitime\" à signer un éventuel accord budgétaire",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/56e156ffe5689e71079355a34bff9c311b2b473a.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/463595202146714/macron-a-saint-martin-neuf-ans-apres-louragan-irma": {
    "url": "https://www.laprovence.com/article/france-monde/463595202146714/macron-a-saint-martin-neuf-ans-apres-louragan-irma",
    "title": "Macron à Saint-Martin, neuf ans après l'ouragan Irma",
-   "desc": "",
+   "desc": "Emmanuel Macron est retourné dimanche à Saint-Martin, au terme de sa tournée d'adieu aux Antilles, neuf ans après le passage dévastateur de l'ouragan Irma sur l'île française des Caraïbes",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2b3fc0a002329adde041e1f9cc45202db893f030.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/4630370610565414/laustralie-se-recueille-pour-le-premier-anniversaire-de-la-tuerie-antisemite-de-sydney": {
    "url": "https://www.laprovence.com/article/france-monde/4630370610565414/laustralie-se-recueille-pour-le-premier-anniversaire-de-la-tuerie-antisemite-de-sydney",
    "title": "L'Australie se recueille pour le premier anniversaire de la tuerie antisémite de Sydney",
-   "desc": "",
+   "desc": "Drapeaux en berne, hommage sur la célèbre plage de Bondi : l'Australie se recueille lundi, un an après l'attentat antisémite de Sydney qui avait fait 16 morts",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/c8251e3cf35bb5c6b2614c72eef2cb07db8f544f.jpg",
    "rubric": "france-monde"
   },
@@ -1576,7 +1548,7 @@
   },
   "https://www.laprovence.com/article/france-monde/3327366038836415/trump-chez-lui-pour-un-sommet-du-g20-sous-haute-securite": {
    "url": "https://www.laprovence.com/article/france-monde/3327366038836415/trump-chez-lui-pour-un-sommet-du-g20-sous-haute-securite",
-   "title": "Trump chez lui pour un sommet du G20 sous haute sécurité",
+   "title": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5676b83364151c758491eee0b3d36ff54159bd8a.jpg",
    "rubric": "france-monde"
@@ -1598,8 +1570,36 @@
   "https://www.laprovence.com/article/france-monde/73553723152651/comment-elargir-tout-en-clivant-le-defi-de-melenchon-pour-la-presidentielle": {
    "url": "https://www.laprovence.com/article/france-monde/73553723152651/comment-elargir-tout-en-clivant-le-defi-de-melenchon-pour-la-presidentielle",
    "title": "Comment \"élargir\" tout en clivant ? Le défi de Mélenchon pour la présidentielle",
-   "desc": "",
+   "desc": "Désormais menacé par la montée en puissance de David Lisnard, en mesure selon les sondages de lui disputer une place au second tour de la présidentielle, Jean-Luc Mélenchon se trouve obligé, de son propre aveu, d'\"élargir sa base\". Mais refuse pour autant de se montrer moins clivant",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ca4f9e415da9acdbbe9672f31bc6fa5ceeb18d71.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/5076222346126114/trump-et-kim-desireux-de-se-revoir-selon-le-president-sud-coreen": {
+   "url": "https://www.laprovence.com/article/france-monde/5076222346126114/trump-et-kim-desireux-de-se-revoir-selon-le-president-sud-coreen",
+   "title": "Trump et Kim désireux de se revoir, selon le président sud-coréen",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d244f53f1aa86b48e344f5988d6b877b7c40d268.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/2370118710868115/coree-du-sud-la-popularite-du-president-lee-jae-myung-au-plus-bas": {
+   "url": "https://www.laprovence.com/article/france-monde/2370118710868115/coree-du-sud-la-popularite-du-president-lee-jae-myung-au-plus-bas",
+   "title": "Corée du Sud : la popularité du président Lee Jae Myung au plus bas",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f41f09d8bed3e9775b0702ee6f5e4f92a080730b.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/2793137392127314/nouveau-bain-de-sang-en-colombie-six-militaires-tues-dans-une-attaque-aux-drones": {
+   "url": "https://www.laprovence.com/article/france-monde/2793137392127314/nouveau-bain-de-sang-en-colombie-six-militaires-tues-dans-une-attaque-aux-drones",
+   "title": "Nouveau bain de sang en Colombie : six militaires tués dans une attaque aux drones",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/511c2a824d6d8faca95dd28b6b2ca35dcc56e4e0.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/80783287139218/jugement-attendu-pour-le-navigateur-kevin-escoffier-poursuivi-pour-agressions-sexuelles": {
+   "url": "https://www.laprovence.com/article/france-monde/80783287139218/jugement-attendu-pour-le-navigateur-kevin-escoffier-poursuivi-pour-agressions-sexuelles",
+   "title": "Jugement attendu pour le navigateur Kevin Escoffier poursuivi pour agressions sexuelles",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/eb4443eddcde73b3cc3f7c456bba96112d729f44.jpg",
    "rubric": "france-monde"
   }
  },
@@ -1616,7 +1616,6 @@
   "https://www.laprovence.com/article/societe/32590160353438/il-y-a-marseille-bb-et-bien-ici-cest-le-petit-dej-bb-dans-les-coulisses-du-novotel-vieux-port-a-laube": "2026-12-07T16:57:17+00:00",
   "https://www.laprovence.com/article/om/999446948441314/ca-sent-le-sarrasin-les-propos-racistes-du-referent-supporter-de-logc-nice-sur-la-pelouse-du-velodrome": "2026-12-07T16:57:16+00:00",
   "https://www.laprovence.com/article/om/2715964174308215/marseille-anti-nazi-de-la-rue-au-stade-les-supporters-olympiens-affichent-leurs-valeurs-antiracistes": "2026-12-07T16:57:15+00:00",
-  "https://www.laprovence.com/article/om/71647242583155/l-om-terrasse-nice-au-bout-du-suspense-pour-devenir-le-nouveau-dauphin-du-psg": "2026-12-07T16:57:14+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/1076856358457115/proces-en-appel-de-la-rue-d-aubagne-a-marseille-le-cynisme-et-les-pagnolades-nous-ont-conduits-a-huit-tombes": "2026-12-08T00:27:03+00:00",
   "https://www.laprovence.com/article/societe/2359985020180614/marseille-paniers-alimentaires-sorties-ateliers-lassociation-cop1-fait-vivre-la-solidarite-entre-etudiants": "2026-12-08T00:27:02+00:00",
   "https://www.laprovence.com/article/region/1459398979943114/marseille-des-collectifs-projettent-sur-le-mucem-leur-soutien-aux-salaries": "2026-12-08T00:27:01+00:00",
@@ -1803,7 +1802,8 @@
   "https://www.laprovence.com/article/om/55654399354783/lyon-om-les-matches-comme-celui-la-ca-se-gagne-insiste-amine-harit-apres-lolympico": "2026-12-14T02:25:39+00:00",
   "https://www.laprovence.com/article/om/55592121919011/lyon-om-on-aurait-du-faire-neuf-victoires-sur-neuf-matches-rappelle-bruno-genesio": "2026-12-14T02:25:38+00:00",
   "https://www.laprovence.com/article/om/2689175310605/lyon-om-hojbjerg-taille-patron-decouvrez-les-notes-des-olympiens": "2026-12-14T02:25:37+00:00",
-  "https://www.laprovence.com/article/elections/63261824897091/david-lisnard-incarne-la-france-du-realisme-de-nombreux-provencaux-sont-alles-assister-a-son-meeting-a-lyon": "2026-12-14T02:25:36+00:00"
+  "https://www.laprovence.com/article/elections/63261824897091/david-lisnard-incarne-la-france-du-realisme-de-nombreux-provencaux-sont-alles-assister-a-son-meeting-a-lyon": "2026-12-14T02:25:36+00:00",
+  "https://www.laprovence.com/article/om/266061782412714/om-amine-gouiri-a-illumine-lolympico-dun-double-revanchard-face-a-son-club-formateur": "2026-12-14T06:14:39+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/sports/1348245243796114/a-la-base-nautique-florence-arthaud-ils-ont-rame-pour-le-telethon": {
@@ -1888,13 +1888,6 @@
    "title": "\"Marseille anti-nazi\" : de la rue au stade les supporters olympiens affichent leurs valeurs antiracistes",
    "desc": "Pour le retour au Vélodrome après les graves incidents face à Sofia, les groupes de supporters ont affirmé leurs valeurs anti-racistes. D’abord par un cortège avant le coup d’envoi puis des banderoles.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/07/des-milliers-de-supporters-ont-pris-part-au-cortege-d-avant-match-lance-a-l-initiative-de-six-groupe-1796598699_434090cfb51b6874090cfb51b7b409v_.jpg",
-   "rubric": "om"
-  },
-  "https://www.laprovence.com/article/om/71647242583155/l-om-terrasse-nice-au-bout-du-suspense-pour-devenir-le-nouveau-dauphin-du-psg": {
-   "url": "https://www.laprovence.com/article/om/71647242583155/l-om-terrasse-nice-au-bout-du-suspense-pour-devenir-le-nouveau-dauphin-du-psg",
-   "title": "L’OM terrasse Nice au bout du suspense pour devenir le nouveau dauphin du PSG",
-   "desc": "L'OM a profité d'une absence du gardien niçois pour s'adjuger ce derby au bout du temps additionnel et du suspense. Il talonne le PSG avant la dernière journée de l'année, à Lyon dimanche.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/07/l-olympique-de-marseille-om-vs-l-ogc-nice-au-cepac-velodrome-pour-la-13e-journee-de-ligue-1-061226pl-1796598170_73d90e14e51b697d90e14e51b8bd90v_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/faits-divers-justice/1076856358457115/proces-en-appel-de-la-rue-d-aubagne-a-marseille-le-cynisme-et-les-pagnolades-nous-ont-conduits-a-huit-tombes": {
@@ -3055,7 +3048,7 @@
   "https://www.laprovence.com/article/faits-divers-justice/3289221227284915/marseille-11-interpellations-dont-6-mineurs-ce-samedi-soir-lors-dun-regroupement-a-la-plaine": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/3289221227284915/marseille-11-interpellations-dont-6-mineurs-ce-samedi-soir-lors-dun-regroupement-a-la-plaine",
    "title": "Marseille : 11 interpellations dont 6 mineurs ce samedi soir lors d'un regroupement à la Plaine",
-   "desc": "",
+   "desc": "Des dizaines de personnes se sont à nouveau regroupées aux abords de la place Jean-Jaurès, samedi 12 décembre 2026 au soir, allumant des feux dans les rues adjacentes.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/13/manifestation-du-5-decembre-2026-a-marseille-avec-hommage-a-la-personne-decede-place-jean-jaures-hie-1797171957_676951aa541b6417951aa541ba6795v_.jpg",
    "rubric": "faits-divers-justice"
   },
@@ -3173,23 +3166,23 @@
   },
   "https://www.laprovence.com/article/om/74605714583187/lyon-om-le-coach-etait-vraiment-tres-content-dans-le-vestiaire-raconte-himad-abdelli": {
    "url": "https://www.laprovence.com/article/om/74605714583187/lyon-om-le-coach-etait-vraiment-tres-content-dans-le-vestiaire-raconte-himad-abdelli",
-   "title": "Lyon-OM : \"Le coach était vraiment très content dans le vestiaire\", raconte Himad Abdelli",
+   "title": "VIDÉO Lyon-OM : \"Le coach était vraiment très content dans le vestiaire\", raconte Himad Abdelli",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/14/n1a0523-jpg-1797203448_1da26f861f1b631b26f861f1b45b26v_.jpg",
+   "img": "https://medialb.ultimedia.com/multi/s3pmf/3fl305z-H.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/om/55654399354783/lyon-om-les-matches-comme-celui-la-ca-se-gagne-insiste-amine-harit-apres-lolympico": {
    "url": "https://www.laprovence.com/article/om/55654399354783/lyon-om-les-matches-comme-celui-la-ca-se-gagne-insiste-amine-harit-apres-lolympico",
-   "title": "Lyon-OM : \"Les matches comme celui-là, ça se gagne\", insiste Amine Harit après l'Olympico",
+   "title": "VIDÉO Lyon-OM : \"Les matches comme celui-là, ça se gagne\", insiste Amine Harit après l'Olympico",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/13/football-l1-championnat-de-france-14e-journee-match-olympique-lyonnais-ol-olympique-de-marseille-om-1797202774_e7663a002f1b6fb663a002f1bcf663v_.jpg",
+   "img": "https://medialb.ultimedia.com/multi/s3pmf/3fl30l3-H.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/om/55592121919011/lyon-om-on-aurait-du-faire-neuf-victoires-sur-neuf-matches-rappelle-bruno-genesio": {
    "url": "https://www.laprovence.com/article/om/55592121919011/lyon-om-on-aurait-du-faire-neuf-victoires-sur-neuf-matches-rappelle-bruno-genesio",
-   "title": "Lyon-OM : \"On aurait dû faire neuf victoires sur neuf matches\", rappelle Bruno Genesio",
+   "title": "VIDÉO Lyon-OM : \"On aurait dû faire neuf victoires sur neuf matches\", rappelle Bruno Genesio",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/13/z0a3987-jpg-1797202768_61a7bbef1f1b665a7bbef1f1b39a7bv_.jpg",
+   "img": null,
    "rubric": "om"
   },
   "https://www.laprovence.com/article/om/2689175310605/lyon-om-hojbjerg-taille-patron-decouvrez-les-notes-des-olympiens": {
@@ -3205,6 +3198,13 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/13/presents-a-lyon-bruno-genzana-centriste-et-sylvain-souvestre-lr-font-partie-des-elus-provencaux-qui-1797192103_f012c802ee1b6e512c802ee1bb912cv_.jpg",
    "rubric": "elections"
+  },
+  "https://www.laprovence.com/article/om/266061782412714/om-amine-gouiri-a-illumine-lolympico-dun-double-revanchard-face-a-son-club-formateur": {
+   "url": "https://www.laprovence.com/article/om/266061782412714/om-amine-gouiri-a-illumine-lolympico-dun-double-revanchard-face-a-son-club-formateur",
+   "title": "OM : Amine Gouiri a illuminé l'Olympico d'un doublé revanchard face à son club formateur",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/14/football-l1-championnat-de-france-14e-journee-match-olympique-lyonnais-ol-olympique-de-marseille-om-1797204046_4e0498d42f1b6e21498d42f1bc6149v_.jpg",
+   "rubric": "om"
   }
  }
 }
