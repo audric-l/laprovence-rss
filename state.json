@@ -7,8 +7,6 @@
   "https://www.laprovence.com/article/france-monde/33887743662199/shana-mendes-miss-nord-pas-de-calais-elue-miss-france-2027": "2026-12-13T02:45:38+00:00",
   "https://www.laprovence.com/article/france-monde/2270048591112615/les-dirigeants-du-g20-arrivent-a-miami-pour-un-sommet-dans-le-golf-prive-de-trump": "2026-12-13T02:45:37+00:00",
   "https://www.laprovence.com/article/france-monde/399472735091414/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente": "2026-12-13T02:45:36+00:00",
-  "https://www.laprovence.com/article/france-monde/1751079978250614/ligue-1-le-psg-roi-du-derby-lens-se-relance-a-nice": "2026-12-13T02:45:35+00:00",
-  "https://www.laprovence.com/article/france-monde/49459357713691/israel-deux-manifestations-rivales-pour-et-contre-le-gouvernement-eisenkot": "2026-12-13T02:45:34+00:00",
   "https://www.laprovence.com/article/france-monde/3256795902179115/echecs-le-nouveau-champion-du-monde-ouzbek-pret-a-ecrire-un-nouveau-chapitre": "2026-12-13T06:19:06+00:00",
   "https://www.laprovence.com/article/france-monde/2281008885960615/macron-a-marie-galante-premier-president-sur-lile-depuis-giscard-destaing": "2026-12-13T06:19:05+00:00",
   "https://www.laprovence.com/article/france-monde/4677733770679814/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron": "2026-12-13T19:54:29+00:00",
@@ -199,7 +197,9 @@
   "https://www.laprovence.com/article/france-monde/1319362375740514/pierre-palmade-sort-du-silence-dit-ne-pas-se-pardonner-laccident-de-2023": "2026-12-16T20:14:33+00:00",
   "https://www.laprovence.com/article/france-monde/131236794870514/l-armee-israelienne-dit-avoir-frappe-par-erreur-une-installation-de-l-onu-dans-le-sud-de-la-syrie-des-nepalais-tues": "2026-12-16T20:14:32+00:00",
   "https://www.laprovence.com/article/france-monde/1305027823066914/cuba-au-moins-une-quinzaine-de-prisonniers-politiques-remis-en-liberte": "2026-12-16T20:14:31+00:00",
-  "https://www.laprovence.com/article/france-monde/86469642621242/le-rn-appele-a-la-decence-par-macron-maintient-sa-presence-a-lhommage-a-ginette-kolinka": "2026-12-16T20:14:30+00:00"
+  "https://www.laprovence.com/article/france-monde/86469642621242/le-rn-appele-a-la-decence-par-macron-maintient-sa-presence-a-lhommage-a-ginette-kolinka": "2026-12-16T20:14:30+00:00",
+  "https://www.laprovence.com/article/france-monde/1493639566598614/les-derniers-pandas-chinois-quittent-la-france-en-attendant-un-nouveau-couple": "2026-12-16T22:57:50+00:00",
+  "https://www.laprovence.com/article/france-monde/1452136755273414/de-la-renovation-urbaine-aux-passoires-energetiques-lassemblee-adopte-le-projet-de-loi-logement": "2026-12-16T22:57:49+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/3244442722262815/la-serbie-entre-en-deuil-national-apres-lexplosion-meurtriere": {
@@ -249,20 +249,6 @@
    "title": "Pour ou contre un ralliement à Mélenchon? les Écologistes dans l'attente",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/eb0937a5fb55b8e073ee0d926873258c4a7d4157.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1751079978250614/ligue-1-le-psg-roi-du-derby-lens-se-relance-a-nice": {
-   "url": "https://www.laprovence.com/article/france-monde/1751079978250614/ligue-1-le-psg-roi-du-derby-lens-se-relance-a-nice",
-   "title": "Ligue 1: le PSG roi du derby, Lens se relance à Nice",
-   "desc": "Le PSG a fait respecter sa loi à Paris et a facilement remporté le derby face au PFC au Parc des Princes (2-0), creusant l'écart en tête de la Ligue 1, alors que Lens s'est relancé avec une victoire à Nice (2-1), samedi lors de la 14e journée",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/3c3d97b2fcaeab802e638b7bcc88e6cae1bdaa73.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/49459357713691/israel-deux-manifestations-rivales-pour-et-contre-le-gouvernement-eisenkot": {
-   "url": "https://www.laprovence.com/article/france-monde/49459357713691/israel-deux-manifestations-rivales-pour-et-contre-le-gouvernement-eisenkot",
-   "title": "Israël : deux manifestations rivales pour et contre le gouvernement Eisenkot",
-   "desc": "Des milliers de personnes ont participé samedi soir à Tel-Aviv à deux manifestations rivales, l'une en soutien au nouveau gouvernement du Premier ministre Gadi Eisenkot, l'autre contre, à l'appel de son prédécesseur, Benjamin Netanyahu",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f2c803f3de8702e7a9a1f6fffd7fab72b74f1a00.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/3256795902179115/echecs-le-nouveau-champion-du-monde-ouzbek-pret-a-ecrire-un-nouveau-chapitre": {
@@ -1366,8 +1352,8 @@
   },
   "https://www.laprovence.com/article/france-monde/1288887594266214/guadeloupe-definitivement-declare-ineligible-le-president-de-region-contraint-de-quitter-ses-fonctions": {
    "url": "https://www.laprovence.com/article/france-monde/1288887594266214/guadeloupe-definitivement-declare-ineligible-le-president-de-region-contraint-de-quitter-ses-fonctions",
-   "title": "Guadeloupe: définitivement déclaré inéligible, le président de région contraint de quitter ses fonctions",
-   "desc": "La Cour de cassation a rendu définitive mercredi la condamnation du président du conseil régional de Guadeloupe, Ary Chalus, à deux ans d'inéligibilité, deux ans d'emprisonnement avec sursis et 25.000 euros d'amende pour financement illégal de campagne électorale et abus de confiance, selon l'arrêt de la chambre criminelle",
+   "title": "Guadeloupe : inéligible, le président de région Ary Chalus annonce sa démission",
+   "desc": "Le président du conseil régional de Guadeloupe, Ary Chalus, enverra sa démission au préfet d'ici quelques jours après l'arrêt de la Cour de cassation rendant définitive son inéligibilité de deux ans pour financement illégal de campagne électorale et abus de confiance, a-t-il annoncé mercredi après-midi (heure locale) devant la presse",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/323e047dbad0c27b15aafdc4296819b05629c36a.jpg",
    "rubric": "france-monde"
   },
@@ -1555,7 +1541,7 @@
   },
   "https://www.laprovence.com/article/france-monde/1363808750923414/un-tir-israelien-tue-deux-casques-bleus-en-syrie-israel-exprime-ses-regrets": {
    "url": "https://www.laprovence.com/article/france-monde/1363808750923414/un-tir-israelien-tue-deux-casques-bleus-en-syrie-israel-exprime-ses-regrets",
-   "title": "Deux Casques bleus tués en Syrie par un tir israélien, Israël exprime ses \"regrets\"",
+   "title": "Quatre Casques bleus tués en Syrie par un tir israélien, Israël exprime ses \"regrets\"",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d695a6cf208503fdf6975a13cbf0612c6e15a793.jpg",
    "rubric": "france-monde"
@@ -1584,14 +1570,14 @@
   "https://www.laprovence.com/article/france-monde/131236794870514/l-armee-israelienne-dit-avoir-frappe-par-erreur-une-installation-de-l-onu-dans-le-sud-de-la-syrie-des-nepalais-tues": {
    "url": "https://www.laprovence.com/article/france-monde/131236794870514/l-armee-israelienne-dit-avoir-frappe-par-erreur-une-installation-de-l-onu-dans-le-sud-de-la-syrie-des-nepalais-tues",
    "title": "L’armée israélienne dit avoir frappé \"par erreur\" une installation de l’ONU dans le sud de la Syrie, deux Népalais tués",
-   "desc": "",
+   "desc": "Ce mercredi 16 décembre 2026, l’armée israélienne a reconnu avoir touché \"par erreur\" une installation de l’ONU par un tir d’artillerie dans le sud de la Syrie et annoncé l’ouverture d’une enquête. Israël annonce que des membres népalais de l’ONU ont été tués.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/26/carte-irak-1795678242_3de874efd70b651f874efd70b25f87v_.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1305027823066914/cuba-au-moins-une-quinzaine-de-prisonniers-politiques-remis-en-liberte": {
    "url": "https://www.laprovence.com/article/france-monde/1305027823066914/cuba-au-moins-une-quinzaine-de-prisonniers-politiques-remis-en-liberte",
    "title": "Cuba : au moins une quinzaine de prisonniers politiques remis en liberté",
-   "desc": "",
+   "desc": "Une quinzaine de prisonniers politiques et de personnes condamnées pour avoir manifesté contre le gouvernement cubain ont été remis en liberté dans le cadre d'une grâce accordée à 709 détenus, selon un premier décompte établi mercredi par une ONG",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/aaa5b62c8ff16d37ffe1b34d5a62ba9c017b5c30.jpg",
    "rubric": "france-monde"
   },
@@ -1600,6 +1586,20 @@
    "title": "Le RN, appelé à la \"décence\" par Macron, maintient sa présence à l'hommage à Ginette Kolinka",
    "desc": "\"C'est non\". Le RN a encore refusé mercredi de se tenir à l'écart de l'hommage national à Ginette Kolinka, malgré la volonté de sa famille, les critiques de ses adversaires politiques et l'appel à la \"décence\" formulé par Emmanuel Macron",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/475a6bdaa3c655a89e4e9b5a65a6fcea128b37b0.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1493639566598614/les-derniers-pandas-chinois-quittent-la-france-en-attendant-un-nouveau-couple": {
+   "url": "https://www.laprovence.com/article/france-monde/1493639566598614/les-derniers-pandas-chinois-quittent-la-france-en-attendant-un-nouveau-couple",
+   "title": "Les derniers pandas chinois quittent la France, en attendant un nouveau couple",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/fd2d777c3cee610782d98274a5f6589ba81c7acd.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1452136755273414/de-la-renovation-urbaine-aux-passoires-energetiques-lassemblee-adopte-le-projet-de-loi-logement": {
+   "url": "https://www.laprovence.com/article/france-monde/1452136755273414/de-la-renovation-urbaine-aux-passoires-energetiques-lassemblee-adopte-le-projet-de-loi-logement",
+   "title": "De la rénovation urbaine aux passoires énergétiques, l'Assemblée adopte le projet de loi logement",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d8b184696fa4866d2b625aa1327f5a50f7fac46f.jpg",
    "rubric": "france-monde"
   }
  },
@@ -1614,8 +1614,6 @@
   "https://www.laprovence.com/article/faits-divers-justice/84107390300885/vol-a-main-armee-dans-un-restaurant-vietnamien-dans-le-12e-arrondissement-de-marseille": "2026-12-09T18:56:27+00:00",
   "https://www.laprovence.com/article/sante/112448036571414/video-telethon-2026-il-ne-faut-jamais-perdre-espoir-aujourd-hui-je-marche-raconte-mathilde": "2026-12-09T18:56:26+00:00",
   "https://www.laprovence.com/article/om/2943587577805215/om-l-impact-du-huis-clos-les-chances-de-qualif-ce-qu-il-faut-retenir-de-la-conf-de-genesio-et-weah": "2026-12-09T18:56:25+00:00",
-  "https://www.laprovence.com/article/sports/90092376611363/cyclisme-le-grand-prix-de-marseille-la-marseillaise-naura-pas-lieu-en-2027": "2026-12-09T18:56:24+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/2936818859541615/une-cycliste-grievement-blessee-dans-une-collision-avec-un-bus-sur-le-boulevard-michelet-a-marseille": "2026-12-09T18:56:23+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/17739202813612/un-ex-policier-marseillais-juge-pour-la-vente-de-pres-de-2000-fichiers-risque-dix-ans-de-prison": "2026-12-10T01:26:12+00:00",
   "https://www.laprovence.com/article/region/2960796527935915/marseille-une-residence-neuve-pensee-pour-le-vivre-ensemble-inauguree-a-malpasse": "2026-12-10T01:26:11+00:00",
   "https://www.laprovence.com/article/podcasts/1047592236522214/podcast-video-immobilier-neuf-le-bon-plan-est-il-devenu-introuvable-en-provence": "2026-12-10T06:10:13+00:00",
@@ -1803,7 +1801,9 @@
   "https://www.laprovence.com/article/region/41403521912219/des-douceurs-de-noel-recoltees-dans-un-college-marseillais-du-11e-arrondissement-pour-soutenir-les-plus-precaires": "2026-12-16T20:14:34+00:00",
   "https://www.laprovence.com/article/sante/1331765801671514/deux-chercheurs-marseillais-decrochent-une-bourse-de-2-3-millions-d-euros-chacun": "2026-12-16T20:14:33+00:00",
   "https://www.laprovence.com/article/societe/44256767391982/un-morceau-de-facade-seffondre-sur-la-voie-a-marseille-14-personnes-evacuees": "2026-12-16T20:14:32+00:00",
-  "https://www.laprovence.com/article/societe/18106978042067/portrait-de-beatrice-honore-ecrivain-public-a-marseille-pour-lutter-contre-lillettrisme-et-lillectronisme": "2026-12-16T20:14:31+00:00"
+  "https://www.laprovence.com/article/societe/18106978042067/portrait-de-beatrice-honore-ecrivain-public-a-marseille-pour-lutter-contre-lillettrisme-et-lillectronisme": "2026-12-16T20:14:31+00:00",
+  "https://www.laprovence.com/article/region/88323350001119/basket-n2-masculine-battu-au-palais-des-sports-marseille-na-pas-tout-perdu": "2026-12-16T22:57:50+00:00",
+  "https://www.laprovence.com/article/region/1061486062500414/water-polo-ligue-des-champions-pas-de-regrets-pour-les-marseillais-battus-en-hongrie-mais-qualifies": "2026-12-16T22:57:49+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/om/2958792942424415/om-on-connait-bien-bruno-genesio-glisse-tres-elogieux-claudio-giraldez-l-entraineur-du-celta-vigo": {
@@ -1875,20 +1875,6 @@
    "desc": "À la veille de recevoir le Celta Vigo au Vélodrome, l’entraîneur marseillais et son capitaine ont pris la parole.",
    "img": null,
    "rubric": "om"
-  },
-  "https://www.laprovence.com/article/sports/90092376611363/cyclisme-le-grand-prix-de-marseille-la-marseillaise-naura-pas-lieu-en-2027": {
-   "url": "https://www.laprovence.com/article/sports/90092376611363/cyclisme-le-grand-prix-de-marseille-la-marseillaise-naura-pas-lieu-en-2027",
-   "title": "Cyclisme : Le Grand Prix de Marseille - La Marseillaise n'aura pas lieu en 2027",
-   "desc": "En proie à des difficultés financières, la course organisée par le quotidien La Marseillaise disparaît du calendrier 2027. Elle devait ouvrir la saison professionnelle française, le 31 janvier prochain.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/09/le-gp-de-marseille-la-marseillaise-remporte-par-bryan-coquard-en-2026-passe-son-tour-en-2027-pour-ra-1796819984_dd4d3a0b491b6825d3a0b491b565d3v_.jpg",
-   "rubric": "sports"
-  },
-  "https://www.laprovence.com/article/faits-divers-justice/2936818859541615/une-cycliste-grievement-blessee-dans-une-collision-avec-un-bus-sur-le-boulevard-michelet-a-marseille": {
-   "url": "https://www.laprovence.com/article/faits-divers-justice/2936818859541615/une-cycliste-grievement-blessee-dans-une-collision-avec-un-bus-sur-le-boulevard-michelet-a-marseille",
-   "title": "Une cycliste grièvement blessée dans une collision avec un bus sur le boulevard Michelet à Marseille",
-   "desc": "La quadragénaire empruntait le boulevard Michelet, dans le 9e arrondissement de Marseille, lorsqu’elle a été percutée par un bus de la RTM, mardi 8 décembre 2026. Grièvement blessée, elle a été transportée à l’hôpital avec un pronostic vital engagé.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/09/sur-le-boulevard-michelet-les-voies-de-bus-sont-regulierement-empruntees-par-les-cyclistes-qui-se-pl-1796819556_6250f0e5491b68650f0e5491b6a50fv_.jpg",
-   "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/faits-divers-justice/17739202813612/un-ex-policier-marseillais-juge-pour-la-vente-de-pres-de-2000-fichiers-risque-dix-ans-de-prison": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/17739202813612/un-ex-policier-marseillais-juge-pour-la-vente-de-pres-de-2000-fichiers-risque-dix-ans-de-prison",
@@ -3195,16 +3181,30 @@
   "https://www.laprovence.com/article/societe/44256767391982/un-morceau-de-facade-seffondre-sur-la-voie-a-marseille-14-personnes-evacuees": {
    "url": "https://www.laprovence.com/article/societe/44256767391982/un-morceau-de-facade-seffondre-sur-la-voie-a-marseille-14-personnes-evacuees",
    "title": "Un morceau de façade s'effondre sur la voie à Marseille, 16 personnes mises en sécurité",
-   "desc": "",
+   "desc": "L'incident s'est déroulé peu avant 14h, ce mercredi 16 décembre au 3 avenue Roger-Salengro (3e). Les 16 occupants de l'immeuble ont été délogés par précaution.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/16/photo-1797439609_6b098320c22b69f098320c22bb3198v_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/societe/18106978042067/portrait-de-beatrice-honore-ecrivain-public-a-marseille-pour-lutter-contre-lillettrisme-et-lillectronisme": {
    "url": "https://www.laprovence.com/article/societe/18106978042067/portrait-de-beatrice-honore-ecrivain-public-a-marseille-pour-lutter-contre-lillettrisme-et-lillectronisme",
    "title": "Portrait de Béatrice Honoré, écrivain public à Marseille pour lutter contre l'illettrisme et l'illectronisme",
-   "desc": "",
+   "desc": "Depuis trois ans, cette animatrice socio-culturelle en reconversion, aide les habitants en difficulté avec l’écriture ou les formalités administratives. Un métier très ancien, atypique, en pleine mutation pour s’adapter aux nouveaux usages du numérique. Portrait.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/16/l-ecrivain-public-beatrice-honore-officie-dans-un-cma-et-un-centre-social-du-1797437219_bca080b0081b606d080b0081bb7e08v_.jpg",
    "rubric": "societe"
+  },
+  "https://www.laprovence.com/article/region/88323350001119/basket-n2-masculine-battu-au-palais-des-sports-marseille-na-pas-tout-perdu": {
+   "url": "https://www.laprovence.com/article/region/88323350001119/basket-n2-masculine-battu-au-palais-des-sports-marseille-na-pas-tout-perdu",
+   "title": "Basket - N2 masculine : Battu au Palais des Sports, Marseille n'a pas tout perdu",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/16/dqs-1797458323_9b0faaddf22b6bf0faaddf22b931fav_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/region/1061486062500414/water-polo-ligue-des-champions-pas-de-regrets-pour-les-marseillais-battus-en-hongrie-mais-qualifies": {
+   "url": "https://www.laprovence.com/article/region/1061486062500414/water-polo-ligue-des-champions-pas-de-regrets-pour-les-marseillais-battus-en-hongrie-mais-qualifies",
+   "title": "Water-polo - Ligue des champions : pas de regrets pour les Marseillais, battus en Hongrie mais qualifiés",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/16/malgre-les-cinq-realisations-de-thomas-vernoux-les-poloistes-du-cercle-n-ont-pas-pu-contrarier-les-p-1797457118_b303ee08f22b6f703ee08f22bdb03ev_.jpg",
+   "rubric": "region"
   }
  }
 }
