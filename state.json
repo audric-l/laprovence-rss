@@ -9,8 +9,6 @@
   "https://www.laprovence.com/article/france-monde/57589108210824/evacuation-de-lun-des-derniers-squats-de-berlin-fief-de-lextreme-gauche": "2026-12-16T01:07:54+00:00",
   "https://www.laprovence.com/article/france-monde/16227879142238/colombie-la-havane-denonce-une-rupture-diplomatique-injustifiee-dictee-par-washington": "2026-12-16T01:07:53+00:00",
   "https://www.laprovence.com/article/france-monde/8981696445224/la-cpi-demande-a-lue-de-la-proteger-des-sanctions-americaines": "2026-12-16T01:07:52+00:00",
-  "https://www.laprovence.com/article/france-monde/37059268157564/serbie-a-baric-apres-lexplosion-la-colere-monte-les-questions-demeurent": "2026-12-16T01:07:51+00:00",
-  "https://www.laprovence.com/article/france-monde/50974002733789/la-peine-de-mort-en-perte-de-vitesse-aux-etats-unis-en-2026": "2026-12-16T01:07:50+00:00",
   "https://www.laprovence.com/article/france-monde/81017644934011/le-bangladesh-sous-tension-avant-le-retour-annonce-de-lex-premiere-ministre-sheikh-hasina": "2026-12-16T04:59:38+00:00",
   "https://www.laprovence.com/article/france-monde/77039880543229/les-thailandais-rendent-un-dernier-hommage-a-la-reine-mere": "2026-12-16T04:59:37+00:00",
   "https://www.laprovence.com/article/france-monde/99319319554887/un-militaire-emerite-un-juge-proche-de-lopposition-les-detenus-gracies-au-venezuela": "2026-12-16T07:39:17+00:00",
@@ -199,7 +197,9 @@
   "https://www.laprovence.com/article/france-monde/5218738145378/lepouse-dun-soldat-salvadorien-tue-a-haiti-se-souvient-de-lui-comme-dun-heros": "2026-12-19T15:49:50+00:00",
   "https://www.laprovence.com/article/france-monde/80146653074921/inspire-du-dalai-lama-la-costumiere-de-dune-3-provoque-la-fureur-de-pekin-et-lannulation-de-lavant-premiere": "2026-12-19T15:49:49+00:00",
   "https://www.laprovence.com/article/france-monde/24832959589837/gaza-le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-apres-les-propos-deisenkot": "2026-12-19T15:49:48+00:00",
-  "https://www.laprovence.com/article/france-monde/1535764191054514/cyberattaque-contre-les-supermarches-aldi-en-australie": "2026-12-19T15:49:47+00:00"
+  "https://www.laprovence.com/article/france-monde/1535764191054514/cyberattaque-contre-les-supermarches-aldi-en-australie": "2026-12-19T15:49:47+00:00",
+  "https://www.laprovence.com/article/france-monde/1819301087612414/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table": "2026-12-19T19:38:48+00:00",
+  "https://www.laprovence.com/article/france-monde/55149606801549/la-fondation-brigitte-bardot-assignee-au-tribunal-par-lex-compagnon-de-la-star": "2026-12-19T19:38:47+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/31034727665849/jour-de-requisitoire-au-proces-pour-corruption-de-vincent-bollore": {
@@ -263,20 +263,6 @@
    "title": "La CPI demande à l'UE de la protéger des sanctions américaines",
    "desc": "Récompensée du prix Sakharov pour la liberté de pensée, la Cour pénale internationale a demandé mardi à l'Union européenne de la protéger \"maintenant\" contre les sanctions américaines",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/31959254bcaa577c6fdb8219321944fc038f500c.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/37059268157564/serbie-a-baric-apres-lexplosion-la-colere-monte-les-questions-demeurent": {
-   "url": "https://www.laprovence.com/article/france-monde/37059268157564/serbie-a-baric-apres-lexplosion-la-colere-monte-les-questions-demeurent",
-   "title": "Serbie : à Baric, après l'explosion, la colère monte, les questions demeurent",
-   "desc": "Milosav Neskovic était content d'avoir pris sa retraite il y a quelques jours. Mais la vie de ce riverain de l'usine d'explosifs de Baric en Serbie a subi il y a trois jours une déflagration sans précédent",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2efdea30c572796066171acc536bbf5716989839.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/50974002733789/la-peine-de-mort-en-perte-de-vitesse-aux-etats-unis-en-2026": {
-   "url": "https://www.laprovence.com/article/france-monde/50974002733789/la-peine-de-mort-en-perte-de-vitesse-aux-etats-unis-en-2026",
-   "title": "La peine de mort en perte de vitesse aux États-Unis en 2026",
-   "desc": "L'érosion du soutien de l'opinion publique américaine à la peine capitale s'est accentuée en 2026, en raison notamment de polémiques sur les modes d'exécution, souligne mardi l'observatoire spécialisé Death Penalty Information Center (DPI)",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/1bd9e6318ed4bd354b47bf6d9590c68d0d306363.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/81017644934011/le-bangladesh-sous-tension-avant-le-retour-annonce-de-lex-premiere-ministre-sheikh-hasina": {
@@ -1416,14 +1402,14 @@
   "https://www.laprovence.com/article/france-monde/3239871522229614/explosion-dans-une-mine-en-inde-chances-minimes-de-retrouver-des-survivants-selon-les-autorites": {
    "url": "https://www.laprovence.com/article/france-monde/3239871522229614/explosion-dans-une-mine-en-inde-chances-minimes-de-retrouver-des-survivants-selon-les-autorites",
    "title": "Explosion dans une mine en Inde : chances \"minimes\" de retrouver des survivants, selon les autorités",
-   "desc": "",
+   "desc": "Les opérations de secours dans une mine de charbon indienne, où une puissante explosion a tué au moins 42 travailleurs il y a près d'une semaine, ont été à nouveau freinées samedi, les autorités qualifiant désormais de \"minimes\" les chances de retrouver des survivants",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/a93725a3c31f43c0e0bab5777d4e8182cdee19fd.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/3664187864911914/dune-3-la-premiere-en-chine-annulee-apres-une-reference-au-dalai-lama": {
    "url": "https://www.laprovence.com/article/france-monde/3664187864911914/dune-3-la-premiere-en-chine-annulee-apres-une-reference-au-dalai-lama",
    "title": "\"Dune 3\" : la première en Chine annulée après une référence au dalaï-lama",
-   "desc": "",
+   "desc": "L'avant-première officielle en Chine de la superproduction américaine \"Dune : Troisième partie\" a été annulée, a annoncé samedi le compte officiel du film, après une controverse autour d'un costume inspiré du dalaï-lama, selon la presse spécialisée",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/13be01b05fd1a1765c2b713bc69b302bd441da84.jpg",
    "rubric": "france-monde"
   },
@@ -1520,9 +1506,9 @@
   },
   "https://www.laprovence.com/article/france-monde/3306161997613514/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-dun-nouveau-17-octobre": {
    "url": "https://www.laprovence.com/article/france-monde/3306161997613514/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-dun-nouveau-17-octobre",
-   "title": "Mobilisation sociale : des tensions et une mobilisation en berne",
-   "desc": "Sur fond d'affluence en berne à moins d'une semaine de Noël, la nouvelle journée de mobilisation contre la vie chère donne lieu samedi à des tensions dans plusieurs villes de France, alors que les autorités craignent de revivre les incidents du 17 octobre",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2741b38e0db12d7d3db9a3febf382ed349ce04c3.jpg",
+   "title": "Mobilisation sociale : quelques tensions et une mobilisation limitée",
+   "desc": "Sur fond d'affluence réduite à moins d'une semaine de Noël, la nouvelle mobilisation contre la vie chère a donné lieu samedi à des tensions dans plusieurs villes de France, sans connaître d'incidents de même ampleur que ceux du 17 octobre",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/aa052897fa85dadc48471b8bb8485edd116978eb.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/faits-divers-justice/32150575695960/vol-paris-miami-un-avion-dair-france-deroute-en-urgence-en-islande-pour-des-raisons-techniques": {
@@ -1601,15 +1587,26 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5c4821750a69f07d7f61e81c03f4705f7b4d5c94.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1819301087612414/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table": {
+   "url": "https://www.laprovence.com/article/france-monde/1819301087612414/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
+   "title": "Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans \"renverser la table\"",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f50c6d6b7375d487a17e646107fd95fdbab39987.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/55149606801549/la-fondation-brigitte-bardot-assignee-au-tribunal-par-lex-compagnon-de-la-star": {
+   "url": "https://www.laprovence.com/article/france-monde/55149606801549/la-fondation-brigitte-bardot-assignee-au-tribunal-par-lex-compagnon-de-la-star",
+   "title": "La Fondation Brigitte Bardot assignée au tribunal par l'ex-compagnon de la star",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/900240bcfe89501f1042a4b32ada2cae3f97c314.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
-  "https://www.laprovence.com/article/om/2179076791636815/om-d1-feminine-les-marseillaises-surclassees-par-le-paris-fc": "2026-12-12T04:06:37+00:00",
   "https://www.laprovence.com/article/sports/2851680618453114/wingfoil-mathis-ghio-nest-plus-le-n-1-mondial": "2026-12-12T08:07:01+00:00",
   "https://www.laprovence.com/article/sports/20056025102325/football-la-vie-des-expatries-a-chypre-alexandre-llovet-poursuit-son-parcours-loin-des-sentiers-battus": "2026-12-12T08:07:00+00:00",
   "https://www.laprovence.com/article/region/32556262122835/water-polo-elite-masculine-contre-son-ancien-club-lorris-canovas-veut-confirmer-son-retour-en-forme": "2026-12-12T08:06:59+00:00",
-  "https://www.laprovence.com/article/om/40650896280764/om-national-2-apres-le-celta-vigo-la-pro2-poursuit-son-marathon-contre-rousset": "2026-12-12T08:06:58+00:00",
-  "https://www.laprovence.com/article/om/2167498897055515/football-national-2-lheure-des-retrouvailles-avec-lom-pour-le-roussetain-tebib": "2026-12-12T08:06:57+00:00",
   "https://www.laprovence.com/article/om/42734028438724/football-national-2-un-derby-sans-folie-ni-vainqueur-entre-rousset-et-lom": "2026-12-12T20:43:07+00:00",
   "https://www.laprovence.com/article/om/2256291402611915/ol-om-forfait-en-milieu-de-semaine-pierre-emile-hojbjerg-devrait-demarrer-l-olympico": "2026-12-12T20:43:06+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/59230852411323/incidents-en-marge-dom-levski-sofia-le-supporter-marseillais-mis-en-examen-a-ete-reincarcere": "2026-12-12T20:43:05+00:00",
@@ -1803,16 +1800,12 @@
   "https://www.laprovence.com/article/societe/68407877092751/manifestation-du-19-decembre-a-marseille-pagaille-dans-les-transports-le-tramway-fortement-perturbe": "2026-12-19T15:49:48+00:00",
   "https://www.laprovence.com/article/om/3804451203270414/lassociation-olympique-de-marseille-om-soutient-le-club-suite-aux-sanctions-infligees-par-luefa": "2026-12-19T15:49:47+00:00",
   "https://www.laprovence.com/article/om/25158973959407/c-est-le-plus-grand-match-de-toute-ma-vie-les-joueurs-de-castanet-impatients-de-rencontrer-l-om-en-coupe-de-france": "2026-12-19T15:49:46+00:00",
-  "https://www.laprovence.com/article/societe/146410928392314/video-il-y-a-un-lien-d-ame-entre-marseille-et-moi-l-influenceuse-lou-videau-livre-les-endroits-incontournables-de-sa-ville": "2026-12-19T15:49:45+00:00"
+  "https://www.laprovence.com/article/societe/146410928392314/video-il-y-a-un-lien-d-ame-entre-marseille-et-moi-l-influenceuse-lou-videau-livre-les-endroits-incontournables-de-sa-ville": "2026-12-19T15:49:45+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/73081222280246/manifestation-du-19-decembre-a-marseille-une-centaine-dinterpellations-6-vitrines-brisees-le-bilan-de-la-journee": "2026-12-19T19:38:48+00:00",
+  "https://www.laprovence.com/article/sports/3972183463315714/football-regional-2-la-cayolle-remporte-un-derby-agite-contre-septemes-consolat": "2026-12-19T19:38:47+00:00",
+  "https://www.laprovence.com/article/om/90802267949021/sanction-de-luefa-contre-lom-tremblement-de-terre-honte-scandale-les-supporters-marseillais-en-colere": "2026-12-19T19:38:46+00:00"
  },
  "marseille_items": {
-  "https://www.laprovence.com/article/om/2179076791636815/om-d1-feminine-les-marseillaises-surclassees-par-le-paris-fc": {
-   "url": "https://www.laprovence.com/article/om/2179076791636815/om-d1-feminine-les-marseillaises-surclassees-par-le-paris-fc",
-   "title": "OM - D1 féminine : les Marseillaises surclassées par le Paris FC",
-   "desc": "Les Marseillaises ont été malmenées par les joueuses du Paris FC lors de la dernière journée de la phase aller. Si le podium semble inaccessible, elles devront batailler pour décrocher les play-offs sur la deuxième partie de saison.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/les-marseillaises-de-lom-recoivent-le-paris-saint-germain-psg-pour-la-9e-journee-de-l-arkema-premier-1797028436_174f9ce9d8fa61b4f9ce9d8faee4f9v_.jpg",
-   "rubric": "om"
-  },
   "https://www.laprovence.com/article/sports/2851680618453114/wingfoil-mathis-ghio-nest-plus-le-n-1-mondial": {
    "url": "https://www.laprovence.com/article/sports/2851680618453114/wingfoil-mathis-ghio-nest-plus-le-n-1-mondial",
    "title": "Wingfoil : Mathis Ghio n'est plus le N.1 mondial",
@@ -1833,20 +1826,6 @@
    "desc": "Après une première saison au CNM contrariée par une blessure, le Niçois est de nouveau en pleine possession de ses moyens.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/fsqd-1797010989_7788de780c1b65b88de780c1b2f88dv_.jpg",
    "rubric": "region"
-  },
-  "https://www.laprovence.com/article/om/40650896280764/om-national-2-apres-le-celta-vigo-la-pro2-poursuit-son-marathon-contre-rousset": {
-   "url": "https://www.laprovence.com/article/om/40650896280764/om-national-2-apres-le-celta-vigo-la-pro2-poursuit-son-marathon-contre-rousset",
-   "title": "OM - National 2 : après le Celta Vigo, la Pro2 poursuit son marathon contre Rousset",
-   "desc": "À peine 48 heures après leur victoire contre le Celta Vigo, les minots de l'OM défient Rousset en National 2 ce samedi soir. Les plus jeunes, eux, disputeront le 1er tour fédéral de la coupe Gambardella à Lattes, dimanche.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/football-national-2-om-vs-ales-au-stade-francis-turcan-a-martigues-051226pln02-1797019084_9a0e5dbe441b6ce0e5dbe441ba21e5v_.jpg",
-   "rubric": "om"
-  },
-  "https://www.laprovence.com/article/om/2167498897055515/football-national-2-lheure-des-retrouvailles-avec-lom-pour-le-roussetain-tebib": {
-   "url": "https://www.laprovence.com/article/om/2167498897055515/football-national-2-lheure-des-retrouvailles-avec-lom-pour-le-roussetain-tebib",
-   "title": "Football - National 2 : l'heure des retrouvailles avec l'OM pour le Roussetain Tebib",
-   "desc": "L'ailier de Rousset retrouve l'OM, un club dont il a porté les couleurs le temps d'une saison lors de son adolescence.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/football-national-2-n2-match-rousset-en-rouge-fos-en-noir-a-la-plaine-sportive-de-rousset-football-n-1797016858_72315632edea656315632edea4a315v_.jpg",
-   "rubric": "om"
   },
   "https://www.laprovence.com/article/om/42734028438724/football-national-2-un-derby-sans-folie-ni-vainqueur-entre-rousset-et-lom": {
    "url": "https://www.laprovence.com/article/om/42734028438724/football-national-2-un-derby-sans-folie-ni-vainqueur-entre-rousset-et-lom",
@@ -3069,8 +3048,8 @@
   "https://www.laprovence.com/article/om/41467979135603/projet-de-centre-d-entrainement-de-l-om-a-trets-la-fnsea-et-les-jeunes-agriculteurs-contre-attaquent": {
    "url": "https://www.laprovence.com/article/om/41467979135603/projet-de-centre-d-entrainement-de-l-om-a-trets-la-fnsea-et-les-jeunes-agriculteurs-contre-attaquent",
    "title": "Projet de centre d’entraînement de l’OM à Trets : la FNSEA et les Jeunes Agriculteurs contre-attaquent",
-   "desc": "À l’initiative, ce vendredi 18 décembre, d’une mobilisation citoyenne sur les terres de la Campagne Roubaud, où le tout nouveau complexe olympien pourrait voir le jour d’ici 2030, les deux syndicats agricoles protestent contre \"une urbanisation galopante\" au détriment de leur profession.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/agriculteurs-et-membres-d-un-collectif-citoyen-avaient-repondu-a-l-appel-de-la-fdsea-et-ja-13-1797613278_216ddc92452b6b56ddc92452be96ddv_.jpg",
+   "desc": "À l’initiative, ce vendredi 18 décembre, d’une mobilisation citoyenne sur les terres de la Campagne Roubaud, où le tout nouveau complexe olympien pourrait voir le jour d’ici 2030, les deux syndicats agricoles protestent contre \"une urbanisation galopante\" au détriment de leur profession.",
+   "img": "https://medialb.ultimedia.com/multi/s3fx0/3fulu3u-H.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/food/3051707115328214/marseille-les-garabedian-et-alexandre-mazzia-15-ans-de-compagnonnage-racontes-dans-un-livre": {
@@ -3090,14 +3069,14 @@
   "https://www.laprovence.com/article/sports/17881111649021/handball-nationale-2-pourquoi-marseille-ne-peut-pas-se-permettre-de-ceder-face-a-grenoble": {
    "url": "https://www.laprovence.com/article/sports/17881111649021/handball-nationale-2-pourquoi-marseille-ne-peut-pas-se-permettre-de-ceder-face-a-grenoble",
    "title": "Handball - Nationale 2 : pourquoi Marseille ne peut pas se permettre de céder face à Grenoble",
-   "desc": "",
+   "desc": "À une longueur de la tête du championnat, Marseille Provence Handball reçoit son plus proche poursuivant, ce samedi soir à Bois-Luzy.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/handball-nationale-2-masculine-n2-m-journee-4-match-marseille-provence-maillot-bleu-agde-au-gymnase-1797589692_cfecac90d8da696fcac90d8da8afcav_.jpg",
    "rubric": "sports"
   },
   "https://www.laprovence.com/article/om/1467561900631614/le-levski-sofia-conteste-le-resultat-face-a-lom-en-ligue-europa-et-porte-reclamation-aupres-de-luefa": {
    "url": "https://www.laprovence.com/article/om/1467561900631614/le-levski-sofia-conteste-le-resultat-face-a-lom-en-ligue-europa-et-porte-reclamation-aupres-de-luefa",
    "title": "Le Levski Sofia conteste le résultat face à l'OM en Ligue Europa et porte réclamation auprès de l'UEFA",
-   "desc": "",
+   "desc": "Sanctionné également par l'instance européenne, le club bulgare a déposé une réclamation pour contester le résultat de la rencontre disputée le 26 novembre au stade Vélodrome (1-0). Initialement rejetée, cette demande sera étudiée par la commission d'appel lors d'une audience prévue le 11 janvier prochain.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/l-om-et-le-levski-sofia-contestent-les-decisions-de-l-uefa-1797672305_e210e9c9462b6f610e9c9462bfa10ev_.jpg",
    "rubric": "om"
   },
@@ -3202,9 +3181,30 @@
   "https://www.laprovence.com/article/societe/146410928392314/video-il-y-a-un-lien-d-ame-entre-marseille-et-moi-l-influenceuse-lou-videau-livre-les-endroits-incontournables-de-sa-ville": {
    "url": "https://www.laprovence.com/article/societe/146410928392314/video-il-y-a-un-lien-d-ame-entre-marseille-et-moi-l-influenceuse-lou-videau-livre-les-endroits-incontournables-de-sa-ville",
    "title": "VIDÉO. \"Il y a un lien d’âme entre Marseille et moi\" : l’influenceuse Lou Videau livre les endroits incontournables de sa ville",
-   "desc": "",
+   "desc": "Lou Videau, une \"vraie Marseillaise\" est devenue star des réseaux sociaux depuis son arrivée en finale de la saison 12 de Secret Story (2024). L’influenceuse liste plusieurs adresses de son Marseille à ne pas manquer depuis l’Estaque, son quartier natal.",
    "img": "https://medialb.ultimedia.com/multi/s3pff/3flp583-H.jpg",
    "rubric": "societe"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/73081222280246/manifestation-du-19-decembre-a-marseille-une-centaine-dinterpellations-6-vitrines-brisees-le-bilan-de-la-journee": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/73081222280246/manifestation-du-19-decembre-a-marseille-une-centaine-dinterpellations-6-vitrines-brisees-le-bilan-de-la-journee",
+   "title": "Manifestation du 19 décembre à Marseille : une centaine d'interpellations, 6 vitrines brisées... le bilan de la journée",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/manifestation-rassemblement-mobilisation-du-19-decembre-dans-le-centre-ville-de-marseille-acte-10-de-1797707618_18b8ea21d62b63cb8ea21d62b20c8ev_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/sports/3972183463315714/football-regional-2-la-cayolle-remporte-un-derby-agite-contre-septemes-consolat": {
+   "url": "https://www.laprovence.com/article/sports/3972183463315714/football-regional-2-la-cayolle-remporte-un-derby-agite-contre-septemes-consolat",
+   "title": "Football - Régional 2 : la Cayolle remporte un derby agité contre Septèmes Consolat",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/foot-r2-la-cayolle-vs-septemes-191226lac03-1797704628_2e562fecb62b612662fecb62be5662v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/om/90802267949021/sanction-de-luefa-contre-lom-tremblement-de-terre-honte-scandale-les-supporters-marseillais-en-colere": {
+   "url": "https://www.laprovence.com/article/om/90802267949021/sanction-de-luefa-contre-lom-tremblement-de-terre-honte-scandale-les-supporters-marseillais-en-colere",
+   "title": "VIDÉO. Sanction de l'UEFA contre l'OM : \"Tremblement de terre\", \"honte\", \"scandale\"... Les supporters marseillais en colère",
+   "desc": "",
+   "img": "https://medialb.ultimedia.com/multi/s3f0x/3flf5k5-H.jpg",
+   "rubric": "om"
   }
  }
 }
