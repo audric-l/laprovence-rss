@@ -11,11 +11,6 @@
   "https://www.laprovence.com/article/france-monde/8981696445224/la-cpi-demande-a-lue-de-la-proteger-des-sanctions-americaines": "2026-12-16T01:07:52+00:00",
   "https://www.laprovence.com/article/france-monde/37059268157564/serbie-a-baric-apres-lexplosion-la-colere-monte-les-questions-demeurent": "2026-12-16T01:07:51+00:00",
   "https://www.laprovence.com/article/france-monde/50974002733789/la-peine-de-mort-en-perte-de-vitesse-aux-etats-unis-en-2026": "2026-12-16T01:07:50+00:00",
-  "https://www.laprovence.com/article/france-monde/51017315976833/entre-toulouse-et-pyrenees-des-robots-autonomes-terrestres-en-gestation-pour-larmee": "2026-12-16T01:07:49+00:00",
-  "https://www.laprovence.com/article/france-monde/48218392858112/colombie-une-attaque-de-drones-fait-plus-de-60-blesses-lors-dune-fete-de-village": "2026-12-16T01:07:48+00:00",
-  "https://www.laprovence.com/article/france-monde/47597003534940/la-justice-suspend-linterdiction-de-se-rassembler-devant-les-lycees-a-paris": "2026-12-16T01:07:47+00:00",
-  "https://www.laprovence.com/article/france-monde/47145301791912/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp": "2026-12-16T01:07:46+00:00",
-  "https://www.laprovence.com/article/france-monde/44900181285460/rien-que-lespoir-la-douloureuse-attente-de-familles-de-soldats-ukrainiens-disparus": "2026-12-16T01:07:45+00:00",
   "https://www.laprovence.com/article/france-monde/81017644934011/le-bangladesh-sous-tension-avant-le-retour-annonce-de-lex-premiere-ministre-sheikh-hasina": "2026-12-16T04:59:38+00:00",
   "https://www.laprovence.com/article/france-monde/77039880543229/les-thailandais-rendent-un-dernier-hommage-a-la-reine-mere": "2026-12-16T04:59:37+00:00",
   "https://www.laprovence.com/article/france-monde/99319319554887/un-militaire-emerite-un-juge-proche-de-lopposition-les-detenus-gracies-au-venezuela": "2026-12-16T07:39:17+00:00",
@@ -199,7 +194,12 @@
   "https://www.laprovence.com/article/france-monde/32267282078752/eisenkot-affirme-quisrael-ne-quittera-pas-gaza-dans-un-avenir-proche": "2026-12-19T10:44:33+00:00",
   "https://www.laprovence.com/article/france-monde/2774493395169814/gaza-un-chef-philanthrope-appelle-israel-a-assouplir-les-restrictions-daide-alimentaire": "2026-12-19T10:44:32+00:00",
   "https://www.laprovence.com/article/france-monde/3200883113134214/accord-trouve-avec-le-royaume-uni-sur-une-feuille-de-route-credible-pour-la-restitution-des-chagos-selon-maurice": "2026-12-19T10:44:31+00:00",
-  "https://www.laprovence.com/article/france-monde/21145903302555/g7-les-ministres-de-linterieur-unis-contre-linfiltration-du-crime-organise": "2026-12-19T10:44:30+00:00"
+  "https://www.laprovence.com/article/france-monde/21145903302555/g7-les-ministres-de-linterieur-unis-contre-linfiltration-du-crime-organise": "2026-12-19T10:44:30+00:00",
+  "https://www.laprovence.com/article/politique/33100402356351/drones-en-mer-noire-bucarest-accuse-moscou-apres-des-attaques-contre-trois-navires-marchands": "2026-12-19T15:49:51+00:00",
+  "https://www.laprovence.com/article/france-monde/5218738145378/lepouse-dun-soldat-salvadorien-tue-a-haiti-se-souvient-de-lui-comme-dun-heros": "2026-12-19T15:49:50+00:00",
+  "https://www.laprovence.com/article/france-monde/80146653074921/inspire-du-dalai-lama-la-costumiere-de-dune-3-provoque-la-fureur-de-pekin-et-lannulation-de-lavant-premiere": "2026-12-19T15:49:49+00:00",
+  "https://www.laprovence.com/article/france-monde/24832959589837/gaza-le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-apres-les-propos-deisenkot": "2026-12-19T15:49:48+00:00",
+  "https://www.laprovence.com/article/france-monde/1535764191054514/cyberattaque-contre-les-supermarches-aldi-en-australie": "2026-12-19T15:49:47+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/31034727665849/jour-de-requisitoire-au-proces-pour-corruption-de-vincent-bollore": {
@@ -277,41 +277,6 @@
    "title": "La peine de mort en perte de vitesse aux États-Unis en 2026",
    "desc": "L'érosion du soutien de l'opinion publique américaine à la peine capitale s'est accentuée en 2026, en raison notamment de polémiques sur les modes d'exécution, souligne mardi l'observatoire spécialisé Death Penalty Information Center (DPI)",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/1bd9e6318ed4bd354b47bf6d9590c68d0d306363.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/51017315976833/entre-toulouse-et-pyrenees-des-robots-autonomes-terrestres-en-gestation-pour-larmee": {
-   "url": "https://www.laprovence.com/article/france-monde/51017315976833/entre-toulouse-et-pyrenees-des-robots-autonomes-terrestres-en-gestation-pour-larmee",
-   "title": "Entre Toulouse et Pyrénées, des robots autonomes terrestres en gestation pour l'armée",
-   "desc": "Dans les herbes hautes, le chien-robot se positionne sur ses pattes articulées puis les roues qui en équipent les extrémités prennent le relais pour faire avancer ce prototype de \"Vigilant Solution\", une start-up dont le savoir-faire robotique a été retenu par l'armée",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5273f53ae04097dc3a556362659f102005d0fe8d.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/48218392858112/colombie-une-attaque-de-drones-fait-plus-de-60-blesses-lors-dune-fete-de-village": {
-   "url": "https://www.laprovence.com/article/france-monde/48218392858112/colombie-une-attaque-de-drones-fait-plus-de-60-blesses-lors-dune-fete-de-village",
-   "title": "Colombie : une attaque de drones fait plus de 60 blessés lors d'une fête de village",
-   "desc": "Une attaque de drones chargés d'explosifs lors d'une fête traditionnelle dans un village de Colombie a fait au moins 63 blessés, ont annoncé mardi les autorités, alors que les violences redoublent dans le pays",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ab26929e911e843c1e5472cbfb73570b9146bf30.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/47597003534940/la-justice-suspend-linterdiction-de-se-rassembler-devant-les-lycees-a-paris": {
-   "url": "https://www.laprovence.com/article/france-monde/47597003534940/la-justice-suspend-linterdiction-de-se-rassembler-devant-les-lycees-a-paris",
-   "title": "La justice suspend l'interdiction de se rassembler devant les lycées à Paris",
-   "desc": "Le tribunal administratif de Paris a suspendu en urgence mardi l'arrêté de la préfecture de police interdisant tout rassemblement devant une quinzaine de lycées de la capitale, jugeant qu'il porte une \"atteinte grave\" aux libertés, selon une ordonnance consultée par l'AFP",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/bba7ff3f084b784524caf5643bad99e0ac68f69e.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/47145301791912/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp": {
-   "url": "https://www.laprovence.com/article/france-monde/47145301791912/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp",
-   "title": "L'Ukraine et la Russie échangent 500 prisonniers de guerre de chaque camp",
-   "desc": "La Russie et l'Ukraine ont échangé 500 prisonniers de guerre de chaque camp mardi, première étape d'un échange présenté comme inédit par son ampleur et seul résultat de pourparlers le mois dernier entre Kiev et Moscou visant à un règlement du conflit",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d8b79ff0c71409c3ed0e9e0ab34c9cdda4cabd24.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/44900181285460/rien-que-lespoir-la-douloureuse-attente-de-familles-de-soldats-ukrainiens-disparus": {
-   "url": "https://www.laprovence.com/article/france-monde/44900181285460/rien-que-lespoir-la-douloureuse-attente-de-familles-de-soldats-ukrainiens-disparus",
-   "title": "\"Rien que l'espoir\" : la douloureuse attente de familles de soldats ukrainiens disparus",
-   "desc": "Nadia Ostapovytch tient dans ses mains les portraits de ses fils et ne peut essuyer les larmes qui coulent sur ses joues. Tous deux combattaient les forces russes au sein de l'armée ukrainienne. Elle ignore ce qu'ils sont devenus",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/53b4e41f99dfcca0c90b58192b8551182496abe4.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/81017644934011/le-bangladesh-sous-tension-avant-le-retour-annonce-de-lex-premiere-ministre-sheikh-hasina": {
@@ -1436,9 +1401,9 @@
   },
   "https://www.laprovence.com/article/france-monde/3690386074077314/incendie-dans-un-site-industriel-de-safran-classe-seveso-en-alsace-le-feu-maitrise": {
    "url": "https://www.laprovence.com/article/france-monde/3690386074077314/incendie-dans-un-site-industriel-de-safran-classe-seveso-en-alsace-le-feu-maitrise",
-   "title": "Incendie dans un site industriel de Safran classé Seveso en Alsace, le feu maitrisé",
+   "title": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ddbf6a23eca4054d90d92ffe20ccc612261acfed.jpg",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/a337927f4fc61509a4b196bd394851eb3277dc37.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/3679530788889114/explosion-dans-une-mine-en-inde-chances-minimes-de-retrouver-des-survivants-selon-les-autorites": {
@@ -1465,35 +1430,35 @@
   "https://www.laprovence.com/article/france-monde/13051668149879/les-grands-proces-attendus-en-france-en-2027": {
    "url": "https://www.laprovence.com/article/france-monde/13051668149879/les-grands-proces-attendus-en-france-en-2027",
    "title": "Les grands procès attendus en France en 2027",
-   "desc": "",
+   "desc": "Opération \"Sauver Sarko\", crash sur le tournage de l'émission \"Dropped\", appels de l'anesthésiste Frédéric Péchier et de Cédric Jubillar, procès aux assises d'Arnaud Mimran et d'une jihadiste française accusée d'avoir réduit en esclavage une yézidie : les principaux procès de 2027",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/0de4cb251a60d175f48cba9b2e915c3a76d14ba5.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/societe/19026740664626/vol-paris-miami-un-avion-dair-france-deroute-en-urgence-en-islande-alarme-a-bord-passagers-ce-que-lon-sait": {
    "url": "https://www.laprovence.com/article/societe/19026740664626/vol-paris-miami-un-avion-dair-france-deroute-en-urgence-en-islande-alarme-a-bord-passagers-ce-que-lon-sait",
    "title": "Un avion d'Air France reliant Paris à Miami dérouté en urgence en Islande : alarme à bord, passagers... ce que l'on sait",
-   "desc": "",
+   "desc": "Un vol Air France reliant Paris à Miami, transportant 293 passagers et 16 membres d'équipage, a été dérouté vers l'Islande ce vendredi 18 décembre suite au déclenchement d'une alarme en soute.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/avion-air-france-f-huvo-airbus-a350-900-illustration-1797672289_cb6b630a43a86df6b630a43a8c37b6v_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/france-monde/1483223885019514/chocolat-sapin-stress-les-dangers-de-noel-pour-les-animaux-de-compagnie": {
    "url": "https://www.laprovence.com/article/france-monde/1483223885019514/chocolat-sapin-stress-les-dangers-de-noel-pour-les-animaux-de-compagnie",
    "title": "Chocolat, sapin, stress... les dangers de Noël pour les animaux de compagnie",
-   "desc": "",
+   "desc": "Pour son premier Noël, Buzz a fait fort : il s'est échappé et en a profité pour s'approcher du sapin. Loin d'avoir mangé du chocolat, première cause d'appel au vétérinaire, ce petit golden retriever a préféré les décorations des fêtes de fin d'année",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/22df67d151332300b1f45fa53b7ee2f016283667.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/3640711596482314/vente-de-sfr-un-pas-de-plus-vers-la-cession-avec-un-accord-engageant-entre-les-parties": {
    "url": "https://www.laprovence.com/article/france-monde/3640711596482314/vente-de-sfr-un-pas-de-plus-vers-la-cession-avec-un-accord-engageant-entre-les-parties",
    "title": "Vente de SFR : un pas de plus vers la cession, avec un \"accord engageant\" entre les parties",
-   "desc": "",
+   "desc": "Après de longues discussions, Bouygues Telecom, Iliad (Free) et Orange ont signé un \"accord engageant\" avec Altice France, maison mère de SFR, en vue de la cession pour 20,35 milliards d'euros de cet opérateur, toujours soumise à l'aval de l'Autorité de la concurrence",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9430fbcf3a8bfa3359b54f0a4caa610515bc6c5f.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1455144355972214/lamour-est-plus-fort-que-la-politique-debattre-a-noel-sans-se-dechirer-avant-la-presidentielle": {
    "url": "https://www.laprovence.com/article/france-monde/1455144355972214/lamour-est-plus-fort-que-la-politique-debattre-a-noel-sans-se-dechirer-avant-la-presidentielle",
    "title": "\"L'amour est plus fort que la politique\" : débattre à Noël sans se déchirer avant la présidentielle",
-   "desc": "",
+   "desc": "Faire campagne pour son candidat ou éviter à tout prix le sujet : à quelques mois de la présidentielle, chacun a sa stratégie pour affronter les inévitables discussions politiques à Noël",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/31a95581e2070d89528c592ef53da4f68ebcc436.jpg",
    "rubric": "france-monde"
   },
@@ -1555,9 +1520,9 @@
   },
   "https://www.laprovence.com/article/france-monde/3306161997613514/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-dun-nouveau-17-octobre": {
    "url": "https://www.laprovence.com/article/france-monde/3306161997613514/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-dun-nouveau-17-octobre",
-   "title": "Mobilisation sociale : une semaine avant Noël, la crainte d'un nouveau 17 octobre",
-   "desc": "Une répétition du 17 octobre ou un dernier week-end avant Noël dans le calme ? Une nouvelle journée de mobilisation contre la vie chère a débuté samedi et suscite la crainte des autorités, qui ont mobilisé 70.000 policiers et gendarmes sur l'ensemble du territoire",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/3ac25ea09685d8ea995d4882b7679b1f115afb21.jpg",
+   "title": "Mobilisation sociale : des tensions et une mobilisation en berne",
+   "desc": "Sur fond d'affluence en berne à moins d'une semaine de Noël, la nouvelle journée de mobilisation contre la vie chère donne lieu samedi à des tensions dans plusieurs villes de France, alors que les autorités craignent de revivre les incidents du 17 octobre",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2741b38e0db12d7d3db9a3febf382ed349ce04c3.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/faits-divers-justice/32150575695960/vol-paris-miami-un-avion-dair-france-deroute-en-urgence-en-islande-pour-des-raisons-techniques": {
@@ -1601,16 +1566,44 @@
    "desc": "Les ministres de l'Intérieur et de la Sécurité du G7, réunis à Paris, ont adopté vendredi un plan d'action pour lutter contre l'infiltration du crime organisé dans les institutions publiques ou privées, a annoncé le ministre français Laurent Nuñez",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5c114414411df2fc06669b612b871fdb1c25b1dc.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/politique/33100402356351/drones-en-mer-noire-bucarest-accuse-moscou-apres-des-attaques-contre-trois-navires-marchands": {
+   "url": "https://www.laprovence.com/article/politique/33100402356351/drones-en-mer-noire-bucarest-accuse-moscou-apres-des-attaques-contre-trois-navires-marchands",
+   "title": "Drones en mer Noire : Bucarest accuse Moscou après des attaques contre trois navires marchands",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/roumanie-roumain-drapeau-illustration-1797692561_71904e17291a655904e17291a29904v_.jpg",
+   "rubric": "politique"
+  },
+  "https://www.laprovence.com/article/france-monde/5218738145378/lepouse-dun-soldat-salvadorien-tue-a-haiti-se-souvient-de-lui-comme-dun-heros": {
+   "url": "https://www.laprovence.com/article/france-monde/5218738145378/lepouse-dun-soldat-salvadorien-tue-a-haiti-se-souvient-de-lui-comme-dun-heros",
+   "title": "L'épouse d'un soldat salvadorien tué à Haïti se souvient de lui comme d'un \"héros\"",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/6b11b6453f0612dcbb55a4176b9000a704278dbd.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/80146653074921/inspire-du-dalai-lama-la-costumiere-de-dune-3-provoque-la-fureur-de-pekin-et-lannulation-de-lavant-premiere": {
+   "url": "https://www.laprovence.com/article/france-monde/80146653074921/inspire-du-dalai-lama-la-costumiere-de-dune-3-provoque-la-fureur-de-pekin-et-lannulation-de-lavant-premiere",
+   "title": "\"Inspiré du dalaï-lama\" : la costumière de \"Dune 3\" provoque la fureur de Pékin et l'annulation de l'avant-première",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/dune-3-1797684806_5711ec95612b65b11ec95612b3f11ev_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/24832959589837/gaza-le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-apres-les-propos-deisenkot": {
+   "url": "https://www.laprovence.com/article/france-monde/24832959589837/gaza-le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-apres-les-propos-deisenkot",
+   "title": "Gaza : le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos d'Eisenkot",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2d4b11a4fba06bb7f730270af1ac7924d26dbfc6.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1535764191054514/cyberattaque-contre-les-supermarches-aldi-en-australie": {
+   "url": "https://www.laprovence.com/article/france-monde/1535764191054514/cyberattaque-contre-les-supermarches-aldi-en-australie",
+   "title": "Cyberattaque contre les supermarchés Aldi en Australie",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5c4821750a69f07d7f61e81c03f4705f7b4d5c94.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
-  "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee": "2026-12-11T21:56:30+00:00",
-  "https://www.laprovence.com/article/food/56456839420998/pistachio-latte-cinnamon-roll-nos-spots-pour-une-pause-cosy-et-gourmande-a-marseille": "2026-12-11T21:56:29+00:00",
-  "https://www.laprovence.com/article/region/3130916931778815/porteur-a-la-provence-eric-thevenin-du-son-de-la-guitare-au-silence-des-rues-de-marseille": "2026-12-11T21:56:28+00:00",
-  "https://www.laprovence.com/article/region/216503882313415/a-marseille-hanouka-rassemble-au-dela-des-religions-se-rencontrer-brise-les-barrieres": "2026-12-11T21:56:27+00:00",
-  "https://www.laprovence.com/article/politique/34229828939890/sebastien-delogu-condamne-a-marseille-un-an-d-ineligibilite-et-deux-ans-de-sursis-ce-quil-faut-retenir": "2026-12-11T21:56:26+00:00",
-  "https://www.laprovence.com/article/region/2892151725296714/porteur-a-la-provence-pascal-kuentz-un-nouveau-pas-si-novice-a-marseille": "2026-12-11T21:56:25+00:00",
-  "https://www.laprovence.com/article/culture-loisirs/21606761425315/le-producteur-de-musique-electronique-marseillais-nto-presente-naked-un-album-de-liberation": "2026-12-11T21:56:24+00:00",
   "https://www.laprovence.com/article/om/2179076791636815/om-d1-feminine-les-marseillaises-surclassees-par-le-paris-fc": "2026-12-12T04:06:37+00:00",
   "https://www.laprovence.com/article/sports/2851680618453114/wingfoil-mathis-ghio-nest-plus-le-n-1-mondial": "2026-12-12T08:07:01+00:00",
   "https://www.laprovence.com/article/sports/20056025102325/football-la-vie-des-expatries-a-chypre-alexandre-llovet-poursuit-son-parcours-loin-des-sentiers-battus": "2026-12-12T08:07:00+00:00",
@@ -1803,58 +1796,16 @@
   "https://www.laprovence.com/article/faits-divers-justice/268686885923714/video-mobilisation-du-19-decembre-la-cdi-m-declinaison-marseillaise-de-la-brav-m-parisienne-en-ordre-de-bataille": "2026-12-19T10:44:47+00:00",
   "https://www.laprovence.com/article/region/13525178588628/a-la-valentine-la-recharge-electrique-s-invite-dans-les-habitudes-du-quotidien-des-marseillais": "2026-12-19T10:44:46+00:00",
   "https://www.laprovence.com/article/om/34913055570667/om-des-marseillaises-a-reaction-ont-evite-la-defaite-dans-le-temps-additionnel": "2026-12-19T10:44:45+00:00",
-  "https://www.laprovence.com/article/sports/1077586528878114/hockey-sur-glace-ligue-magnus-vainqueurs-de-cergy-6-3-les-spartiates-remportent-le-match-de-noel-avec-la-hotte-pleine-de-buts": "2026-12-19T10:44:44+00:00"
+  "https://www.laprovence.com/article/sports/1077586528878114/hockey-sur-glace-ligue-magnus-vainqueurs-de-cergy-6-3-les-spartiates-remportent-le-match-de-noel-avec-la-hotte-pleine-de-buts": "2026-12-19T10:44:44+00:00",
+  "https://www.laprovence.com/article/om/1704233245698714/incidents-om-levski-sofia-les-sanctions-que-lom-ne-digere-pas-et-va-contester-jusquau-bout": "2026-12-19T15:49:51+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/3860416665963914/vitrolles-recherche-pour-un-vol-a-main-armee-le-marseillais-transportait-des-stupefiants-et-conduisait-sans-permis": "2026-12-19T15:49:50+00:00",
+  "https://www.laprovence.com/article/elections/29654920439529/presidentielle-2027-a-marseille-bruno-retailleau-invite-surprise-dune-famille-dorigine-algerienne-sur-lci": "2026-12-19T15:49:49+00:00",
+  "https://www.laprovence.com/article/societe/68407877092751/manifestation-du-19-decembre-a-marseille-pagaille-dans-les-transports-le-tramway-fortement-perturbe": "2026-12-19T15:49:48+00:00",
+  "https://www.laprovence.com/article/om/3804451203270414/lassociation-olympique-de-marseille-om-soutient-le-club-suite-aux-sanctions-infligees-par-luefa": "2026-12-19T15:49:47+00:00",
+  "https://www.laprovence.com/article/om/25158973959407/c-est-le-plus-grand-match-de-toute-ma-vie-les-joueurs-de-castanet-impatients-de-rencontrer-l-om-en-coupe-de-france": "2026-12-19T15:49:46+00:00",
+  "https://www.laprovence.com/article/societe/146410928392314/video-il-y-a-un-lien-d-ame-entre-marseille-et-moi-l-influenceuse-lou-videau-livre-les-endroits-incontournables-de-sa-ville": "2026-12-19T15:49:45+00:00"
  },
  "marseille_items": {
-  "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee": {
-   "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
-   "title": "Entre Marseille et l’Afrique, l’alliance des territoires et des projets au service d’une croissance partagée",
-   "desc": "Réunis à Marseille pour le Forum Europe-Afrique, dirigeants économiques et responsables politiques ont posé les bases d’une coopération renouvelée entre la cité phocéenne et la Côte d'Ivoire, axée sur l’investissement privé, les ports et la culture.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/d-1797019378_f1add013db1b6f5add013db1be9addv_.jpg",
-   "rubric": "economie"
-  },
-  "https://www.laprovence.com/article/food/56456839420998/pistachio-latte-cinnamon-roll-nos-spots-pour-une-pause-cosy-et-gourmande-a-marseille": {
-   "url": "https://www.laprovence.com/article/food/56456839420998/pistachio-latte-cinnamon-roll-nos-spots-pour-une-pause-cosy-et-gourmande-a-marseille",
-   "title": "Pistachio latte, cinnamon roll... nos spots pour une pause cosy et gourmande à Marseille",
-   "desc": "C'est l'heure des chocolats chauds, des latte aux saveurs de cannelle, des gâteaux à l'orange et autres gourmandises d'hiver. \"La Provence\" a sélectionné dix adresses (et un peu plus) à travers la ville, pour un moment réconfortant.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/le-cafe-lauca-sur-le-vieux-port-1797018921_f37eb07b711b6f77eb07b711bdb7ebv_.jpg",
-   "rubric": "food"
-  },
-  "https://www.laprovence.com/article/region/3130916931778815/porteur-a-la-provence-eric-thevenin-du-son-de-la-guitare-au-silence-des-rues-de-marseille": {
-   "url": "https://www.laprovence.com/article/region/3130916931778815/porteur-a-la-provence-eric-thevenin-du-son-de-la-guitare-au-silence-des-rues-de-marseille",
-   "title": "Porteur à La Provence : Éric Thevenin, du son de la guitare au silence des rues de Marseille",
-   "desc": "Professeur de guitare le jour, porteur pour \"La Provence\" la nuit. Ce Marseillais a choisi ce complément nocturne pour connaître sa ville sur le bout des doigts.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/le-journal-la-provence-lors-de-son-passage-en-tabloid-illustration-journal-tabloid-090126fsh02-1797011864_22bab8a73c1b607bab8a73c1b3bbabv_.jpg",
-   "rubric": "region"
-  },
-  "https://www.laprovence.com/article/region/216503882313415/a-marseille-hanouka-rassemble-au-dela-des-religions-se-rencontrer-brise-les-barrieres": {
-   "url": "https://www.laprovence.com/article/region/216503882313415/a-marseille-hanouka-rassemble-au-dela-des-religions-se-rencontrer-brise-les-barrieres",
-   "title": "À Marseille, Hanouka rassemble au-delà des religions : \"Se rencontrer brise les barrières\"",
-   "desc": "À l’occasion de la fête juive des Lumières, un rassemblement interreligieux était organisé ce jeudi 10 décembre au sein de la brasserie Le Colombia (8e).",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/le-p-1797014398_a62344a32c1b60c2344a32c1b20334v_.jpg",
-   "rubric": "region"
-  },
-  "https://www.laprovence.com/article/politique/34229828939890/sebastien-delogu-condamne-a-marseille-un-an-d-ineligibilite-et-deux-ans-de-sursis-ce-quil-faut-retenir": {
-   "url": "https://www.laprovence.com/article/politique/34229828939890/sebastien-delogu-condamne-a-marseille-un-an-d-ineligibilite-et-deux-ans-de-sursis-ce-quil-faut-retenir",
-   "title": "Sébastien Delogu condamné à Marseille : un an d’inéligibilité et deux ans de sursis... ce qu'il faut retenir",
-   "desc": "Le député (LFI) des quartiers Nord a été jugé coupable des faits \"recel\" et \"divulgation d’informations privées\" par le tribunal correctionnel de Marseille, ce vendredi 11 décembre 2026.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/arrive-de-sebastien-delogu-au-tribunal-de-marseille-pour-son-proces-211026gbr2-211026gbr02-1797012663_2757e9e1c8da66b57e9e1c8da4f57ev_.jpg",
-   "rubric": "politique"
-  },
-  "https://www.laprovence.com/article/region/2892151725296714/porteur-a-la-provence-pascal-kuentz-un-nouveau-pas-si-novice-a-marseille": {
-   "url": "https://www.laprovence.com/article/region/2892151725296714/porteur-a-la-provence-pascal-kuentz-un-nouveau-pas-si-novice-a-marseille",
-   "title": "Porteur à La Provence : Pascal Kuentz, un nouveau pas si novice à Marseille",
-   "desc": "Bien qu’il se soit lancé dans le portage en janvier 2026, cet orthopédagogue a rapidement maîtrisé sa mission. Pour mémoriser son itinéraire, il s’appuie sur les techniques qu’il enseigne lui-même à ses apprenants.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/arrive-dans-l-equipe-en-janvier-2026-pascal-kientz-a-rapidement-maitrise-le-metier-de-porteur-1797008961_7504b3eede0b6a904b3eede0bad04bv_.jpg",
-   "rubric": "region"
-  },
-  "https://www.laprovence.com/article/culture-loisirs/21606761425315/le-producteur-de-musique-electronique-marseillais-nto-presente-naked-un-album-de-liberation": {
-   "url": "https://www.laprovence.com/article/culture-loisirs/21606761425315/le-producteur-de-musique-electronique-marseillais-nto-presente-naked-un-album-de-liberation",
-   "title": "Le producteur de musique électronique marseillais NTO présente \"Naked\" : un album de libération",
-   "desc": "Le Marseillais a sorti cet automne un nouvel album qui va le conduire partout en Europe puis en Amérique du Nord. Il est attendu dans sa ville natale en mai 2027 à l’invitation du festival Le Bon Air.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/11/nto-1797010035_a5e2bb869a3a699e2bb869a3a6de2bv_.jpg",
-   "rubric": "culture-loisirs"
-  },
   "https://www.laprovence.com/article/om/2179076791636815/om-d1-feminine-les-marseillaises-surclassees-par-le-paris-fc": {
    "url": "https://www.laprovence.com/article/om/2179076791636815/om-d1-feminine-les-marseillaises-surclassees-par-le-paris-fc",
    "title": "OM - D1 féminine : les Marseillaises surclassées par le Paris FC",
@@ -3153,49 +3104,49 @@
   "https://www.laprovence.com/article/region/3621444985107614/la-solution-ce-n-est-pas-la-fusion-pourquoi-deux-miss-de-paca-sont-elles-presentes-au-concours-miss-france": {
    "url": "https://www.laprovence.com/article/region/3621444985107614/la-solution-ce-n-est-pas-la-fusion-pourquoi-deux-miss-de-paca-sont-elles-presentes-au-concours-miss-france",
    "title": "\"La solution ce n’est pas la fusion\" : pourquoi deux Miss de Paca sont-elles présentes au concours Miss France ?",
-   "desc": "",
+   "desc": "Ophélie Vitalbo, Miss Provence et May Haoues, Miss Côte d'Azur, sont devenues le 12 décembre dernier 4e et 1re Dauphine de Shana Mendes, Miss France 2027. En sept ans, c’est la troisième fois qu’une miss de la région Paca termine à la deuxième place. Faut-il envisager de ne faire qu’une seule élection régionale ? Réponse.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/ophelie-vitalbo-miss-provence-2026-may-haoues-miss-cote-d-azur-2026-miss-071126pln02-1797669554_bf4c966f452b6a28c966f452b478c9v_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/societe/38452340351874/marseille-la-mobilisation-des-lyceens-nest-pas-apparue-dans-un-vide-politique-analyse-le-sociologue-julien-garric": {
    "url": "https://www.laprovence.com/article/societe/38452340351874/marseille-la-mobilisation-des-lyceens-nest-pas-apparue-dans-un-vide-politique-analyse-le-sociologue-julien-garric",
    "title": "Marseille : \"La mobilisation des lycéens n'est pas apparue dans un vide politique\", analyse le sociologue Julien Garric",
-   "desc": "",
+   "desc": "Pour l’enseignant-chercheur d’Aix-Marseille Université Julien Garric, les réseaux sociaux jouent un rôle essentiel et historique dans la sociabilisation politique de la jeunesse d’aujourd’hui.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/julien-garric-est-maitre-de-conferences-en-sociologie-de-leducation-a-aix-marseille-universite-1797666137_a1a49673142b685a49673142b69a49v_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/societe/60699318581834/turn-over-ecarts-de-salaires-pertes-un-rapport-depeint-les-tensions-chez-transdev-sur-la-ligne-marseille-nice": {
    "url": "https://www.laprovence.com/article/societe/60699318581834/turn-over-ecarts-de-salaires-pertes-un-rapport-depeint-les-tensions-chez-transdev-sur-la-ligne-marseille-nice",
    "title": "Turn-over, écarts de salaires, pertes… un rapport dépeint les tensions chez Transdev sur la ligne Marseille-Nice",
-   "desc": "",
+   "desc": "Le document décrit un turn-over \"important\", des écarts de salaires conséquents ou même un résultat financier à redresser pour l’opérateur sous contrat avec la Région. Marqués par deux grèves, les débuts de l’opérateur sur l’axe régional suscitent encore des tensions sociales.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/un-ter-opere-par-transdev-en-gare-de-marseille-saint-charles-le-30-juin-2025-lors-du-lancement-de-l-1797665359_b3c9c69d652b6c7c9c69d652babc9cv_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/societe/3558225244855214/renovation-du-viaduc-pyat-lesseps-casanova-a-marseille-des-radars-de-chantier-installes-aux-abords-des-travaux": {
    "url": "https://www.laprovence.com/article/societe/3558225244855214/renovation-du-viaduc-pyat-lesseps-casanova-a-marseille-des-radars-de-chantier-installes-aux-abords-des-travaux",
    "title": "Rénovation du viaduc Pyat-Lesseps-Casanova à Marseille : des \"radars de chantier\" installés aux abords des travaux",
-   "desc": "",
+   "desc": "Plusieurs radars autonomes vont être mis en service durant les travaux de rénovation de cet ouvrage à Marseille, afin de contrôler la vitesse des automobilistes en amont du chantier.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/plusieurs-radars-autonomes-sont-regulierement-deployes-a-marseille-notamment-sur-l-autoroute-a7-1797662839_9c195332552b690295332552b64295v_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/faits-divers-justice/268686885923714/video-mobilisation-du-19-decembre-la-cdi-m-declinaison-marseillaise-de-la-brav-m-parisienne-en-ordre-de-bataille": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/268686885923714/video-mobilisation-du-19-decembre-la-cdi-m-declinaison-marseillaise-de-la-brav-m-parisienne-en-ordre-de-bataille",
    "title": "VIDÉO. Mobilisation du 19 décembre : la CDI-M, déclinaison marseillaise de la BRAV-M parisienne, en ordre de bataille",
-   "desc": "",
+   "desc": "Ce vendredi 18 décembre 2026 à Marseille, à la veille de la journée de mobilisation annoncée \"à haut risque\" ce samedi, la nouvelle unité de police de binômes à moto baptisée CDI-M s'est livrée à d'ultimes exercices pour empêcher les pillages, reprendre des barricades et parer les violences.",
    "img": "https://medialb.ultimedia.com/multi/s3pff/3flp8kf-H.jpg",
    "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/region/13525178588628/a-la-valentine-la-recharge-electrique-s-invite-dans-les-habitudes-du-quotidien-des-marseillais": {
    "url": "https://www.laprovence.com/article/region/13525178588628/a-la-valentine-la-recharge-electrique-s-invite-dans-les-habitudes-du-quotidien-des-marseillais",
    "title": "À La Valentine, la recharge électrique s’invite dans les habitudes du quotidien des Marseillais",
-   "desc": "",
+   "desc": "Sur le parking du centre commercial, les huit bornes Electra voient défiler particuliers et professionnels. Le temps d’une pause déjeuner, de quelques courses ou d’un détour avant de reprendre la route, ces nouveaux équipements accompagnent les petits moments de la vie quotidienne.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/les-huit-bornes-electra-ces-nouveaux-equipements-accompagnent-les-petits-moments-de-la-vie-quotidien-1797612835_6e0d0daa742b6821d0daa742ba61d0v_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/om/34913055570667/om-des-marseillaises-a-reaction-ont-evite-la-defaite-dans-le-temps-additionnel": {
    "url": "https://www.laprovence.com/article/om/34913055570667/om-des-marseillaises-a-reaction-ont-evite-la-defaite-dans-le-temps-additionnel",
    "title": "OM : des Marseillaises à réaction ont évité la défaite dans le temps additionnel",
-   "desc": "",
+   "desc": "Menées juste avant d’entrer dans le temps additionnel, les joueuses de Nicolas Chabot ont égalisé grâce à Claire Lavogez sur la dernière situation du match. Un nul qui laissera des regrets.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/261218fsh2463-jpg-1797634223_385255eca52b69c5255eca52bd0625v_.jpg",
    "rubric": "om"
   },
@@ -3205,6 +3156,55 @@
    "desc": "Dans un Pomge à guichets fermés (5600 spectateurs), les Spartiates se sont imposés face à Cergy-Pontoise sur un score fleuve et remontent à la 3e place.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/avec-six-buts-de-six-buteurs-differents-l-attaque-marseillaise-a-frappe-fort-1797631393_8dff73c9a52b6810083c9a52b95008v_.jpg",
    "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/om/1704233245698714/incidents-om-levski-sofia-les-sanctions-que-lom-ne-digere-pas-et-va-contester-jusquau-bout": {
+   "url": "https://www.laprovence.com/article/om/1704233245698714/incidents-om-levski-sofia-les-sanctions-que-lom-ne-digere-pas-et-va-contester-jusquau-bout",
+   "title": "Incidents OM-Levski Sofia : les sanctions que l'OM ne digère pas et va contester jusqu'au bout",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/26/football-uefa-europa-league-5e-journee-match-olympique-de-marseille-om-levski-sofia-bulgarie-au-stad-1795732889_73550964a80b677550964a80b4b550v_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/3860416665963914/vitrolles-recherche-pour-un-vol-a-main-armee-le-marseillais-transportait-des-stupefiants-et-conduisait-sans-permis": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/3860416665963914/vitrolles-recherche-pour-un-vol-a-main-armee-le-marseillais-transportait-des-stupefiants-et-conduisait-sans-permis",
+   "title": "Vitrolles : recherché pour un vol à main armée, le Marseillais transportait des stupéfiants et conduisait sans permis",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/chaque-dimanche-dans-la-provence-les-policiers-des-brigades-anticriminalite-racontent-leurs-missions-1797693451_7274774dc99a67674774dc99a79747v_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/elections/29654920439529/presidentielle-2027-a-marseille-bruno-retailleau-invite-surprise-dune-famille-dorigine-algerienne-sur-lci": {
+   "url": "https://www.laprovence.com/article/elections/29654920439529/presidentielle-2027-a-marseille-bruno-retailleau-invite-surprise-dune-famille-dorigine-algerienne-sur-lci",
+   "title": "Présidentielle 2027 : à Marseille, Bruno Retailleau invité surprise d'une famille d'origine algérienne pour une émission",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/face-aux-lecteurs-de-la-provence-avec-bruno-retailleau-senateur-les-republicains-lr-et-candidat-a-l-1797689116_2548c16f042b62948c16f042b0d48cv_.jpg",
+   "rubric": "elections"
+  },
+  "https://www.laprovence.com/article/societe/68407877092751/manifestation-du-19-decembre-a-marseille-pagaille-dans-les-transports-le-tramway-fortement-perturbe": {
+   "url": "https://www.laprovence.com/article/societe/68407877092751/manifestation-du-19-decembre-a-marseille-pagaille-dans-les-transports-le-tramway-fortement-perturbe",
+   "title": "Manifestation du 19 décembre à Marseille : pagaille dans les transports, le tramway fortement perturbé",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/depuis-la-place-de-rome-6e-le-tramway-bifurquera-en-2030-vers-le-boulevard-paul-peytral-le-cours-pie-1797687914_96414d40c2ba69a414d40c2ba5e414v_.jpg",
+   "rubric": "societe"
+  },
+  "https://www.laprovence.com/article/om/3804451203270414/lassociation-olympique-de-marseille-om-soutient-le-club-suite-aux-sanctions-infligees-par-luefa": {
+   "url": "https://www.laprovence.com/article/om/3804451203270414/lassociation-olympique-de-marseille-om-soutient-le-club-suite-aux-sanctions-infligees-par-luefa",
+   "title": "L'Association Olympique de Marseille soutient le club après les sanctions infligées par l'UEFA",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/l-om-a-ete-lourdement-sanctionne-par-l-uefa-1797687461_7b0dd696862b66f0dd696862bf31ddv_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/om/25158973959407/c-est-le-plus-grand-match-de-toute-ma-vie-les-joueurs-de-castanet-impatients-de-rencontrer-l-om-en-coupe-de-france": {
+   "url": "https://www.laprovence.com/article/om/25158973959407/c-est-le-plus-grand-match-de-toute-ma-vie-les-joueurs-de-castanet-impatients-de-rencontrer-l-om-en-coupe-de-france",
+   "title": "\"C’est le plus grand match de toute ma vie\", les joueurs de Castanet impatients de rencontrer l’OM en coupe de France",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/les-joueurs-de-l-us-castanet-recevront-l-om-au-stadium-de-toulouse-1797678421_98afc304662b6bcafc304662ba0bfcv_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/societe/146410928392314/video-il-y-a-un-lien-d-ame-entre-marseille-et-moi-l-influenceuse-lou-videau-livre-les-endroits-incontournables-de-sa-ville": {
+   "url": "https://www.laprovence.com/article/societe/146410928392314/video-il-y-a-un-lien-d-ame-entre-marseille-et-moi-l-influenceuse-lou-videau-livre-les-endroits-incontournables-de-sa-ville",
+   "title": "VIDÉO. \"Il y a un lien d’âme entre Marseille et moi\" : l’influenceuse Lou Videau livre les endroits incontournables de sa ville",
+   "desc": "",
+   "img": "https://medialb.ultimedia.com/multi/s3pff/3flp583-H.jpg",
+   "rubric": "societe"
   }
  }
 }
