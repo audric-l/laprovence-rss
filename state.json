@@ -1,12 +1,6 @@
 {
  "france-monde": {
   "https://www.laprovence.com/article/france-monde/14513921866787/cyclisme-paul-seixas-repart-pour-un-tour-de-france": "2026-12-16T15:57:15+00:00",
-  "https://www.laprovence.com/article/france-monde/1288887594266214/guadeloupe-definitivement-declare-ineligible-le-president-de-region-contraint-de-quitter-ses-fonctions": "2026-12-16T15:57:14+00:00",
-  "https://www.laprovence.com/article/france-monde/79148872903083/pour-rebondir-teddy-riner-tente-de-se-faire-petit": "2026-12-16T15:57:13+00:00",
-  "https://www.laprovence.com/article/france-monde/122020036710914/turquie-la-famille-dun-journaliste-tue-en-2007-veut-rouvrir-lenquete": "2026-12-16T15:57:12+00:00",
-  "https://www.laprovence.com/article/france-monde/33001898229806/guerre-en-ukraine-l-objectif-de-poutine-est-de-briser-le-pays-cet-hiver-alerte-volodymyr-zelensky": "2026-12-16T15:57:11+00:00",
-  "https://www.laprovence.com/article/france-monde/11696783252156/sil-il-y-a-un-pays-qui-veut-la-paix-cest-l-ukraine-repond-emmanuel-macron-a-donald-trump": "2026-12-16T15:57:10+00:00",
-  "https://www.laprovence.com/article/france-monde/64799145980477/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron": "2026-12-16T15:57:09+00:00",
   "https://www.laprovence.com/article/france-monde/66873153335678/venezuela-dex-prisonniers-politiques-gracies-reclament-une-commission-pour-documenter-la-repression": "2026-12-16T20:14:39+00:00",
   "https://www.laprovence.com/article/france-monde/1418157198642914/tv5-monde-temporairement-suspendue-en-rdc-apres-un-reportage-sur-des-perquisitions-visant-la-famille-du-president": "2026-12-16T20:14:38+00:00",
   "https://www.laprovence.com/article/france-monde/1395445036344814/proces-en-appel-des-effondrements-de-la-rue-daubagne-la-defense-reclame-une-relaxe-generale": "2026-12-16T20:14:37+00:00",
@@ -199,7 +193,13 @@
   "https://www.laprovence.com/article/france-monde/26026758823756/thailande-des-migrants-decouverts-sur-une-ile-inhabitee-enquete-ouverte-pour-traite-detres-humains": "2026-12-20T16:04:00+00:00",
   "https://www.laprovence.com/article/france-monde/2441321086307514/liban-plus-de-150-000-manifestants-du-hezbollah-dans-le-centre-de-beyrouth-source-securitaire-a-lafp": "2026-12-20T16:03:59+00:00",
   "https://www.laprovence.com/article/france-monde/88695247957221/lille-un-mort-et-deux-blesses-sur-un-point-de-deal-proche-dune-ecole": "2026-12-20T16:03:58+00:00",
-  "https://www.laprovence.com/article/france-monde/20375975159732/rdc-le-patron-de-loms-dans-lepicentre-debola-sur-les-lieux-dune-attaque": "2026-12-20T16:03:57+00:00"
+  "https://www.laprovence.com/article/france-monde/20375975159732/rdc-le-patron-de-loms-dans-lepicentre-debola-sur-les-lieux-dune-attaque": "2026-12-20T16:03:57+00:00",
+  "https://www.laprovence.com/article/france-monde/1885238647638214/euro-de-hand-les-bleues-couvertes-dor": "2026-12-20T19:52:42+00:00",
+  "https://www.laprovence.com/article/france-monde/4369014560084714/tempete-diane-un-disparu-en-espagne-des-perturbations-en-france": "2026-12-20T19:52:41+00:00",
+  "https://www.laprovence.com/article/france-monde/2624633405013614/la-france-envoie-700-tonnes-daide-humanitaire-au-soudan": "2026-12-20T19:52:40+00:00",
+  "https://www.laprovence.com/article/france-monde/96681882736092/e-leclerc-cible-par-une-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises": "2026-12-20T19:52:39+00:00",
+  "https://www.laprovence.com/article/france-monde/4764926008640914/nouvelles-violences-en-bretagne-apres-le-placement-dun-enfant-de-la-communaute-des-gens-du-voyage": "2026-12-20T19:52:38+00:00",
+  "https://www.laprovence.com/article/france-monde/1789602980486414/rdc-le-patron-de-loms-a-lepicentre-de-lepidemie-debola-sur-les-lieux-dune-attaque": "2026-12-20T19:52:37+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/14513921866787/cyclisme-paul-seixas-repart-pour-un-tour-de-france": {
@@ -207,48 +207,6 @@
    "title": "Cyclisme: Paul Seixas repart pour un Tour de France",
    "desc": "En annonçant sa participation au prochain Tour de France, Paul Seixas a mis fin mercredi à un premier suspense concernant son avenir. Reste désormais à savoir pour quelle équipe il va courir à partir de 2028",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/99f03b48a0329d58ae2f5f7f38f1e5d7c05885a7.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1288887594266214/guadeloupe-definitivement-declare-ineligible-le-president-de-region-contraint-de-quitter-ses-fonctions": {
-   "url": "https://www.laprovence.com/article/france-monde/1288887594266214/guadeloupe-definitivement-declare-ineligible-le-president-de-region-contraint-de-quitter-ses-fonctions",
-   "title": "Guadeloupe : inéligible, le président de région Ary Chalus annonce sa démission",
-   "desc": "Le président du conseil régional de Guadeloupe, Ary Chalus, enverra sa démission au préfet d'ici quelques jours après l'arrêt de la Cour de cassation rendant définitive son inéligibilité de deux ans pour financement illégal de campagne électorale et abus de confiance, a-t-il annoncé mercredi après-midi (heure locale) devant la presse",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/323e047dbad0c27b15aafdc4296819b05629c36a.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/79148872903083/pour-rebondir-teddy-riner-tente-de-se-faire-petit": {
-   "url": "https://www.laprovence.com/article/france-monde/79148872903083/pour-rebondir-teddy-riner-tente-de-se-faire-petit",
-   "title": "Pour rebondir, Teddy Riner tente de se faire petit",
-   "desc": "De l'attention, il en a eu. Ça ne lui a pas vraiment réussi. Alors pour sauver sa candidature, Teddy Riner tente une autre approche : continuer sa campagne de façon aussi discrète que possible et à distance des journalistes, en espérant éviter une nouvelle polémique",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/7385a03377eef256bfcede447e91d2a7e95afc34.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/122020036710914/turquie-la-famille-dun-journaliste-tue-en-2007-veut-rouvrir-lenquete": {
-   "url": "https://www.laprovence.com/article/france-monde/122020036710914/turquie-la-famille-dun-journaliste-tue-en-2007-veut-rouvrir-lenquete",
-   "title": "Turquie : la famille d'un journaliste tué en 2007 veut rouvrir l'enquête",
-   "desc": "La famille de Hrant Dink, célèbre journaliste turc d'origine arménienne assassiné en 2007, a exigé mercredi de rouvrir cette sulfureuse affaire, dans laquelle un homme a déjà été condamné sur la base de conclusions qu'elle conteste désormais",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/71f45ed0368920bf6fbddcabfc4aa0782e9dc3d1.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/33001898229806/guerre-en-ukraine-l-objectif-de-poutine-est-de-briser-le-pays-cet-hiver-alerte-volodymyr-zelensky": {
-   "url": "https://www.laprovence.com/article/france-monde/33001898229806/guerre-en-ukraine-l-objectif-de-poutine-est-de-briser-le-pays-cet-hiver-alerte-volodymyr-zelensky",
-   "title": "Guerre en Ukraine : \"L’objectif de Poutine est de briser\" le pays cet hiver, alerte Volodymyr Zelensky",
-   "desc": "Depuis Paris, le président ukrainien Volodymyr Zelensky a vivement accusé son homologue russe Vladimir Poutine de vouloir \"briser\" l'Ukraine cet hiver. Selon Zelensky, cette stratégie de ravage des zones civiles est une réponse directe à la perte d'initiative de la Russie sur le champ de bataille, intensifiant la pression sur la population.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/16/volodymyr-zelensky-le-president-ukrainien-1797427214_382e61fb22fa63c2e61fb22fa003e6v_.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/11696783252156/sil-il-y-a-un-pays-qui-veut-la-paix-cest-l-ukraine-repond-emmanuel-macron-a-donald-trump": {
-   "url": "https://www.laprovence.com/article/france-monde/11696783252156/sil-il-y-a-un-pays-qui-veut-la-paix-cest-l-ukraine-repond-emmanuel-macron-a-donald-trump",
-   "title": "\"S'il il y a un pays qui veut la paix, c'est l’Ukraine\", répond Emmanuel Macron à Donald Trump",
-   "desc": "Alors que le conflit ukrainien perdure, le président français Emmanuel Macron a précisé la vision européenne d'une résolution, en opposition aux récentes déclarations de Donald Trump. Il insiste sur une \"paix juste et durable\", loin de toute capitulation, et appelle à transformer la trêve hivernale en un armistice pérenne.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/16/france-s-president-emmanuel-macron-meets-with-community-members-at-the-town-hall-following-a-shootin-1797426752_991edf417bea6ad1edf417bea712edv_.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/64799145980477/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron": {
-   "url": "https://www.laprovence.com/article/france-monde/64799145980477/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron",
-   "title": "Hommage à Ginette Kolinka en France : le parti d'extrême droite RN appelé à la \"décence\" par Macron",
-   "desc": "Le parti d'extrême droite français Rassemblement national (RN) a réitéré mercredi son refus de rester à l'écart de l'hommage national à Ginette Kolinka, rescapée de la Shoah, malgré la volonté de la famille et l'appel du président Macron à la \"décence\"",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/e1e2cb2626a054cd6c3b3a9293fc657ef308e4e0.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/66873153335678/venezuela-dex-prisonniers-politiques-gracies-reclament-une-commission-pour-documenter-la-repression": {
@@ -1450,8 +1408,8 @@
   },
   "https://www.laprovence.com/article/france-monde/3816247787991114/liban-le-hezbollah-organise-une-demonstration-de-force-dans-le-centre-de-beyrouth": {
    "url": "https://www.laprovence.com/article/france-monde/3816247787991114/liban-le-hezbollah-organise-une-demonstration-de-force-dans-le-centre-de-beyrouth",
-   "title": "Liban : pas \"de limites\" à la contestation contre les autorités, avertit le Hezbollah",
-   "desc": "Le mouvement de contestation du Hezbollah contre les autorités libanaises, déterminées à le désarmer, est \"sans limites\", a averti dimanche le chef du groupe pro-iranien devant près de 200.000 de ses partisans massés dans le centre de Beyrouth",
+   "title": "Liban : le Premier ministre appelle à l'unité après la mort d'un partisan du Hezbollah",
+   "desc": "Le Premier ministre libanais a appelé dimanche à l'unité après la mort par balles d'un partisan du Hezbollah, à l'issue d'une manifestation du mouvement pro-iranien contre les autorités, déterminées à le désarmer",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ba6d435a01f31b6046a872968637afc20430365a.jpg",
    "rubric": "france-monde"
   },
@@ -1515,48 +1473,48 @@
    "url": "https://www.laprovence.com/article/france-monde/2547733447269914/deux-adolescents-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees",
    "title": "Deux adolescents écroués pour un projet \"terroriste\", le siège de LFI parmi les cibles envisagées",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/e3c2aa877407e67f334cf332a409d131a0c40c06.jpg",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/a5997e19d7a6b3c4867a013220506644fba28ff3.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/4704824307708114/rideaux-baisses-et-ventes-en-berne-le-noel-noir-des-commercants-face-aux-manifestations": {
    "url": "https://www.laprovence.com/article/france-monde/4704824307708114/rideaux-baisses-et-ventes-en-berne-le-noel-noir-des-commercants-face-aux-manifestations",
    "title": "Rideaux baissés et ventes en berne : le Noël noir des commerçants face aux manifestations",
-   "desc": "",
+   "desc": "Pas de trêve de Noël pour les commerçants : la mobilisation sociale de samedi, marquée par un important dispositif de sécurité, s'est traduite par une forte baisse d'activité, selon les fédérations du secteur, qui sonnent l'alarme après plusieurs semaines déjà difficiles",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/fcdbc5aacfb74cb4480f9f41d87a9dcefed6a265.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/2538681802580114/le-pont-de-crimee-de-nouveau-attaque-par-lukraine": {
    "url": "https://www.laprovence.com/article/france-monde/2538681802580114/le-pont-de-crimee-de-nouveau-attaque-par-lukraine",
    "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine",
-   "desc": "",
+   "desc": "L'Ukraine a de nouveau visé dimanche le pont reliant la Russie à la Crimée annexée avec des drones et missiles, tandis que le maire de Sloviansk a appelé les familles à évacuer ce bastion clé de l'Est pendant la trêve de Noël",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/7969205e42b596fa2be86dec1baa228ef51111af.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/13671583581830/lille-sous-le-choc-apres-la-mort-de-deux-jeunes-hommes-tues-sur-un-point-de-deal": {
    "url": "https://www.laprovence.com/article/france-monde/13671583581830/lille-sous-le-choc-apres-la-mort-de-deux-jeunes-hommes-tues-sur-un-point-de-deal",
    "title": "Lille sous le \"choc\" après la mort de deux jeunes hommes, tués sur un point de deal",
-   "desc": "",
+   "desc": "Deux jeunes hommes ont été tués par balles et un troisième a été blessé lors d'une fusillade près d'un point de deal samedi à proximité d'une école : Lille est sous le \"choc\", selon le maire de la ville, qui s'insurge contre les trafiquants qui \"font la loi\" dans certains quartiers",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/97410c4a7c25f73e5fb79b54e01862ea1860a321.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/17694120860936/lille-sous-le-choc-apres-la-mort-de-deux-jeunes-hommes-tues-sur-un-point-de-deal": {
    "url": "https://www.laprovence.com/article/france-monde/17694120860936/lille-sous-le-choc-apres-la-mort-de-deux-jeunes-hommes-tues-sur-un-point-de-deal",
    "title": "Lille sous le \"choc\" après la mort de deux jeunes hommes, tués sur un point de deal",
-   "desc": "",
+   "desc": "Deux jeunes hommes ont été tués par balles et un troisième a été blessé lors d'une fusillade près d'un point de deal samedi à proximité d'une école : Lille est sous le \"choc\", selon le maire de la ville, qui s'insurge contre les trafiquants qui \"font la loi\" dans certains quartiers",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/97410c4a7c25f73e5fb79b54e01862ea1860a321.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/12978709520760/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-nunez": {
    "url": "https://www.laprovence.com/article/france-monde/12978709520760/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-nunez",
    "title": "Dates de la présidentielle : \"La décision sera prise dans les jours qui viennent\", selon Nuñez",
-   "desc": "",
+   "desc": "La décision sur les dates de l'élection présidentielle \"sera prise dans les jours qui viennent\", a annoncé le ministre de l'Intérieur Laurent Nuñez dimanche sur France Inter",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/4c627602a2e53b544f4aeb695da8a57919f42510.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/12391913854650/deux-adolescents-mis-en-examen-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees": {
    "url": "https://www.laprovence.com/article/france-monde/12391913854650/deux-adolescents-mis-en-examen-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees",
    "title": "Deux adolescents mis en examen pour un projet \"terroriste\", le siège de LFI parmi les cibles envisagées",
-   "desc": "",
+   "desc": "Deux jeunes hommes ont été mis en examen et écroués pour \"association de malfaiteurs terroriste\", a-t-on appris dimanche de source judiciaire, suspectés d'un \"projet d’action violente\" visant plusieurs cibles dont le siège de La France insoumise, selon une source proche du dossier",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/4fd17c669c5345c511b130a29a348dc1a27e3eef.jpg",
    "rubric": "france-monde"
   },
@@ -1597,19 +1555,55 @@
   },
   "https://www.laprovence.com/article/france-monde/20375975159732/rdc-le-patron-de-loms-dans-lepicentre-debola-sur-les-lieux-dune-attaque": {
    "url": "https://www.laprovence.com/article/france-monde/20375975159732/rdc-le-patron-de-loms-dans-lepicentre-debola-sur-les-lieux-dune-attaque",
-   "title": "RDC: le patron de l'OMS dans l'épicentre d'Ebola, sur les lieux d'une attaque",
-   "desc": "Le patron de l'Organisation mondiale de la santé (OMS), en visite en RDC, s'est rendue dimanche dans une localité ciblée par une attaque des rebelles ADF dans l'est du pays, dans la région la plus touchée par l'épidémie d'Ebola en cours, a constaté l'AFP",
+   "title": "RDC: le patron de l'OMS à l'épicentre de l'épidémie d'Ebola, sur les lieux d'une attaque",
+   "desc": "Le patron de l'Organisation mondiale de la santé (OMS), en visite en RDC, s'est rendu dimanche dans une localité ciblée par une attaque des rebelles ADF dans l'est du pays, dans la région la plus touchée par l'épidémie d'Ebola en cours, a constaté l'AFP",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/38a4ae21268a493c3b8c8b8334f53dbf4508ee0e.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1885238647638214/euro-de-hand-les-bleues-couvertes-dor": {
+   "url": "https://www.laprovence.com/article/france-monde/1885238647638214/euro-de-hand-les-bleues-couvertes-dor",
+   "title": "Euro de hand : les Bleues couvertes d'or",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/72a6529c901446af58535368aaf77eaf219e8299.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/4369014560084714/tempete-diane-un-disparu-en-espagne-des-perturbations-en-france": {
+   "url": "https://www.laprovence.com/article/france-monde/4369014560084714/tempete-diane-un-disparu-en-espagne-des-perturbations-en-france",
+   "title": "Tempête Diane : un disparu en Espagne, des perturbations en France",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/e269d1534f5fa1190186de566c5cc035531850db.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/2624633405013614/la-france-envoie-700-tonnes-daide-humanitaire-au-soudan": {
+   "url": "https://www.laprovence.com/article/france-monde/2624633405013614/la-france-envoie-700-tonnes-daide-humanitaire-au-soudan",
+   "title": "La France envoie 700 tonnes d'aide humanitaire au Soudan",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/37bc1b305c940468e0026dd50acc7e62a4cb7b03.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/96681882736092/e-leclerc-cible-par-une-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises": {
+   "url": "https://www.laprovence.com/article/france-monde/96681882736092/e-leclerc-cible-par-une-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises",
+   "title": "E. Leclerc ciblé par une cyberattaque, des données de cartes de fidélité compromises",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5a45ebe0d03ab2f81f58e2ffcc86f35ea70df6f0.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/4764926008640914/nouvelles-violences-en-bretagne-apres-le-placement-dun-enfant-de-la-communaute-des-gens-du-voyage": {
+   "url": "https://www.laprovence.com/article/france-monde/4764926008640914/nouvelles-violences-en-bretagne-apres-le-placement-dun-enfant-de-la-communaute-des-gens-du-voyage",
+   "title": "Nouvelles violences en Bretagne après le placement d'un enfant de la communauté des gens du voyage",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/26a1c842a130073e18f64bb6536f43b60a037371.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1789602980486414/rdc-le-patron-de-loms-a-lepicentre-de-lepidemie-debola-sur-les-lieux-dune-attaque": {
+   "url": "https://www.laprovence.com/article/france-monde/1789602980486414/rdc-le-patron-de-loms-a-lepicentre-de-lepidemie-debola-sur-les-lieux-dune-attaque",
+   "title": "RDC : le patron de l'OMS à l'épicentre de l'épidémie d'Ebola, sur les lieux d'une attaque",
+   "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/38a4ae21268a493c3b8c8b8334f53dbf4508ee0e.jpg",
    "rubric": "france-monde"
   }
  },
  "marseille": {
-  "https://www.laprovence.com/article/om/42734028438724/football-national-2-un-derby-sans-folie-ni-vainqueur-entre-rousset-et-lom": "2026-12-12T20:43:07+00:00",
-  "https://www.laprovence.com/article/om/2256291402611915/ol-om-forfait-en-milieu-de-semaine-pierre-emile-hojbjerg-devrait-demarrer-l-olympico": "2026-12-12T20:43:06+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/59230852411323/incidents-en-marge-dom-levski-sofia-le-supporter-marseillais-mis-en-examen-a-ete-reincarcere": "2026-12-12T20:43:05+00:00",
-  "https://www.laprovence.com/article/culture-loisirs/2252867761532715/image-marseille-les-enfants-de-la-provence-ont-fete-noel-avant-lheure": "2026-12-12T20:43:04+00:00",
-  "https://www.laprovence.com/article/sports/1743333110965914/football-regional-1-leuga-ardziv-simpose-au-caractere-face-a-pertuis": "2026-12-13T02:45:42+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/84898658006248/jai-beaucoup-discute-avec-mes-parents-interpelle-cet-ete-a-marseille-ce-jeune-jobeur-sest-repenti": "2026-12-13T06:19:06+00:00",
   "https://www.laprovence.com/article/sports/2338882397670615/football-coupe-gambardella-aubagne-air-bel-au-rendez-vous-des-32es-de-final-apres-sa-victoire-face-a-gardanne-biver": "2026-12-13T19:54:29+00:00",
   "https://www.laprovence.com/article/sports/2333051694049615/rugby-federale-2-le-smuc-fait-dejouer-aubagne-et-soffre-le-derby": "2026-12-13T19:54:28+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/3289221227284915/marseille-11-interpellations-dont-6-mineurs-ce-samedi-soir-lors-dun-regroupement-a-la-plaine": "2026-12-13T19:54:27+00:00",
@@ -1622,12 +1616,6 @@
   "https://www.laprovence.com/article/om/61283795211434/ol-om-genesio-le-lyonnais-entraineur-mal-aime-en-son-pays": "2026-12-13T19:54:20+00:00",
   "https://www.laprovence.com/article/societe/27692275707898/a-marseille-une-clinique-ouvre-ses-portes-aux-lyceens-pour-leur-faire-decouvrir-ses-metiers": "2026-12-13T19:54:19+00:00",
   "https://www.laprovence.com/article/om/12448457310889/ol-om-hojbjerg-bien-present-dans-le-groupe-pour-lolympico": "2026-12-13T19:54:18+00:00",
-  "https://www.laprovence.com/article/sports/1455567467556414/rugby-federale-2-aubagne-et-le-smuc-renouent-avec-le-derby-sur-des-dynamiques-differentes": "2026-12-13T19:54:17+00:00",
-  "https://www.laprovence.com/article/sports/23521152830831/om-cest-vraiment-un-coach-sous-cote-nayef-aguerd-encense-bruno-genesio-avant-lolympico": "2026-12-13T19:54:16+00:00",
-  "https://www.laprovence.com/article/food/97368607161101/bouches-du-rhone-et-si-cette-annee-on-soffrait-un-chef-a-domicile-pour-les-fetes": "2026-12-13T19:54:15+00:00",
-  "https://www.laprovence.com/article/societe/4309711614849914/a-marseille-une-mere-et-sa-fille-ouvrent-une-boutique-de-bijoux-pour-faire-briller-leur-histoire-de-famille": "2026-12-13T19:54:14+00:00",
-  "https://www.laprovence.com/article/societe/3263065316116315/look-de-suv-coupe-grande-autonomie-interieur-connecte-on-a-teste-la-nouvelle-nissan-leaf-electrique-a-marseille": "2026-12-13T19:54:13+00:00",
-  "https://www.laprovence.com/article/societe/4229913034126614/on-refait-la-semaine-a-marseille-la-palme-d-or-de-la-honte-pour-les-racistes-de-l-ogc-nice": "2026-12-13T19:54:12+00:00",
   "https://www.laprovence.com/article/om/3321158002166415/lyon-om-une-victoire-du-gang-des-marseillais-pour-passer-la-treve-a-la-deuxieme-place-de-la-ligue-1": "2026-12-14T02:25:41+00:00",
   "https://www.laprovence.com/article/om/74605714583187/lyon-om-le-coach-etait-vraiment-tres-content-dans-le-vestiaire-raconte-himad-abdelli": "2026-12-14T02:25:40+00:00",
   "https://www.laprovence.com/article/om/55654399354783/lyon-om-les-matches-comme-celui-la-ca-se-gagne-insiste-amine-harit-apres-lolympico": "2026-12-14T02:25:39+00:00",
@@ -1803,51 +1791,21 @@
   "https://www.laprovence.com/article/om/87662071590718/direct-laprovence-direct-castanet-om-un-32e-de-finale-de-coupe-de-france-a-ne-pas-negliger-pour-les-olympiens": "2026-12-20T16:04:08+00:00",
   "https://www.laprovence.com/article/culture-loisirs/2316230735167314/noel-2026-la-pompe-a-lhuile-une-tradition-plusieurs-versions-pour-la-star-des-treize-desserts": "2026-12-20T16:04:07+00:00",
   "https://www.laprovence.com/article/om/4138083608327314/om-trois-choses-a-savoir-sur-alexi-koum-pressenti-pour-etre-titulaire-face-a-lus-castanet": "2026-12-20T16:04:06+00:00",
-  "https://www.laprovence.com/article/food/71228760977282/la-bouillabaisse-de-la-calanque-bleue-a-triomphe-a-singapour-et-va-soffrir-un-nouveau-championnat-a-marseille": "2026-12-20T16:04:05+00:00"
+  "https://www.laprovence.com/article/food/71228760977282/la-bouillabaisse-de-la-calanque-bleue-a-triomphe-a-singapour-et-va-soffrir-un-nouveau-championnat-a-marseille": "2026-12-20T16:04:05+00:00",
+  "https://www.laprovence.com/article/om/12678462976913/castanet-om-0-5-on-a-cree-quelque-chose-on-est-comme-une-famille-lance-timothy-weah-apres-la-victoire-olympienne": "2026-12-20T19:52:42+00:00",
+  "https://www.laprovence.com/article/om/47103425063488/coupe-de-france-lom-ira-a-thaon-n2-et-endoume-recevra-lyon-en-16es-de-finale": "2026-12-20T19:52:41+00:00",
+  "https://www.laprovence.com/article/om/4428202610326114/sanction-de-luefa-contre-lom-bientot-un-recours-pour-indemniser-les-supporters-leses-par-le-huis-clos": "2026-12-20T19:52:40+00:00",
+  "https://www.laprovence.com/article/sports/26281903207717/athletisme-wilkes-peeters-jean-charles-prennent-leurs-marques-au-meeting-de-noel-de-lac-miramas": "2026-12-20T19:52:39+00:00",
+  "https://www.laprovence.com/article/om/92702991317888/castanet-om-0-5-le-groupe-a-fait-ce-quil-fallait-pour-en-arriver-la-estime-bruno-genesio-apres-la-premiere-partie-de-saison": "2026-12-20T19:52:38+00:00",
+  "https://www.laprovence.com/article/sports/4405480452224214/football-coupe-de-france-endoume-elimine-bourg-en-bresse-dans-les-derniers-instants-et-file-en-16e-de-finale": "2026-12-20T19:52:37+00:00",
+  "https://www.laprovence.com/article/societe/1846865194378914/manifestation-du-19-decembre-apres-une-recette-plombee-la-foire-aux-santons-reprend-vie-ce-dimanche": "2026-12-20T19:52:36+00:00",
+  "https://www.laprovence.com/article/sports/2626537134962214/coupe-de-france-a-la-mi-temps-endoume-est-encore-dans-le-coup-face-a-bourg-en-bresse": "2026-12-20T19:52:35+00:00",
+  "https://www.laprovence.com/article/culture-loisirs/4360989952535314/marseille-le-collectif-la-horde-livre-les-corps-pour-des-danses-endiablees-au-mucem": "2026-12-20T19:52:34+00:00",
+  "https://www.laprovence.com/article/sports/2629286002138914/football-regional-1-leuga-ardziv-simpose-en-patron-a-cagnes": "2026-12-20T19:52:33+00:00",
+  "https://www.laprovence.com/article/region/22924054088939/padel-a-marseille-nicolas-molinero-remporte-le-p1000-de-son-club": "2026-12-20T19:52:32+00:00",
+  "https://www.laprovence.com/article/societe/2576201066344714/marseille-une-nouvelle-edition-du-repas-de-noel-solidaire-des-centres-emmaues-pointe-rouge-et-saint-marcel": "2026-12-20T19:52:31+00:00"
  },
  "marseille_items": {
-  "https://www.laprovence.com/article/om/42734028438724/football-national-2-un-derby-sans-folie-ni-vainqueur-entre-rousset-et-lom": {
-   "url": "https://www.laprovence.com/article/om/42734028438724/football-national-2-un-derby-sans-folie-ni-vainqueur-entre-rousset-et-lom",
-   "title": "Football - National 2 : un derby sans folie ni vainqueur entre Rousset et l'OM",
-   "desc": "Pour la dernière de l'année en championnat, Rousset et la réserve de l'OM se sont quittés sur un score de parité ce samedi soir (1-1) à la Plaine Sportive.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/12/match-de-n2-rousset-contre-l-om-ape002-12-12-26-1797106130_eb1d3fe1ad1b6002d3fe1ad1be32d3v_.jpg",
-   "rubric": "om"
-  },
-  "https://www.laprovence.com/article/om/2256291402611915/ol-om-forfait-en-milieu-de-semaine-pierre-emile-hojbjerg-devrait-demarrer-l-olympico": {
-   "url": "https://www.laprovence.com/article/om/2256291402611915/ol-om-forfait-en-milieu-de-semaine-pierre-emile-hojbjerg-devrait-demarrer-l-olympico",
-   "title": "VIDÉO OL-OM : forfait en milieu de semaine, Pierre-Emile Hojbjerg devrait démarrer l’Olympico",
-   "desc": "INFO LA PROVENCE. Forfait pour la réception du Celta Vigo en milieu de semaine, le taulier du milieu olympien Pierre-Emile Hojbjerg est touché au nerf sciatique. Sauf surprise, il est prévu dans le onze qui jouera à Lyon dimanche soir.",
-   "img": "https://medialb.ultimedia.com/multi/s3pxu/3f3rr3r-H.jpg",
-   "rubric": "om"
-  },
-  "https://www.laprovence.com/article/faits-divers-justice/59230852411323/incidents-en-marge-dom-levski-sofia-le-supporter-marseillais-mis-en-examen-a-ete-reincarcere": {
-   "url": "https://www.laprovence.com/article/faits-divers-justice/59230852411323/incidents-en-marge-dom-levski-sofia-le-supporter-marseillais-mis-en-examen-a-ete-reincarcere",
-   "title": "Incidents en marge d'OM-Levski Sofia : le supporter marseillais mis en examen a été réincarcéré",
-   "desc": "Ce membre des South Winners avait été interpellé pour des violences commises au Vélodrome le 26 novembre et au cours desquelles onze bulgares avaient été blessés. D'abord laissé sous contrôle judiciaire, il a finalement été placé en détention provisoire jeudi 10 décembre.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/26/football-uefa-europa-league-5e-journee-match-olympique-de-marseille-om-levski-sofia-bulgarie-au-stad-1795732889_73550964a80b677550964a80b4b550v_.jpg",
-   "rubric": "faits-divers-justice"
-  },
-  "https://www.laprovence.com/article/culture-loisirs/2252867761532715/image-marseille-les-enfants-de-la-provence-ont-fete-noel-avant-lheure": {
-   "url": "https://www.laprovence.com/article/culture-loisirs/2252867761532715/image-marseille-les-enfants-de-la-provence-ont-fete-noel-avant-lheure",
-   "title": "IMAGE. Marseille : les enfants de \"La Provence\" ont fêté Noël avant l'heure",
-   "desc": "Les CSE de La Provence et de La Provence Média ont organisé au cinéma Pathé Joliette le traditionnel arbre de Noël des enfants de \"La Provence\", ce samedi 12 décembre 2026.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/12/petits-et-grands-enfants-se-sont-retrouves-ce-samedi-matin-au-cinema-pathe-joliette-1797102227_6b9767749d1b620a767749d1b04a76v_.jpg",
-   "rubric": "culture-loisirs"
-  },
-  "https://www.laprovence.com/article/sports/1743333110965914/football-regional-1-leuga-ardziv-simpose-au-caractere-face-a-pertuis": {
-   "url": "https://www.laprovence.com/article/sports/1743333110965914/football-regional-1-leuga-ardziv-simpose-au-caractere-face-a-pertuis",
-   "title": "Régional 1 : l'EUGA Ardziv s'impose au caractère face à Pertuis",
-   "desc": "Ce samedi 12 décembre le leader marseillais s'est imposé sur la plus petite des marges face au séduisant promu pertuisien (1-0).",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/12/match-de-football-de-regional-1-opposant-luga-ardziz-vs-pertuis-au-stade-sevan-a-marseille-le-12-dec-1797112318_ed790046bd1b6e1890046bd1bb5890v_.jpg",
-   "rubric": "sports"
-  },
-  "https://www.laprovence.com/article/faits-divers-justice/84898658006248/jai-beaucoup-discute-avec-mes-parents-interpelle-cet-ete-a-marseille-ce-jeune-jobeur-sest-repenti": {
-   "url": "https://www.laprovence.com/article/faits-divers-justice/84898658006248/jai-beaucoup-discute-avec-mes-parents-interpelle-cet-ete-a-marseille-ce-jeune-jobeur-sest-repenti",
-   "title": "\"J'ai beaucoup discuté avec mes parents\" : interpellé cet été à Marseille, ce jeune jobeur s'est repenti",
-   "desc": "Originaire du Mans, Yannick, la petite vingtaine, avait été interpellé en juillet au Parc Kalliste en train de vendre des stupéfiants. Face à ses juges, il a montré les garanties nécessaires pour faire \"bonne impression\" et a été condamné à du travail d’intérêt général.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/12/une-dizaine-de-nouveaux-suspects-ont-ete-arretes-dans-l-affaire-de-la-guerre-de-la-paternelle-des-fu-1797091518_3781454b327a68b81454b327a9f814v_.jpg",
-   "rubric": "faits-divers-justice"
-  },
   "https://www.laprovence.com/article/sports/2338882397670615/football-coupe-gambardella-aubagne-air-bel-au-rendez-vous-des-32es-de-final-apres-sa-victoire-face-a-gardanne-biver": {
    "url": "https://www.laprovence.com/article/sports/2338882397670615/football-coupe-gambardella-aubagne-air-bel-au-rendez-vous-des-32es-de-final-apres-sa-victoire-face-a-gardanne-biver",
    "title": "Football - coupe Gambardella : Aubagne Air Bel au rendez-vous des 32es de finale après sa victoire face à Gardanne-Biver",
@@ -1931,48 +1889,6 @@
    "desc": "L'Olympique de Marseille a dévoilé le groupe retenu pour participer au choc contre Lyon ce dimanche soir (20h45).",
    "img": "https://medialb.ultimedia.com/multi/s3prr/3f55m5r-H.jpg",
    "rubric": "om"
-  },
-  "https://www.laprovence.com/article/sports/1455567467556414/rugby-federale-2-aubagne-et-le-smuc-renouent-avec-le-derby-sur-des-dynamiques-differentes": {
-   "url": "https://www.laprovence.com/article/sports/1455567467556414/rugby-federale-2-aubagne-et-le-smuc-renouent-avec-le-derby-sur-des-dynamiques-differentes",
-   "title": "Rugby - Fédérale 2 : Aubagne et le Smuc renouent avec le derby sur des dynamiques différentes",
-   "desc": "Réunis à l'échelon supérieur après trois ans et demi, les deux formations abordent leurs retrouvailles ce dimanche à Marseille avec des préoccupations bien différentes.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/12/si-les-marseillais-connaissent-un-exercice-delicat-ils-se-voient-bien-jouer-un-mauvais-tour-aux-auba-1797083541_75cda7215d1b659cda7215d1b1dcdav_.jpg",
-   "rubric": "sports"
-  },
-  "https://www.laprovence.com/article/sports/23521152830831/om-cest-vraiment-un-coach-sous-cote-nayef-aguerd-encense-bruno-genesio-avant-lolympico": {
-   "url": "https://www.laprovence.com/article/sports/23521152830831/om-cest-vraiment-un-coach-sous-cote-nayef-aguerd-encense-bruno-genesio-avant-lolympico",
-   "title": "OM : \"C'est vraiment un coach sous-coté\", Nayef Aguerd encense Bruno Genesio avant l'Olympico",
-   "desc": "L'international marocain, en grande forme avec l'OM, s'est confié sur sa relation privilégiée avec son entraîneur, Bruno Genesio, qu'il a également connu à Rennes entre 2021 et 2022.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/13/nayef-aguerd-est-un-cadre-de-bruno-genesio-match-olympique-de-marseille-om-celta-vigo-espagne-au-sta-1797152363_00080ae65e1b684080ae65e1b78080v_.jpg",
-   "rubric": "sports"
-  },
-  "https://www.laprovence.com/article/food/97368607161101/bouches-du-rhone-et-si-cette-annee-on-soffrait-un-chef-a-domicile-pour-les-fetes": {
-   "url": "https://www.laprovence.com/article/food/97368607161101/bouches-du-rhone-et-si-cette-annee-on-soffrait-un-chef-a-domicile-pour-les-fetes",
-   "title": "Bouches-du-Rhône : et si cette année on s'offrait un chef à domicile pour les fêtes ?",
-   "desc": "La formule fait de plus en plus d'adeptes, côté cuisiniers comme côté clients. Rencontre avec le chef à domicile Benjamin Tur, qui rayonne sur toutes les Bouches-du-Rhône.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/13/le-chef-benjamin-tur-en-septembre-dernier-lors-d-un-repas-du-cote-de-l-etang-de-berre-pour-noel-il-p-1797151961_3636803a9d0b64a36803a9d0b3e368v_.jpg",
-   "rubric": "food"
-  },
-  "https://www.laprovence.com/article/societe/4309711614849914/a-marseille-une-mere-et-sa-fille-ouvrent-une-boutique-de-bijoux-pour-faire-briller-leur-histoire-de-famille": {
-   "url": "https://www.laprovence.com/article/societe/4309711614849914/a-marseille-une-mere-et-sa-fille-ouvrent-une-boutique-de-bijoux-pour-faire-briller-leur-histoire-de-famille",
-   "title": "À Marseille, une mère et sa fille ouvrent une boutique de bijoux pour faire briller leur histoire de famille",
-   "desc": "Cette nouvelle adresse vient d’ouvrir ses portes sur la place Léopold-Baverel, dans le 8e arrondissement. Derrière Maison Jolya, un concept chaleureux imaginé par Johana et sa mère Angela, où bijoux, créativité et convivialité se conjuguent au féminin.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/13/johana-et-angela-de-la-maison-jolya-une-histoire-de-famille-1797150717_01359567411b655359567411b69359v_.jpg",
-   "rubric": "societe"
-  },
-  "https://www.laprovence.com/article/societe/3263065316116315/look-de-suv-coupe-grande-autonomie-interieur-connecte-on-a-teste-la-nouvelle-nissan-leaf-electrique-a-marseille": {
-   "url": "https://www.laprovence.com/article/societe/3263065316116315/look-de-suv-coupe-grande-autonomie-interieur-connecte-on-a-teste-la-nouvelle-nissan-leaf-electrique-a-marseille",
-   "title": "Look de SUV coupé, grande autonomie, intérieur connecté… on a testé la nouvelle Nissan Leaf électrique à Marseille",
-   "desc": "La voiture électrique, pionnière dans le secteur au début des années 2010, rempile pour une troisième génération qui la fait passer d’une citadine passe-partout à un exubérant SUV coupé, capable de parcourir plus de 600 kilomètres en une seule charge. On l’a essayée.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/13/la-nissan-leaf-dans-le-centre-ville-de-marseille-le-17-novembre-2026-1797144012_b8984803961b6bc984803961b90a84v_.jpg",
-   "rubric": "societe"
-  },
-  "https://www.laprovence.com/article/societe/4229913034126614/on-refait-la-semaine-a-marseille-la-palme-d-or-de-la-honte-pour-les-racistes-de-l-ogc-nice": {
-   "url": "https://www.laprovence.com/article/societe/4229913034126614/on-refait-la-semaine-a-marseille-la-palme-d-or-de-la-honte-pour-les-racistes-de-l-ogc-nice",
-   "title": "On refait la semaine à Marseille : la palme d’or de la honte pour les racistes de l’OGC-Nice",
-   "desc": "Chaque dimanche, on refait le tour de l’actualité locale à Marseille. Morceaux choisis de nouvelles majeures cette semaine avec un brin de dérision (ou pas).",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/13/patrick-vallauri-president-dune-societe-de-securite-et-frederic-braquet-le-referent-supporter-de-log-1797142735_93805234181b6e7805234181bbb805v_.jpg",
-   "rubric": "societe"
   },
   "https://www.laprovence.com/article/om/3321158002166415/lyon-om-une-victoire-du-gang-des-marseillais-pour-passer-la-treve-a-la-deuxieme-place-de-la-ligue-1": {
    "url": "https://www.laprovence.com/article/om/3321158002166415/lyon-om-une-victoire-du-gang-des-marseillais-pour-passer-la-treve-a-la-deuxieme-place-de-la-ligue-1",
@@ -3062,14 +2978,14 @@
   "https://www.laprovence.com/article/om/60580668430345/le-sacre-face-a-milan-la-remontee-contre-montpellier-votez-pour-elire-le-plus-beau-match-de-lhistoire-de-lom": {
    "url": "https://www.laprovence.com/article/om/60580668430345/le-sacre-face-a-milan-la-remontee-contre-montpellier-votez-pour-elire-le-plus-beau-match-de-lhistoire-de-lom",
    "title": "Le sacre face à Milan, la remontée contre Montpellier... votez pour élire le plus beau match de l'histoire de l'OM",
-   "desc": "",
+   "desc": "Depuis 1899, de nombreuses rencontres d'anthologie ont forgé l'histoire de l'OM et rythment le quotidien des supporters olympiens. Benfica 1990, Milan 1993, Montpellier 1998, Newcastle 2003, Leipzig 2018… Quel est le plus beau match de l'histoire du club ? À vous de trancher !",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/de-nombreuses-rencontres-danthologie-ont-forge-lhistoire-de-lom-match-olympique-de-marseille-om-pari-1797760892_6e9d8c57a72b652ad8c57a72b16ad8v_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/om/12237724562550/castanet-om-emerson-fait-son-retour-dans-le-groupe-pour-le-dernier-match-de-lannee": {
    "url": "https://www.laprovence.com/article/om/12237724562550/castanet-om-emerson-fait-son-retour-dans-le-groupe-pour-le-dernier-match-de-lannee",
    "title": "Castanet-OM : Emerson fait son retour dans le groupe pour le dernier match de l'année",
-   "desc": "",
+   "desc": "L'Olympique de Marseille a dévoilé le groupe retenu par Bruno Genesio pour participer au 32e de finale de coupe de France contre l'US Castanet ce dimanche (14h45).",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/emerson-palmieri-fait-son-grand-retour-dans-le-groupe-olympien-1797756051_17124773972b61b124773972bee124v_.jpg",
    "rubric": "om"
   },
@@ -3159,52 +3075,136 @@
   },
   "https://www.laprovence.com/article/om/4740015294572214/castanet-om-0-5-gouiri-trop-fort-koum-a-la-fete-decouvrez-les-notes-des-olympiens": {
    "url": "https://www.laprovence.com/article/om/4740015294572214/castanet-om-0-5-gouiri-trop-fort-koum-a-la-fete-decouvrez-les-notes-des-olympiens",
-   "title": "Castanet - OM (0-5) : Gouiri trop fort, Koum à la fête... Découvrez les notes des Olympiens",
-   "desc": "",
+   "title": "Castanet-OM (0-5) : Gouiri trop fort, Koum à la fête... Découvrez les notes des Olympiens",
+   "desc": "L'avant-centre de l'OM a encore été clinique pour punir les largesses défensives de Castanet. Le minot, lui, a célébré sa première titularisation par son premier but ce dimanche après-midi à Toulouse pour le 32e de finale victorieux (0-5).",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/n1a5921-jpg-1797781411_cf2d3bade72b6e33d3bade72bc73d3v_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/sports/2512953544836614/handball-nationale-3-avignon-s-impose-dans-la-douleur-et-finit-bien-2026": {
    "url": "https://www.laprovence.com/article/sports/2512953544836614/handball-nationale-3-avignon-s-impose-dans-la-douleur-et-finit-bien-2026",
    "title": "Handball - Nationale 3 : Avignon s’impose dans la douleur et finit bien 2026",
-   "desc": "",
+   "desc": "Samedi 19 décembre, face à l’avant-dernier de la poule 8, les Avignonnais ont joué avec les nerfs mais ont sauvé l’essentiel (37-34).",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/kinaoui-1797774930_8da0a688b72b681b0a688b72b75b0av_.jpg",
    "rubric": "sports"
   },
   "https://www.laprovence.com/article/societe/30982654381587/marseille-les-crieureuses-racontent-chaque-jour-du-proces-en-appel-de-la-rue-d-aubagne-a-l-endroit-du-drame": {
    "url": "https://www.laprovence.com/article/societe/30982654381587/marseille-les-crieureuses-racontent-chaque-jour-du-proces-en-appel-de-la-rue-d-aubagne-a-l-endroit-du-drame",
    "title": "Marseille : les \"Crieureuses\" racontent chaque jour du procès en appel de la rue d’Aubagne à l’endroit du drame",
-   "desc": "",
+   "desc": "Le procès en appel de la rue d’Aubagne s’est terminé ce jeudi 17 décembre, son verdict sera annoncé le 24 mai 2027. Une centaine de personnes étaient réunies devant le Lieu ressources de la rue d’Aubagne pour écouter les Crieureuses publiques, paroles vivantes du procès hors des murs.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/les-crieureuses-se-sont-mobilises-ce-samedi-rue-d-aubagne-1797774796_98196495762b69c196495762b50296v_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/om/87662071590718/direct-laprovence-direct-castanet-om-un-32e-de-finale-de-coupe-de-france-a-ne-pas-negliger-pour-les-olympiens": {
    "url": "https://www.laprovence.com/article/om/87662071590718/direct-laprovence-direct-castanet-om-un-32e-de-finale-de-coupe-de-france-a-ne-pas-negliger-pour-les-olympiens",
    "title": "Castanet-OM (0-5) : sérieux, les Olympiens filent tranquillement en 16e de coupe de France",
-   "desc": "",
+   "desc": "L'OM a facilement éliminé le club amateur de l'US Castanet en 32e de finale de la coupe de France ce dimanche après-midi (0-5).",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/n1a6194-jpg-1797779249_c5624fbee72b6c9624fbee72b8d624v_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/culture-loisirs/2316230735167314/noel-2026-la-pompe-a-lhuile-une-tradition-plusieurs-versions-pour-la-star-des-treize-desserts": {
    "url": "https://www.laprovence.com/article/culture-loisirs/2316230735167314/noel-2026-la-pompe-a-lhuile-une-tradition-plusieurs-versions-pour-la-star-des-treize-desserts",
    "title": "Noël 2026 : la pompe à l'huile, \"une tradition, plusieurs versions\" pour la star des Treize desserts",
-   "desc": "",
+   "desc": "Recette, ingrédients, forme : la pompe à l’huile est sur toutes les tables, mais elle n’a jamais le même goût, sinon celui du souvenir d’enfance.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/illustration-des-pompes-du-four-des-navettes-avec-m-imbert-041226gbr02-041226gbr02-1797757170_e877da7b921b64d77da7b921b1187dv_.jpg",
    "rubric": "culture-loisirs"
   },
   "https://www.laprovence.com/article/om/4138083608327314/om-trois-choses-a-savoir-sur-alexi-koum-pressenti-pour-etre-titulaire-face-a-lus-castanet": {
    "url": "https://www.laprovence.com/article/om/4138083608327314/om-trois-choses-a-savoir-sur-alexi-koum-pressenti-pour-etre-titulaire-face-a-lus-castanet",
    "title": "OM : trois choses à savoir sur Alexi Koum pressenti pour être titulaire face à l'US Castanet",
-   "desc": "",
+   "desc": "Malgré le retour d'Emerson Palmieri, le jeune Alexi Koum pourrait profiter de l'absence d'Ulisses Garcia pour débuter sur le flanc gauche de la défense olympienne face à l'US Castanet ce dimanche (14h45).",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/alexi-koum-devrait-demarrer-en-coupe-de-france-1797764919_7b5c7f07b72b65f5c7f07b72b236c7v_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/food/71228760977282/la-bouillabaisse-de-la-calanque-bleue-a-triomphe-a-singapour-et-va-soffrir-un-nouveau-championnat-a-marseille": {
    "url": "https://www.laprovence.com/article/food/71228760977282/la-bouillabaisse-de-la-calanque-bleue-a-triomphe-a-singapour-et-va-soffrir-un-nouveau-championnat-a-marseille",
    "title": "La bouillabaisse de La Calanque bleue a triomphé à Singapour et va s'offrir un nouveau championnat à Marseille",
-   "desc": "",
+   "desc": "De retour d’une tournée triomphale en Asie, le chef de La Calanque bleue, Yvan Vahanian, raconte le rayonnement international de l’emblématique plat provençal. Prochaine étape de cette épopée : un championnat de France à Marseille en 2027.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/les-equipes-de-la-calanque-bleue-ont-ete-accueillies-avec-ferveur-a-singapour-ou-ils-ont-mis-en-vale-1797596777_9ac1994fa22b6aec1994fa22b82d19v_.jpg",
    "rubric": "food"
+  },
+  "https://www.laprovence.com/article/om/12678462976913/castanet-om-0-5-on-a-cree-quelque-chose-on-est-comme-une-famille-lance-timothy-weah-apres-la-victoire-olympienne": {
+   "url": "https://www.laprovence.com/article/om/12678462976913/castanet-om-0-5-on-a-cree-quelque-chose-on-est-comme-une-famille-lance-timothy-weah-apres-la-victoire-olympienne",
+   "title": "Castanet-OM (0-5) : \"On a créé quelque chose, on est comme une famille\", lance Timothy Weah après la victoire olympienne",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/n1a5401-jpg-1797795641_68587c5e282b64c587c5e282b20687v_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/om/47103425063488/coupe-de-france-lom-ira-a-thaon-n2-et-endoume-recevra-lyon-en-16es-de-finale": {
+   "url": "https://www.laprovence.com/article/om/47103425063488/coupe-de-france-lom-ira-a-thaon-n2-et-endoume-recevra-lyon-en-16es-de-finale",
+   "title": "Coupe de France : l'OM ira à Thaon (N2) et Endoume recevra Lyon en 16es de finale",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/endoume-et-l-om-verront-les-16es-de-finale-de-coupe-de-france-1797793956_3e22dc84282b65232dc84282b9632dv_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/om/4428202610326114/sanction-de-luefa-contre-lom-bientot-un-recours-pour-indemniser-les-supporters-leses-par-le-huis-clos": {
+   "url": "https://www.laprovence.com/article/om/4428202610326114/sanction-de-luefa-contre-lom-bientot-un-recours-pour-indemniser-les-supporters-leses-par-le-huis-clos",
+   "title": "Sanction de l'UEFA contre l'OM : bientôt un recours pour indemniser les supporters lésés par le huis clos",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/comme-cela-a-ete-le-cas-contre-le-celta-vigo-l-uefa-a-decide-que-toutes-les-rencontres-europeennes-d-1797793789_c3ae6262182b6e7ae6262182babae6v_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/sports/26281903207717/athletisme-wilkes-peeters-jean-charles-prennent-leurs-marques-au-meeting-de-noel-de-lac-miramas": {
+   "url": "https://www.laprovence.com/article/sports/26281903207717/athletisme-wilkes-peeters-jean-charles-prennent-leurs-marques-au-meeting-de-noel-de-lac-miramas",
+   "title": "Athlétisme : Wilkes, Peeters, Jean-Charles prennent leurs marques au meeting de Noël de l'AC Miramas",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/thomas-wilkes-a-delaisse-les-haies-le-temps-d-un-meeting-au-stadium-de-miramas-1797791873_4e7d4c6c182b6228d4c6c182b368d4v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/om/92702991317888/castanet-om-0-5-le-groupe-a-fait-ce-quil-fallait-pour-en-arriver-la-estime-bruno-genesio-apres-la-premiere-partie-de-saison": {
+   "url": "https://www.laprovence.com/article/om/92702991317888/castanet-om-0-5-le-groupe-a-fait-ce-quil-fallait-pour-en-arriver-la-estime-bruno-genesio-apres-la-premiere-partie-de-saison",
+   "title": "Castanet-OM (0-5) : \"Le groupe a fait ce qu'il fallait pour en arriver là\", estime Bruno Genesio après la première partie de saison",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/z0a6661-jpg-1797792233_cc292720082b641392720082b45392v_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/sports/4405480452224214/football-coupe-de-france-endoume-elimine-bourg-en-bresse-dans-les-derniers-instants-et-file-en-16e-de-finale": {
+   "url": "https://www.laprovence.com/article/sports/4405480452224214/football-coupe-de-france-endoume-elimine-bourg-en-bresse-dans-les-derniers-instants-et-file-en-16e-de-finale",
+   "title": "Football - Coupe de France : Endoume élimine Bourg-en-Bresse dans les derniers instants et file en 16e de finale",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/mangoni-1797791517_b0b109ee182b6b4b109ee182b98b10v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/societe/1846865194378914/manifestation-du-19-decembre-apres-une-recette-plombee-la-foire-aux-santons-reprend-vie-ce-dimanche": {
+   "url": "https://www.laprovence.com/article/societe/1846865194378914/manifestation-du-19-decembre-apres-une-recette-plombee-la-foire-aux-santons-reprend-vie-ce-dimanche",
+   "title": "Manifestation du 19 décembre : après une recette plombée, la Foire aux santons reprend vie ce dimanche",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/photo-1797789346_b3bb858cf72b6b7bb858cf72b9bbb8v_.jpg",
+   "rubric": "societe"
+  },
+  "https://www.laprovence.com/article/sports/2626537134962214/coupe-de-france-a-la-mi-temps-endoume-est-encore-dans-le-coup-face-a-bourg-en-bresse": {
+   "url": "https://www.laprovence.com/article/sports/2626537134962214/coupe-de-france-a-la-mi-temps-endoume-est-encore-dans-le-coup-face-a-bourg-en-bresse",
+   "title": "Coupe de France : à la mi-temps, Endoume est encore dans le coup face à Bourg-en-Bresse",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/200-fumigenes-ont-ete-crackes-a-l-entree-des-joueurs-1797788203_acb48ea0182b690c48ea0182b64c48v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/culture-loisirs/4360989952535314/marseille-le-collectif-la-horde-livre-les-corps-pour-des-danses-endiablees-au-mucem": {
+   "url": "https://www.laprovence.com/article/culture-loisirs/4360989952535314/marseille-le-collectif-la-horde-livre-les-corps-pour-des-danses-endiablees-au-mucem",
+   "title": "Marseille : le collectif (LA) HORDE livre les corps pour des danses endiablées au Mucem",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/spectacle-de-la-horde-au-mucem-191226lac02-1797787068_fe596be0c62b613696be0c62be6696v_.jpg",
+   "rubric": "culture-loisirs"
+  },
+  "https://www.laprovence.com/article/sports/2629286002138914/football-regional-1-leuga-ardziv-simpose-en-patron-a-cagnes": {
+   "url": "https://www.laprovence.com/article/sports/2629286002138914/football-regional-1-leuga-ardziv-simpose-en-patron-a-cagnes",
+   "title": "Football - Régional 1 : l'EUGA Ardziv s'impose en patron à Cagnes",
+   "desc": "En déplacement à Cagnes, le club marseillais a conforté son fauteuil de leader ce dimanche (5-1).",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/football-regional-1-match-euga-ardziz-vs-pertuis-au-stade-sevan-football-regional-1-121226jmh05-1797786564_d1f44a7b082b6c5f44a7b082b99f44v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/region/22924054088939/padel-a-marseille-nicolas-molinero-remporte-le-p1000-de-son-club": {
+   "url": "https://www.laprovence.com/article/region/22924054088939/padel-a-marseille-nicolas-molinero-remporte-le-p1000-de-son-club",
+   "title": "Padel : à Marseille, Nicolas Molinero remporte le P1000 de son club",
+   "desc": "L'enseignant du Cap 7 Padel a remporté, ce dimanche à Marseille, le P1000 de son club avec le Bandolais Alexandre Toppin. Amis dans la vie et complémentaires sur le court, ils ont pris le dessus sur les frères Armand en finale (6-4, 6-4).",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/fds-1797785255_7e8e7d75082b6729e7d75082b369e7v_.jpg",
+   "rubric": "region"
+  },
+  "https://www.laprovence.com/article/societe/2576201066344714/marseille-une-nouvelle-edition-du-repas-de-noel-solidaire-des-centres-emmaues-pointe-rouge-et-saint-marcel": {
+   "url": "https://www.laprovence.com/article/societe/2576201066344714/marseille-une-nouvelle-edition-du-repas-de-noel-solidaire-des-centres-emmaues-pointe-rouge-et-saint-marcel",
+   "title": "Marseille : une nouvelle édition du repas de Noël solidaire des centres Emmaüs Pointe Rouge et Saint-Marcel",
+   "desc": "Pour la 15e année consécutive Emmaüs organise un repas de Noël pour les personnes en situation de précarité.",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/20/de-nombreuses-grandes-tables-pour-ce-repas-solidaire-square-stalingrad-1797783169_1e8f7a9fe42b6229f7a9fe42b169f7v_.jpg",
+   "rubric": "societe"
   }
  }
 }
