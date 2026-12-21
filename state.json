@@ -7,9 +7,6 @@
   "https://www.laprovence.com/article/france-monde/10997240466958/maduro-reclame-limmunite-devant-une-nouvelle-juge-a-new-york": "2026-12-17T20:25:16+00:00",
   "https://www.laprovence.com/article/france-monde/2264353774414914/sncf-des-degats-tres-importants-sur-200-km-de-voies-sur-le-paris-toulouse-castex": "2026-12-17T20:25:15+00:00",
   "https://www.laprovence.com/article/france-monde/92382723178796/toulouse-3e-ville-de-france-devant-lyon-la-population-nationale-progresse": "2026-12-17T20:25:14+00:00",
-  "https://www.laprovence.com/article/france-monde/92959150872943/affaire-lyhanna-attentat-de-trappes-celine-dion-a-paris-10-evenements-marquants-de-2026-en-france": "2026-12-17T20:25:13+00:00",
-  "https://www.laprovence.com/article/france-monde/98821247521856/la-promesse-decue-demmanuel-macron-president-dune-france-en-crises": "2026-12-17T20:25:12+00:00",
-  "https://www.laprovence.com/article/france-monde/1818916053353714/tsiganes-internes-de-1940-a-1946-la-responsabilite-de-letat-francais-reconnue-par-la-justice": "2026-12-17T20:25:11+00:00",
   "https://www.laprovence.com/article/france-monde/2401310918284714/face-a-un-fort-sentiment-de-crise-le-japon-renforce-sa-strategie-de-defense": "2026-12-18T11:16:14+00:00",
   "https://www.laprovence.com/article/france-monde/2395638301822414/nouvelle-attaque-de-lukraine-contre-le-pont-de-crimee": "2026-12-18T11:16:13+00:00",
   "https://www.laprovence.com/article/france-monde/64693869941475/perpetuite-reelle-requise-contre-lauteur-de-lattentat-contre-la-basilique-de-nice": "2026-12-18T11:16:12+00:00",
@@ -199,7 +196,10 @@
   "https://www.laprovence.com/article/france-monde/5539422697542114/automobile-les-27-echouent-sur-une-definition-commune-du-made-in-europe": "2026-12-21T20:10:40+00:00",
   "https://www.laprovence.com/article/france-monde/5096358673543214/groenland-le-premier-ministre-setait-prepare-a-un-possible-enlevement-par-les-etats-unis": "2026-12-21T20:10:39+00:00",
   "https://www.laprovence.com/article/france-monde/5091192735177114/huit-morts-des-femmes-et-des-enfants-blesses-les-frappes-israeliennes-continuent-de-ravager-gaza-malgre-le-cessez-le-feu": "2026-12-21T20:10:38+00:00",
-  "https://www.laprovence.com/article/france-monde/41498670929736/explosions-en-serbie-la-russie-souhaite-etre-associee-a-lenquete": "2026-12-21T20:10:37+00:00"
+  "https://www.laprovence.com/article/france-monde/41498670929736/explosions-en-serbie-la-russie-souhaite-etre-associee-a-lenquete": "2026-12-21T20:10:37+00:00",
+  "https://www.laprovence.com/article/france-monde/3666210345118414/australie-le-ministre-de-linterieur-met-en-garde-contre-une-deuxieme-vague-de-cyberattaques": "2026-12-21T22:53:51+00:00",
+  "https://www.laprovence.com/article/france-monde/5401863488370514/irak-enquete-apres-une-frappe-visant-un-groupe-pro-iranien": "2026-12-21T22:53:50+00:00",
+  "https://www.laprovence.com/article/france-monde/70818007031726/catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-lonu-par-interim": "2026-12-21T22:53:49+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/12562992051535/ligue-1-lom-perd-un-point-mais-a-les-mains-libres": {
@@ -249,27 +249,6 @@
    "title": "Toulouse 3e ville de France devant Lyon, la population nationale progresse",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f60b9613676b3d3fdb7b89f753da9b7b9225dfaa.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/92959150872943/affaire-lyhanna-attentat-de-trappes-celine-dion-a-paris-10-evenements-marquants-de-2026-en-france": {
-   "url": "https://www.laprovence.com/article/france-monde/92959150872943/affaire-lyhanna-attentat-de-trappes-celine-dion-a-paris-10-evenements-marquants-de-2026-en-france",
-   "title": "Affaire Lyhanna, attentat de Trappes, Céline Dion à Paris : 10 événements marquants de 2026 en France",
-   "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/b46b61a48524670aab275133618f6d1648c5fd95.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/98821247521856/la-promesse-decue-demmanuel-macron-president-dune-france-en-crises": {
-   "url": "https://www.laprovence.com/article/france-monde/98821247521856/la-promesse-decue-demmanuel-macron-president-dune-france-en-crises",
-   "title": "La promesse déçue d'Emmanuel Macron, président d'une France en crises",
-   "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/cc015786bf9e46109d1c0601ed4a3f392fc03754.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1818916053353714/tsiganes-internes-de-1940-a-1946-la-responsabilite-de-letat-francais-reconnue-par-la-justice": {
-   "url": "https://www.laprovence.com/article/france-monde/1818916053353714/tsiganes-internes-de-1940-a-1946-la-responsabilite-de-letat-francais-reconnue-par-la-justice",
-   "title": "Tsiganes internés de 1940 à 1946 : la responsabilité de l'Etat français reconnue par la justice",
-   "desc": "La justice administrative a reconnu jeudi la responsabilité de l'Etat dans les persécutions dont furent victimes les populations tsiganes durant la Seconde Guerre mondiale en France et accordé 1.000 euros d'indemnisation à une personne internée en 1943 dans un camp du Maine-et-Loire",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5d800fa50324bbba888b2a02d9190706024c96a0.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/2401310918284714/face-a-un-fort-sentiment-de-crise-le-japon-renforce-sa-strategie-de-defense": {
@@ -1303,8 +1282,8 @@
   },
   "https://www.laprovence.com/article/france-monde/32874800467459/affaire-nvidia-singapour-elargit-lenquete-pekin-reagit-aux-restrictions-americaines": {
    "url": "https://www.laprovence.com/article/france-monde/32874800467459/affaire-nvidia-singapour-elargit-lenquete-pekin-reagit-aux-restrictions-americaines",
-   "title": "Le Congrès américain examine des restrictions à l'exportation de puces avec Pékin dans le viseur",
-   "desc": "Les députés américains s'apprêtent à voter lundi sur un projet de loi phare pour contrôler davantage les exportations de puces. Un texte auquel Pékin a promis une réponse \"vigoureuse\", accentuant le risque de reprise du conflit commercial entre les deux puissances",
+   "title": "Le Congrès américain adopte des restrictions à l'exportation de puces, Pékin dans le viseur",
+   "desc": "Le Congrès américain a adopté lundi un projet de loi phare pour restreindre les exportations de puces informatiques, un texte critiqué par des alliés européens et surtout Pékin, accentuant le risque de reprise du conflit commercial entre les deux puissances",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d379c00dd2b404a994656b7792bab04e9dc32479.jpg",
    "rubric": "france-monde"
   },
@@ -1542,21 +1521,21 @@
   "https://www.laprovence.com/article/france-monde/342458510824314/fuites-hostiles-au-roi-charles-iii-le-premier-ministre-britannique-andy-burnham-confirme-l-ouverture-d-une-enquete": {
    "url": "https://www.laprovence.com/article/france-monde/342458510824314/fuites-hostiles-au-roi-charles-iii-le-premier-ministre-britannique-andy-burnham-confirme-l-ouverture-d-une-enquete",
    "title": "Fuites hostiles au roi Charles III : le Premier ministre britannique Andy Burnham confirme l’ouverture d’une enquête",
-   "desc": "",
+   "desc": "Le projet de réforme, qui laisse présager une longue bataille parlementaire, a suscité dès son annonce jeudi une intervention inhabituelle de Buckingham Palace, soucieux de voir préservés les \"atouts actuels\" de la chambre haute, actuellement composée de quelque 800 membres.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/14/britain-s-new-prime-minister-andy-burnham-gives-his-first-speech-in-front-of-10-downing-street-in-ce-1797260993_eff46c5b1e5a644056c5b1e5a4a056v_.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/5582476679819314/explosion-au-port-de-beyrouth-la-justice-entame-une-procedure-contre-l-ancien-president-michel-aoun": {
    "url": "https://www.laprovence.com/article/france-monde/5582476679819314/explosion-au-port-de-beyrouth-la-justice-entame-une-procedure-contre-l-ancien-president-michel-aoun",
    "title": "Explosion au port de Beyrouth : la justice entame une procédure contre l’ancien président libanais Michel Aoun",
-   "desc": "",
+   "desc": "Le juge a déjà délivré des mandats d’arrêt par contumace contre un ancien Premier ministre et trois anciens ministres, et arrêté neuf haut gradés de l’armée et des services de sécurité.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/21/carte-irak-1797865264_3de874efd70b651f874efd70b25f87v_.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/339228550519914/detroit-d-ormuz-trois-navires-vises-par-des-projectiles-d-origine-inconnue": {
    "url": "https://www.laprovence.com/article/france-monde/339228550519914/detroit-d-ormuz-trois-navires-vises-par-des-projectiles-d-origine-inconnue",
    "title": "Détroit d’Ormuz : trois navires visés par des projectiles \"d’origine inconnue\"",
-   "desc": "",
+   "desc": "L’agence a d’abord signalé deux incidents dans la stratégique voie maritime, qui ont provoqué des incendies à bord d’un vraquier et d’un pétrolier.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/21/des-cargos-et-des-petroliers-au-large-de-fujairah-dans-le-detroit-dormuz-le-25-fevrier-2026-1797864778_413ba9948dfa6753ba9948dfa493bav_.jpg",
    "rubric": "france-monde"
   },
@@ -1601,6 +1580,27 @@
    "desc": "Après les explosions meurtrières dans une usine d'armement en Serbie, des soupçons visant les services secrets russes placent Belgrade au cœur de rivalités entre Moscou et les Occidentaux, alors que le pays des Balkans traverse une délicate transition politique",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/7f2031deb0b525f6cd182bf27efdbd7299e2dad1.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/3666210345118414/australie-le-ministre-de-linterieur-met-en-garde-contre-une-deuxieme-vague-de-cyberattaques": {
+   "url": "https://www.laprovence.com/article/france-monde/3666210345118414/australie-le-ministre-de-linterieur-met-en-garde-contre-une-deuxieme-vague-de-cyberattaques",
+   "title": "Australie : le ministre de l'Intérieur met en garde contre une deuxième vague de cyberattaques",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/bd20aac88124514b632988439a13f6daac463bcf.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/5401863488370514/irak-enquete-apres-une-frappe-visant-un-groupe-pro-iranien": {
+   "url": "https://www.laprovence.com/article/france-monde/5401863488370514/irak-enquete-apres-une-frappe-visant-un-groupe-pro-iranien",
+   "title": "Irak : enquête après une frappe visant un groupe pro-iranien",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8275615310b8bd0a533e04f0f6bb06a182c17612.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/70818007031726/catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-lonu-par-interim": {
+   "url": "https://www.laprovence.com/article/france-monde/70818007031726/catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-lonu-par-interim",
+   "title": "Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/4d29de4aa2af91369836c2b87dc0ce653b52b810.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
@@ -1616,7 +1616,6 @@
   "https://www.laprovence.com/article/culture-loisirs/3373853303205915/marseille-la-friche-la-belle-de-mai-et-le-theatre-la-criee-face-au-mur-budgetaire": "2026-12-14T22:33:23+00:00",
   "https://www.laprovence.com/article/societe/24045771172215/marseille-les-etudiants-de-saint-exupery-font-vivre-la-magie-de-noel-chez-les-commercants": "2026-12-14T22:33:22+00:00",
   "https://www.laprovence.com/article/om/3367618830014815/om-la-vie-des-ex-lancien-president-pablo-longoria-remporte-son-premier-titre-avec-river-plate": "2026-12-14T22:33:21+00:00",
-  "https://www.laprovence.com/article/om/5270220629399214/om-genesio-au-sommet-de-lolympico-gouiri-dans-le-gratin-europeen-les-stats-a-retenir-apres-la-victoire-a-lyon": "2026-12-14T22:33:20+00:00",
   "https://www.laprovence.com/article/economie/61923000359812/la-poste-met-le-turbo-sur-le-dernier-kilometre-avant-les-fetes": "2026-12-15T08:32:02+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/13353156075386/vols-en-serie-dans-des-hopitaux-de-marseille-un-quinquagenaire-mis-hors-detat-de-nuire": "2026-12-15T08:32:01+00:00",
   "https://www.laprovence.com/article/om/3390405041047915/om-droit-au-podium-pour-les-olympiens-seuls-deuxiemes-de-ligue-1": "2026-12-15T08:32:00+00:00",
@@ -1803,7 +1802,8 @@
   "https://www.laprovence.com/article/sports/5617998303859614/om-les-ultras-du-standard-de-liege-au-soutien-des-marseillais-apres-les-incidents-face-au-levski": "2026-12-21T20:10:46+00:00",
   "https://www.laprovence.com/article/om/22488710573821/coupe-de-france-la-programmation-dendoume-lyon-et-thaon-om-devoilee": "2026-12-21T20:10:45+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/16786756802629/un-ter-percute-une-voiture-abandonnee-sur-la-voie-ferree-a-aix-en-provence-une-enquete-ouverte": "2026-12-21T20:10:44+00:00",
-  "https://www.laprovence.com/article/societe/3339186849589514/les-chauffeurs-vtc-menent-une-operation-escargot-a-la-penne-sur-huveaune-et-un-accident-provoque-des-bouchons-sur-la50": "2026-12-21T20:10:43+00:00"
+  "https://www.laprovence.com/article/societe/3339186849589514/les-chauffeurs-vtc-menent-une-operation-escargot-a-la-penne-sur-huveaune-et-un-accident-provoque-des-bouchons-sur-la50": "2026-12-21T20:10:43+00:00",
+  "https://www.laprovence.com/article/sports/540904684085714/velodrome-francis-turcan-ou-va-se-jouer-endoume-lyon": "2026-12-21T22:53:51+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/sante/3361346108704614/marseille-dimitri-payet-joue-les-peres-noel-pour-les-enfants-malades-a-lhopital-de-la-timone": {
@@ -1888,13 +1888,6 @@
    "title": "OM - La vie des ex : l'ancien président Pablo Longoria remporte son premier titre avec River Plate",
    "desc": "Le dirigeant espagnol, actuel directeur sportif de River Plate, a remporté le tournoi de clôture du championnat argentin dans la nuit de samedi à dimanche.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/14/pablo-longoria-a-remporte-un-trophee-avec-river-plate-1797250354_5054c8dadf1b6b454c8dadf1b9854cv_.jpg",
-   "rubric": "om"
-  },
-  "https://www.laprovence.com/article/om/5270220629399214/om-genesio-au-sommet-de-lolympico-gouiri-dans-le-gratin-europeen-les-stats-a-retenir-apres-la-victoire-a-lyon": {
-   "url": "https://www.laprovence.com/article/om/5270220629399214/om-genesio-au-sommet-de-lolympico-gouiri-dans-le-gratin-europeen-les-stats-a-retenir-apres-la-victoire-a-lyon",
-   "title": "OM : Genesio au sommet de l'Olympico, Gouiri dans le gratin européen... les stats à retenir après la victoire à Lyon",
-   "desc": "Après la victoire capitale obtenue face à l'OL dimanche soir (1-2), les hommes forts de l'OM affolent les statistiques.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/14/amine-gouiri-a-brille-contre-l-ol-1797246769_799a56cecf1b6ad9a56cecf1bb2aa5v_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/economie/61923000359812/la-poste-met-le-turbo-sur-le-dernier-kilometre-avant-les-fetes": {
@@ -3202,9 +3195,16 @@
   "https://www.laprovence.com/article/societe/3339186849589514/les-chauffeurs-vtc-menent-une-operation-escargot-a-la-penne-sur-huveaune-et-un-accident-provoque-des-bouchons-sur-la50": {
    "url": "https://www.laprovence.com/article/societe/3339186849589514/les-chauffeurs-vtc-menent-une-operation-escargot-a-la-penne-sur-huveaune-et-un-accident-provoque-des-bouchons-sur-la50",
    "title": "Deux accidents avant La Valentine provoquent des embouteillages importants sur l’A50 dans le sens Marseille-Aubagne",
-   "desc": "",
+   "desc": "Un poids lourd hors gabarit bloqué dans le tunnel de l’A507 et un accident juste avant La Valentine, sur l’A50, ralentissent fortement le trafic dans le sens Marseille-Aubagne, ce lundi 21 décembre 2026 après-midi. Des embouteillages ont lieu également à La Penne-sur-Huveaune en raison de la nouvelle mobilisation des chauffeurs VTC.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/21/l-accident-s-est-produit-sur-l-a507-dans-le-sens-marseille-lyon-1797861216_f7f87260c0e862cf87260c0e8a1097v_.jpg",
    "rubric": "societe"
+  },
+  "https://www.laprovence.com/article/sports/540904684085714/velodrome-francis-turcan-ou-va-se-jouer-endoume-lyon": {
+   "url": "https://www.laprovence.com/article/sports/540904684085714/velodrome-francis-turcan-ou-va-se-jouer-endoume-lyon",
+   "title": "Vélodrome, Francis-Turcan... Où va se jouer Endoume-Lyon ?",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/21/le-stade-malpasse-a-explose-et-les-supporter-ont-exulte-quand-endoume-a-inscrit-dans-les-arrets-de-j-1797867026_796adc45e82b69d6adc45e82b917adv_.jpg",
+   "rubric": "sports"
   }
  }
 }
