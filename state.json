@@ -1,7 +1,5 @@
 {
  "france-monde": {
-  "https://www.laprovence.com/article/france-monde/1819301087612414/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table": "2026-12-19T19:38:48+00:00",
-  "https://www.laprovence.com/article/france-monde/55149606801549/la-fondation-brigitte-bardot-assignee-au-tribunal-par-lex-compagnon-de-la-star": "2026-12-19T19:38:47+00:00",
   "https://www.laprovence.com/article/france-monde/18874752093443/suppression-de-la-chambre-des-lords-burnham-exige-larret-des-declarations-non-autorisees-visant-le-roi": "2026-12-20T10:48:08+00:00",
   "https://www.laprovence.com/article/france-monde/2357472241512614/presidentielle-matthieu-pigasse-prone-une-coalition-autour-de-melenchon": "2026-12-20T10:48:07+00:00",
   "https://www.laprovence.com/article/france-monde/4522732836009614/le-pont-de-crimee-de-nouveau-attaque-par-lukraine-selon-un-responsable-russe": "2026-12-20T10:48:06+00:00",
@@ -26,7 +24,6 @@
   "https://www.laprovence.com/article/france-monde/4241933287054914/spacex-va-tenter-de-rattraper-les-deux-etages-de-sa-megafusee-starship": "2026-12-20T10:47:47+00:00",
   "https://www.laprovence.com/article/france-monde/1151474680219914/israel-netanyahu-promet-de-continuer-a-se-battre-heurts-entre-manifestants-et-policiers-a-tel-aviv": "2026-12-20T10:47:46+00:00",
   "https://www.laprovence.com/article/france-monde/4113756279120914/coupe-de-france-pas-de-mauvaise-surprise-pour-les-clubs-de-l1-le-psg-en-balade": "2026-12-20T10:47:45+00:00",
-  "https://www.laprovence.com/article/france-monde/29172384881419/gaza-un-nourrisson-de-33-jours-meurt-de-froid-le-troisieme-depuis-novembre": "2026-12-20T10:47:44+00:00",
   "https://www.laprovence.com/article/france-monde/4305317843804914/lyceen-eborgne-a-tours-les-propos-dun-policier-inappropries-selon-laurent-nunez": "2026-12-20T16:04:11+00:00",
   "https://www.laprovence.com/article/france-monde/54478499537529/le-senat-americain-adopte-des-restrictions-dexportations-de-puces-apres-le-scandale-nvidia": "2026-12-20T16:04:10+00:00",
   "https://www.laprovence.com/article/france-monde/2547733447269914/deux-adolescents-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees": "2026-12-20T16:04:09+00:00",
@@ -199,23 +196,12 @@
   "https://www.laprovence.com/article/france-monde/5070316918540214/afghanistan-au-moins-une-dizaine-de-morts-dans-des-frappes-pakistanaises": "2026-12-23T17:51:50+00:00",
   "https://www.laprovence.com/article/france-monde/7229932787607414/greve-chez-ovhcloud-les-negociations-dans-limpasse-avant-les-fetes-selon-la-cgt": "2026-12-23T17:51:49+00:00",
   "https://www.laprovence.com/article/france-monde/1520790653373914/polynesie-vigilance-rouge-et-evacuations-aux-tuamotu-face-a-la-depression-zita": "2026-12-23T17:51:48+00:00",
-  "https://www.laprovence.com/article/france-monde/6786730827537914/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats": "2026-12-23T17:51:47+00:00"
+  "https://www.laprovence.com/article/france-monde/6786730827537914/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats": "2026-12-23T17:51:47+00:00",
+  "https://www.laprovence.com/article/france-monde/42376871985622/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage": "2026-12-23T21:10:09+00:00",
+  "https://www.laprovence.com/article/france-monde/7427405953899914/nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-lopposant-abubakar-a-la-presidentielle": "2026-12-23T21:10:08+00:00",
+  "https://www.laprovence.com/article/france-monde/19425986654958/espagne-alvarez-de-toledo-une-aristocrate-dorigine-francaise-a-la-tete-du-congres": "2026-12-23T21:10:07+00:00"
  },
  "france-monde_items": {
-  "https://www.laprovence.com/article/france-monde/1819301087612414/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table": {
-   "url": "https://www.laprovence.com/article/france-monde/1819301087612414/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
-   "title": "Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans \"renverser la table\"",
-   "desc": "\"Garder l'essentiel, changer ce qui ne va pas\" : en déplacement dans le Nord, flanqué de Gérald Darmanin, Édouard Philippe a mis en garde samedi contre la tentation de \"tout casser\" à l'occasion de l'élection présidentielle, alors que le candidat Horizons est mis en difficulté sur sa droite par David Lisnard",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f50c6d6b7375d487a17e646107fd95fdbab39987.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/55149606801549/la-fondation-brigitte-bardot-assignee-au-tribunal-par-lex-compagnon-de-la-star": {
-   "url": "https://www.laprovence.com/article/france-monde/55149606801549/la-fondation-brigitte-bardot-assignee-au-tribunal-par-lex-compagnon-de-la-star",
-   "title": "La Fondation Brigitte Bardot assignée au tribunal par l'ex-compagnon de la star",
-   "desc": "Bernard d’Ormale, compagnon de Brigitte Bardot pendant une trentaine d’années, a assigné mercredi 23 en référé la fondation de la star pour récupérer des effets personnels présents selon lui à la Madrague, leur ancien domicile de Saint-Tropez (Var), indique son avocate à l’AFP",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/900240bcfe89501f1042a4b32ada2cae3f97c314.jpg",
-   "rubric": "france-monde"
-  },
   "https://www.laprovence.com/article/france-monde/18874752093443/suppression-de-la-chambre-des-lords-burnham-exige-larret-des-declarations-non-autorisees-visant-le-roi": {
    "url": "https://www.laprovence.com/article/france-monde/18874752093443/suppression-de-la-chambre-des-lords-burnham-exige-larret-des-declarations-non-autorisees-visant-le-roi",
    "title": "Suppression de la Chambre des Lords : Burnham exige l'arrêt des \"déclarations non autorisées\" visant le roi",
@@ -382,13 +368,6 @@
    "title": "Coupe de France: pas de mauvaise surprise pour les clubs de L1, le PSG en balade",
    "desc": "Aucune mauvaise surprise pour les clubs de Ligue 1, samedi lors des 32e de finale de Coupe de France: le PSG s'est baladé (6-0) contre Saint-Pierre Milizac (N2), Auxerre et Brest ont tremblé mais sont passés aussi en 16es de finale",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/87ec4bf48311bb7f1ef159aa9747fc278ee33c8e.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/29172384881419/gaza-un-nourrisson-de-33-jours-meurt-de-froid-le-troisieme-depuis-novembre": {
-   "url": "https://www.laprovence.com/article/france-monde/29172384881419/gaza-un-nourrisson-de-33-jours-meurt-de-froid-le-troisieme-depuis-novembre",
-   "title": "Gaza : un nourrisson de 33 jours meurt de froid, le troisième depuis novembre",
-   "desc": "Un nourrisson, âgé de 33 jours, est mort de froid ce vendredi dans la bande de Gaza, le troisième depuis début novembre.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/a-hamas-militant-guards-an-area-where-they-are-searching-for-the-bodies-of-hostages-with-the-help-of-1797709805_6bb64d4a8e3967fb64d4a8e3943c64v_.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/4305317843804914/lyceen-eborgne-a-tours-les-propos-dun-policier-inappropries-selon-laurent-nunez": {
@@ -1290,7 +1269,7 @@
   "https://www.laprovence.com/article/france-monde/6714392843975214/liban-la-mobilisation-du-hezbollah-sintensifie-routes-bloquees-et-fumees-a-beyrouth": {
    "url": "https://www.laprovence.com/article/france-monde/6714392843975214/liban-la-mobilisation-du-hezbollah-sintensifie-routes-bloquees-et-fumees-a-beyrouth",
    "title": "Liban : la mobilisation du Hezbollah s'intensifie, des routes bloquées à Beyrouth",
-   "desc": "Les partisans du Hezbollah ont bloqué mercredi pendant des heures des routes de la capitale libanaise, intensifiant encore leur mobilisation contre le gouvernement qui veut désarmer le groupe pro-iranien",
+   "desc": "Les partisans du Hezbollah ont bloqué mercredi pendant des heures des routes de la capitale libanaise, intensifiant encore leur mobilisation contre le gouvernement, déterminé à désarmer le groupe pro-iranien",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ab89715796c125a333dab07ae77933da5538a47a.jpg",
    "rubric": "france-monde"
   },
@@ -1479,21 +1458,21 @@
   "https://www.laprovence.com/article/france-monde/7327366580119814/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril": {
    "url": "https://www.laprovence.com/article/france-monde/7327366580119814/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril",
    "title": "Les dates de la présidentielle avancées aux 11 et 25 avril",
-   "desc": "",
+   "desc": "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé mercredi l'Elysée. Un changement qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai mais qui suscite les critiques de Jean-Luc Mélenchon",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/93796e633389871465e6a81891f2eb586fc7292a.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/7319605504209814/un-an-apres-la-contestation-les-iraniens-toujours-plus-etrangles-par-la-vie-chere": {
    "url": "https://www.laprovence.com/article/france-monde/7319605504209814/un-an-apres-la-contestation-les-iraniens-toujours-plus-etrangles-par-la-vie-chere",
    "title": "Un an après la contestation, les Iraniens toujours plus étranglés par la vie chère",
-   "desc": "",
+   "desc": "\"La situation est catastrophique\", soupire Sina Abdevali, vendeur du Grand bazar de Téhéran, où des commerçants étranglés par la vie chère avaient fermé boutique il y a un an, avant que la colère ne se mue en vaste contestation contre le pouvoir en Iran",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/848103154881ce16ac47977a328d8bfe903c4f16.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/5132801055682914/le-premier-tour-de-la-presidentielle-avance-au-11-avril-le-second-tour-au-25-avril-annonce-lelysee": {
    "url": "https://www.laprovence.com/article/france-monde/5132801055682914/le-premier-tour-de-la-presidentielle-avance-au-11-avril-le-second-tour-au-25-avril-annonce-lelysee",
    "title": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril, annonce l'Elysée",
-   "desc": "",
+   "desc": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/a37ad29679cd3e81dcf838c00c8fca52b5f67b43.jpg",
    "rubric": "france-monde"
   },
@@ -1601,6 +1580,27 @@
    "desc": "Stellantis va mettre à l'arrêt en février deux de ses cinq usines françaises d'assemblage de voitures, à Rennes et Sochaux, prolongeant les arrêts de production de fin d'année en raison des surcapacités du constructeur et suscitant l'inquiétude des syndicats",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/cca37477f77ae1c9eaf1b8851ca7622270667455.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/42376871985622/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage": {
+   "url": "https://www.laprovence.com/article/france-monde/42376871985622/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage",
+   "title": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/98a11ed01dcff124aa3fb59fb660db20a1d73e3a.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/7427405953899914/nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-lopposant-abubakar-a-la-presidentielle": {
+   "url": "https://www.laprovence.com/article/france-monde/7427405953899914/nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-lopposant-abubakar-a-la-presidentielle",
+   "title": "Nigeria : la justice confirme le rejet de la candidature de l'opposant Abubakar à la présidentielle",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/84478805d6e173eae0ec1bccb709d83eace6d9ca.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/19425986654958/espagne-alvarez-de-toledo-une-aristocrate-dorigine-francaise-a-la-tete-du-congres": {
+   "url": "https://www.laprovence.com/article/france-monde/19425986654958/espagne-alvarez-de-toledo-une-aristocrate-dorigine-francaise-a-la-tete-du-congres",
+   "title": "Espagne : Álvarez de Toledo, une aristocrate d'origine française à la tête du Congrès",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/86148b91cbc148da405482120eb279872c769c50.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
@@ -1608,7 +1608,6 @@
   "https://www.laprovence.com/article/sortie-loisirs/96094271291698/marseille-le-spectacle-de-drones-et-le-feu-dartifice-du-dimanche-20-decembre-sont-annules-a-cause-de-la-mauvaise-meteo": "2026-12-16T20:14:38+00:00",
   "https://www.laprovence.com/article/economie/1380612115304914/a-marseille-5-jeunes-entrepreneurs-de-la-region-en-finale-du-concours-national-de-pitchs-dinitiative-france": "2026-12-16T20:14:37+00:00",
   "https://www.laprovence.com/article/politique/1359997045848914/affaire-de-la-buzine-nicolas-pagnol-perd-son-proces-en-diffamation-et-injures-contre-benoit-payan-et-ses-adjoints": "2026-12-16T20:14:36+00:00",
-  "https://www.laprovence.com/article/elections/1356318312404714/ludovic-perney-patron-des-lr-13-le-ticket-gagnant-cest-lisnard-retailleau": "2026-12-16T20:14:35+00:00",
   "https://www.laprovence.com/article/region/88323350001119/basket-n2-masculine-battu-au-palais-des-sports-marseille-na-pas-tout-perdu": "2026-12-16T22:57:50+00:00",
   "https://www.laprovence.com/article/region/1061486062500414/water-polo-ligue-des-champions-pas-de-regrets-pour-les-marseillais-battus-en-hongrie-mais-qualifies": "2026-12-16T22:57:49+00:00",
   "https://www.laprovence.com/article/societe/16380881974501/une-marseillaise-empoche-4-000-euros-sur-fun-radio-grace-a-maria-carey-et-echappe-de-peu-au-voleur": "2026-12-17T11:39:19+00:00",
@@ -1803,7 +1802,8 @@
   "https://www.laprovence.com/article/culture-loisirs/7367432200189914/mort-de-clint-eastwood-la-provence-avait-rencontre-ses-fils-kyle-et-scott": "2026-12-23T17:52:09+00:00",
   "https://www.laprovence.com/article/sante/1651627024914114/payet-di-meco-des-crepes-et-des-cadeaux-pour-les-jeunes-patients-de-linstitut-paoli-calmette-a-marseille": "2026-12-23T17:52:08+00:00",
   "https://www.laprovence.com/article/societe/159437963728114/ligne-ter-marseille-nice-appel-a-la-greve-a-partir-du-24-decembre-la-circulation-des-trains-perturbee-pour-noel": "2026-12-23T17:52:07+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/53538491682175/nouvelle-fusillade-a-marseille-un-homme-de-20-ans-grievement-blesse-par-balle-dans-les-quartiers-est": "2026-12-23T17:52:06+00:00"
+  "https://www.laprovence.com/article/faits-divers-justice/53538491682175/nouvelle-fusillade-a-marseille-un-homme-de-20-ans-grievement-blesse-par-balle-dans-les-quartiers-est": "2026-12-23T17:52:06+00:00",
+  "https://www.laprovence.com/article/om/26736271519438/les-plus-beaux-matches-de-l-om-episode-2-l-eclair-de-valbuena-face-a-dortmund-un-final-en-apotheose": "2026-12-23T21:10:09+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/region/2861588766334/la-politisation-de-la-rue-fait-debat-entre-les-elus-du-4e-et-5e-arrondissements-de-marseille": {
@@ -1833,13 +1833,6 @@
    "desc": "Le tribunal correctionnel de Paris a relaxé mercredi 16 décembre Benoît Payan et cinq de ses actuels ou anciens adjoints. Ils avaient été attaqués en diffamation et injures publiques par Nicolas Pagnol, petit-fils de Marcel Pagnol.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/16/nicolas-pagnol-assigne-benoit-payan-pour-diffamation-et-injures-publiques-devant-le-tribunal-de-pari-1797443595_a3574ebfafba697574ebfafba5b574v_.jpg",
    "rubric": "politique"
-  },
-  "https://www.laprovence.com/article/elections/1356318312404714/ludovic-perney-patron-des-lr-13-le-ticket-gagnant-cest-lisnard-retailleau": {
-   "url": "https://www.laprovence.com/article/elections/1356318312404714/ludovic-perney-patron-des-lr-13-le-ticket-gagnant-cest-lisnard-retailleau",
-   "title": "Ludovic Perney, patron des LR 13 : \"Le ticket gagnant, c'est Lisnard-Retailleau\"",
-   "desc": "Alors que Bruno Retailleau sera ce jeudi 17 décembre à La Ciotat, Ludovic Perney, le patron des Républicains 13, appelle la droite à se rassembler derrière Bruno Retailleau et David Lisnard.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/16/portrait-de-ludovic-perney-210926gbr01-1797442197_73f75903f0ba698f75903f0bafcf75v_.jpg",
-   "rubric": "elections"
   },
   "https://www.laprovence.com/article/region/88323350001119/basket-n2-masculine-battu-au-palais-des-sports-marseille-na-pas-tout-perdu": {
    "url": "https://www.laprovence.com/article/region/88323350001119/basket-n2-masculine-battu-au-palais-des-sports-marseille-na-pas-tout-perdu",
@@ -3153,7 +3146,7 @@
   "https://www.laprovence.com/article/sortie-loisirs/6549853049973714/comment-le-dernier-loup-de-marseille-a-ete-abattu-il-y-a-plus-de-150-ans": {
    "url": "https://www.laprovence.com/article/sortie-loisirs/6549853049973714/comment-le-dernier-loup-de-marseille-a-ete-abattu-il-y-a-plus-de-150-ans",
    "title": "Comment le dernier loup de Marseille a été abattu il y a plus de 150 ans",
-   "desc": "",
+   "desc": "NOTRE SÉRIE LES ANIMAUX FANTASTIQUES DE MARSEILLE (3/7) C'est en 1872 que le dernier loup de la région marseillaise a été abattu par un paysan de Château-Gombert. L'animal empaillé est visible au muséum d'Histoire naturelle de Marseille.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/23/le-dernier-loup-abattu-a-marseille-en-1860-a-ete-naturalise-avant-de-rejoindre-les-collections-du-mu-1798006799_a5be57c3512b6e9be57c3512b1ebe5v_.jpg",
    "rubric": "sortie-loisirs"
   },
@@ -3205,6 +3198,13 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/23/chaque-dimanche-dans-la-provence-les-policiers-des-brigades-anticriminalite-racontent-leurs-missions-1798034478_49e8a5829b0968de8a5829b0981f8av_.jpg",
    "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/om/26736271519438/les-plus-beaux-matches-de-l-om-episode-2-l-eclair-de-valbuena-face-a-dortmund-un-final-en-apotheose": {
+   "url": "https://www.laprovence.com/article/om/26736271519438/les-plus-beaux-matches-de-l-om-episode-2-l-eclair-de-valbuena-face-a-dortmund-un-final-en-apotheose",
+   "title": "Les plus beaux matches de l’OM, épisode 2 : l’éclair de Valbuena face à Dortmund, un final en apothéose",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/23/grace-a-une-action-entree-dans-la-legende-petit-velo-a-fait-chavirer-lom-1798055861_f767eedfaa2b6db67eedfaa2baf67ev_.jpg",
+   "rubric": "om"
   }
  }
 }
