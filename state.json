@@ -9,8 +9,6 @@
   "https://www.laprovence.com/article/france-monde/17694120860936/lille-sous-le-choc-apres-la-mort-de-deux-jeunes-hommes-tues-sur-un-point-de-deal": "2026-12-20T16:04:05+00:00",
   "https://www.laprovence.com/article/france-monde/12978709520760/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-nunez": "2026-12-20T16:04:04+00:00",
   "https://www.laprovence.com/article/france-monde/12391913854650/deux-adolescents-mis-en-examen-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees": "2026-12-20T16:04:03+00:00",
-  "https://www.laprovence.com/article/france-monde/4646260534178614/le-chef-de-la-diplomatie-francaise-en-israel-dans-une-perspective-de-relance-des-relations-bilaterales": "2026-12-20T16:04:02+00:00",
-  "https://www.laprovence.com/article/france-monde/82116361801589/les-commercants-lourdement-penalises-par-les-manifestations-avant-noel": "2026-12-20T16:04:01+00:00",
   "https://www.laprovence.com/article/france-monde/1885238647638214/euro-de-hand-les-bleues-couvertes-dor": "2026-12-20T19:52:42+00:00",
   "https://www.laprovence.com/article/france-monde/4369014560084714/tempete-diane-un-disparu-en-espagne-des-perturbations-en-france": "2026-12-20T19:52:41+00:00",
   "https://www.laprovence.com/article/france-monde/2624633405013614/la-france-envoie-700-tonnes-daide-humanitaire-au-soudan": "2026-12-20T19:52:40+00:00",
@@ -199,7 +197,9 @@
   "https://www.laprovence.com/article/france-monde/5948173607574814/titres-restaurant-la-loi-perennisant-leur-utilisation-au-supermarche-promulguee": "2026-12-24T17:39:09+00:00",
   "https://www.laprovence.com/article/france-monde/7662241248915814/proces-en-fevrier-pour-le-hacker-de-la-commission-de-la-carte-de-presse": "2026-12-24T17:39:08+00:00",
   "https://www.laprovence.com/article/france-monde/8096210223412414/bethleem-fete-noel-dans-lespoir-de-jours-meilleurs-apres-la-guerre": "2026-12-24T17:39:07+00:00",
-  "https://www.laprovence.com/article/france-monde/86392431922622/polynesie-la-depression-zita-saffaiblit-mais-quatre-atolls-restent-en-alerte": "2026-12-24T17:39:06+00:00"
+  "https://www.laprovence.com/article/france-monde/86392431922622/polynesie-la-depression-zita-saffaiblit-mais-quatre-atolls-restent-en-alerte": "2026-12-24T17:39:06+00:00",
+  "https://www.laprovence.com/article/france-monde/618294817699114/trump-dit-quil-decidera-dans-les-prochaines-semaines-dune-eventuelle-intervention-militaire-contre-cuba": "2026-12-24T21:11:20+00:00",
+  "https://www.laprovence.com/article/france-monde/27211867630037/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction": "2026-12-24T21:11:19+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/4305317843804914/lyceen-eborgne-a-tours-les-propos-dun-policier-inappropries-selon-laurent-nunez": {
@@ -263,20 +263,6 @@
    "title": "Deux adolescents mis en examen pour un projet \"terroriste\", le siège de LFI parmi les cibles envisagées",
    "desc": "Deux jeunes hommes ont été mis en examen et écroués pour \"association de malfaiteurs terroriste\", a-t-on appris dimanche de source judiciaire, suspectés d'un \"projet d’action violente\" visant plusieurs cibles dont le siège de La France insoumise, selon une source proche du dossier",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/4fd17c669c5345c511b130a29a348dc1a27e3eef.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/4646260534178614/le-chef-de-la-diplomatie-francaise-en-israel-dans-une-perspective-de-relance-des-relations-bilaterales": {
-   "url": "https://www.laprovence.com/article/france-monde/4646260534178614/le-chef-de-la-diplomatie-francaise-en-israel-dans-une-perspective-de-relance-des-relations-bilaterales",
-   "title": "En Israël, le chef de la diplomatie française reste ferme sur le Liban et la Cisjordanie",
-   "desc": "Le ministre français des Affaires étrangères Jean-Noël Barrot, venu en Israël pour relancer les relations bilatérales, a appelé dimanche au retrait des forces israéliennes du Liban tout en condamnant la \"progression effrénée\" de la colonisation en Cisjordanie occupée",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2e6fc7b451f64e2a0843fd3f7a26330fa0d6d002.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/82116361801589/les-commercants-lourdement-penalises-par-les-manifestations-avant-noel": {
-   "url": "https://www.laprovence.com/article/france-monde/82116361801589/les-commercants-lourdement-penalises-par-les-manifestations-avant-noel",
-   "title": "Les commerçants lourdement pénalisés par les manifestations avant Noël",
-   "desc": "Les commerçants ont vu leur chiffre d'affaires chuter de 40% samedi, jour de manifestations avec un important dispositif de sécurité déployé dans plusieurs grandes villes, par rapport au dernier samedi avant Noël de 2025, a indiqué dimanche à l'AFP CCI France, qui réunit les chambres de commerce et d'industrie",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5ba2ad44f20496ef5e70dd31e69883d677511b23.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1885238647638214/euro-de-hand-les-bleues-couvertes-dor": {
@@ -1450,8 +1436,8 @@
   },
   "https://www.laprovence.com/article/france-monde/7554546059727414/bebes-defenestres-a-pantin-lune-des-jumelles-est-decedee-lhomme-en-garde-a-vue": {
    "url": "https://www.laprovence.com/article/france-monde/7554546059727414/bebes-defenestres-a-pantin-lune-des-jumelles-est-decedee-lhomme-en-garde-a-vue",
-   "title": "Bébés défenestrés à Pantin : l'une des jumelles est décédée, l'homme en garde à vue",
-   "desc": "L'une des jumelles de trois mois défenestrées mercredi à Pantin, près de Paris, est décédée et l'auteur des faits, l'ex-compagnon de leur mère blessé après avoir été passé à tabac par des témoins de la scène, a été placé en garde à vue",
+   "title": "Bébés défenestrés : à Pantin près de Paris, un quartier sous le choc",
+   "desc": "Une centaine de personnes se sont rassemblées jeudi dans une vive émotion devant l'appartement de Pantin, en Seine-Saint-Denis, depuis lequel ont été défenestrés deux nourrissons la veille, dont l'un est décédé",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/50500f503e7fa305a0161ef76b871b1fa554bfbc.jpg",
    "rubric": "france-monde"
   },
@@ -1542,14 +1528,14 @@
   "https://www.laprovence.com/article/france-monde/6018726439190614/yemen-les-houthis-semparent-dun-sommet-surplombant-la-ville-cle-de-taez": {
    "url": "https://www.laprovence.com/article/france-monde/6018726439190614/yemen-les-houthis-semparent-dun-sommet-surplombant-la-ville-cle-de-taez",
    "title": "Yémen : les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
-   "desc": "",
+   "desc": "Les combattants pro-iraniens houthis ont pris le contrôle d'un sommet surplombant Taëz, resserrant l'étau autour de cette ville yéménite clé qu'ils assiègent depuis des mois, ont indiqué jeudi des sources gouvernementales",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9f0da31657539d368c30fa20e29eeeafedd4b867.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/7709550677384514/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france": {
    "url": "https://www.laprovence.com/article/france-monde/7709550677384514/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
-   "title": "Macron dit avoir demandé au président iranien de faire cesser les \"actions hostiles\" contre la France",
-   "desc": "",
+   "title": "Macron demande au président iranien de cesser les \"actions hostiles\" contre la France, Téhéran dément",
+   "desc": "Emmanuel Macron a demandé jeudi au président iranien Massoud Pezeshkian de faire \"cesser\" les \"actions hostiles\" contre la France, Paris ayant accusé notamment l'Iran d'être à l'origine de cyberattaques d'ampleur en octobre contre des réfrigérateurs connectés, ce que Téhéran a de nouveau démenti",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/22fae672ddd60e6fc14f27ecdf6f6d9869cb03ab.jpg",
    "rubric": "france-monde"
   },
@@ -1590,8 +1576,8 @@
   },
   "https://www.laprovence.com/article/france-monde/8096210223412414/bethleem-fete-noel-dans-lespoir-de-jours-meilleurs-apres-la-guerre": {
    "url": "https://www.laprovence.com/article/france-monde/8096210223412414/bethleem-fete-noel-dans-lespoir-de-jours-meilleurs-apres-la-guerre",
-   "title": "Bethléem fête Noël dans l'espoir de jours meilleurs après la guerre",
-   "desc": "Bethléem a donné jeudi le coup d'envoi des célébrations de Noël dans l'espoir de jours meilleurs, après des années de guerre au Moyen-Orient qui ont fait fuir les touristes de la ville, célébrée comme étant le lieu de naissance de Jésus-Christ",
+   "title": "Bethléem a donné le coup d'envoi des célébrations de Noël",
+   "desc": "Bethléem a donné jeudi le coup d'envoi des célébrations de Noël dans l'espoir de jours meilleurs après plusieurs années marquées par la guerre, en attendant la messe du réveillon dirigée par le pape Léon XIV à la basilique Saint-Pierre de Rome",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d0752977b28d1b1570c9eda98afca7e412ca0dbc.jpg",
    "rubric": "france-monde"
   },
@@ -1600,6 +1586,20 @@
    "title": "Polynésie : la dépression Zita s'affaiblit mais quatre atolls restent en alerte",
    "desc": "Zita a été rétrogradée de dépression tropicale forte à modérée mercredi soir (jeudi matin à Paris) en passant près de Mataiva, en Polynésie française, où quatre îles des Tuamotu restent en vigilance rouge pour le vent, la pluie et le risque de submersion",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/a96ac6e7c2598557e847f989bb24ddf72a3efbe1.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/618294817699114/trump-dit-quil-decidera-dans-les-prochaines-semaines-dune-eventuelle-intervention-militaire-contre-cuba": {
+   "url": "https://www.laprovence.com/article/france-monde/618294817699114/trump-dit-quil-decidera-dans-les-prochaines-semaines-dune-eventuelle-intervention-militaire-contre-cuba",
+   "title": "Trump dit qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/27211867630037/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction": {
+   "url": "https://www.laprovence.com/article/france-monde/27211867630037/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction",
+   "title": "Le BHV fermera définitivement ses portes le 27 décembre au soir, annonce la direction",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/192c39288ce960fa87f09c5d46641ed9a4298040.jpg",
    "rubric": "france-monde"
   }
  },
