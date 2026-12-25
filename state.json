@@ -27,8 +27,6 @@
   "https://www.laprovence.com/article/france-monde/5288909692215714/la-ville-ukrainienne-de-zaporijjia-sapprete-a-passer-noel-sous-des-filets-antidrones": "2026-12-21T12:56:08+00:00",
   "https://www.laprovence.com/article/france-monde/5285147804526614/au-royaume-uni-la-guerre-des-sapins-oppose-minimalistes-et-maximalistes": "2026-12-21T12:56:07+00:00",
   "https://www.laprovence.com/article/france-monde/48711599349719/un-britannique-fixe-sur-sa-peine-dans-une-affaire-emblematique-de-viols-sous-soumission-chimique": "2026-12-21T12:56:06+00:00",
-  "https://www.laprovence.com/article/france-monde/5261971982283214/frankie-valli-le-crooner-des-four-seasons-est-mort-a-92-ans": "2026-12-21T12:56:05+00:00",
-  "https://www.laprovence.com/article/france-monde/50279925995355/philippines-marcos-propose-le-senateur-vicente-sotto-au-poste-de-vice-president": "2026-12-21T12:56:04+00:00",
   "https://www.laprovence.com/article/france-monde/3580613858041514/lenfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-a-des-membres-de-sa-famille": "2026-12-21T20:10:51+00:00",
   "https://www.laprovence.com/article/france-monde/62966166810078/irak-la-frappe-qui-a-tue-un-chef-des-kataeb-hezbollah-effectuee-par-drone": "2026-12-21T20:10:50+00:00",
   "https://www.laprovence.com/article/france-monde/5728714572902414/soutien-aux-commercants-les-soldes-dhiver-prolonges-dune-semaine-annonce-le-premier-ministre": "2026-12-21T20:10:49+00:00",
@@ -199,7 +197,9 @@
   "https://www.laprovence.com/article/france-monde/91492589941995/finlande-lengin-volant-abattu-probablement-un-missile-russe-charge-dexplosifs-selon-helsinki": "2026-12-25T17:38:18+00:00",
   "https://www.laprovence.com/article/france-monde/3281725569314914/un-missile-attribue-a-la-russie-abattu-en-finlande-helsinki-convoque-lambassadeur-russe-lotan-hausse-le-ton": "2026-12-25T17:38:17+00:00",
   "https://www.laprovence.com/article/societe/88662867994523/pourquoi-les-lunettes-connectees-de-meta-sont-interdites-a-la-vente-aux-pays-bas": "2026-12-25T17:38:16+00:00",
-  "https://www.laprovence.com/article/france-monde/86233372238412/au-venezuela-une-veillee-de-noel-sur-les-ruines-du-double-seisme": "2026-12-25T17:38:15+00:00"
+  "https://www.laprovence.com/article/france-monde/86233372238412/au-venezuela-une-veillee-de-noel-sur-les-ruines-du-double-seisme": "2026-12-25T17:38:15+00:00",
+  "https://www.laprovence.com/article/france-monde/91749915615214/le-bresil-celebre-noel-accable-par-une-vague-de-chaleur": "2026-12-25T21:12:24+00:00",
+  "https://www.laprovence.com/article/france-monde/8711927344219114/neige-vent-et-inondations-continuent-de-perturber-le-noel-des-americains": "2026-12-25T21:12:23+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/10318900298073/prix-du-carburant-des-forestiers-bloquent-un-depot-petrolier-pres-de-rennes": {
@@ -389,20 +389,6 @@
    "title": "Un Britannique fixé sur sa peine dans une affaire de viols sous soumission chimique",
    "desc": "Un Britannique qui a drogué et violé sa femme pendant des années et l'a livrée à des inconnus recrutés en ligne doit être fixé sur sa peine lundi, de même que plusieurs autres hommes, dans une affaire au fort retentissement rappelant le procès Pelicot",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/89f9ee24886857105e327f1490465487b32f509d.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/5261971982283214/frankie-valli-le-crooner-des-four-seasons-est-mort-a-92-ans": {
-   "url": "https://www.laprovence.com/article/france-monde/5261971982283214/frankie-valli-le-crooner-des-four-seasons-est-mort-a-92-ans",
-   "title": "Frankie Valli : le crooner des Four Seasons est mort à 92 ans",
-   "desc": "L'Américain Frankie Valli, le chanteur principal des Four Seasons dont le falsetto envolé enchanta le public dans les années 1960 avec des tubes comme \"Sherry\" ou \"Can't Take My Eyes Off Of You\", est mort dimanche 20 décembre à l'âge de 92 ans, ont annoncé ses proches.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/21/us-singer-frankie-valli-accepts-a-2025-recording-academy-lifetime-achievement-award-during-the-gramm-1797833213_0f17a421c82b61327a421c82bf627av_.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/50279925995355/philippines-marcos-propose-le-senateur-vicente-sotto-au-poste-de-vice-president": {
-   "url": "https://www.laprovence.com/article/france-monde/50279925995355/philippines-marcos-propose-le-senateur-vicente-sotto-au-poste-de-vice-president",
-   "title": "Philippines : Marcos propose le sénateur Vicente Sotto au poste de vice-président",
-   "desc": "Le président philippin Ferdinand Marcos a proposé lundi le sénateur Vicente Sotto comme nouveau vice-président du pays, quelques jours après la destitution de Sara Duterte à l'issue d'un procès au Sénat",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f7e70e96810d44fe3fda5e3cb83364119a590fff.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/3580613858041514/lenfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-a-des-membres-de-sa-famille": {
@@ -1591,15 +1577,29 @@
   "https://www.laprovence.com/article/societe/88662867994523/pourquoi-les-lunettes-connectees-de-meta-sont-interdites-a-la-vente-aux-pays-bas": {
    "url": "https://www.laprovence.com/article/societe/88662867994523/pourquoi-les-lunettes-connectees-de-meta-sont-interdites-a-la-vente-aux-pays-bas",
    "title": "Pourquoi les lunettes connectées de Meta sont interdites à la vente aux Pays-Bas",
-   "desc": "",
+   "desc": "Un tribunal néerlandais a imposé une astreinte de 100 000 euros par jour à Meta, plafonnée à 10 millions, si l’entreprise ne retire pas ses lunettes connectées du marché.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/25/le-pdg-de-meta-mark-zuckerberg-s-exprime-lors-de-la-presentation-du-nouveau-meta-ray-ban-display-a-l-1798203223_7607d0a8a3d867a07d0a8a3d85e07dv_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/france-monde/86233372238412/au-venezuela-une-veillee-de-noel-sur-les-ruines-du-double-seisme": {
    "url": "https://www.laprovence.com/article/france-monde/86233372238412/au-venezuela-une-veillee-de-noel-sur-les-ruines-du-double-seisme",
    "title": "Au Venezuela, une veillée de Noël sur les ruines du double séisme",
-   "desc": "",
+   "desc": "Environ 400 personnes ont organisé jeudi une veillée de Noël en mémoire de leurs proches et amis morts dans le double séisme qui a frappé le Venezuela en juin",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2c5ffb966a1ed5a8420f2ac58981dde7ae98e066.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/91749915615214/le-bresil-celebre-noel-accable-par-une-vague-de-chaleur": {
+   "url": "https://www.laprovence.com/article/france-monde/91749915615214/le-bresil-celebre-noel-accable-par-une-vague-de-chaleur",
+   "title": "Le Brésil célèbre Noël accablé par une vague de chaleur",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/1ee30219e4471d995090167b6f637b0b8f66ef19.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/8711927344219114/neige-vent-et-inondations-continuent-de-perturber-le-noel-des-americains": {
+   "url": "https://www.laprovence.com/article/france-monde/8711927344219114/neige-vent-et-inondations-continuent-de-perturber-le-noel-des-americains",
+   "title": "Neige, vent et inondations continuent de perturber le Noël des Américains",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/Part-GTY-2310710918-1-1-0.jpg",
    "rubric": "france-monde"
   }
  },
@@ -1607,8 +1607,6 @@
   "https://www.laprovence.com/article/societe/16380881974501/une-marseillaise-empoche-4-000-euros-sur-fun-radio-grace-a-maria-carey-et-echappe-de-peu-au-voleur": "2026-12-17T11:39:19+00:00",
   "https://www.laprovence.com/article/om/19097564997414/om-d1-feminine-une-super-nouvelle-pour-lattractivite-du-championnat-thiney-et-renard-seduites-par-les-marseillaises": "2026-12-17T11:39:18+00:00",
   "https://www.laprovence.com/article/om/1913138744351914/om-l-uefa-entretient-le-suspense-sur-les-sanctions-a-venir": "2026-12-17T11:39:17+00:00",
-  "https://www.laprovence.com/article/sortie-loisirs/36036597153457/vetements-livres-objets-la-selection-de-la-redaction-pour-des-cadeaux-marseillais-qui-sortent-de-lordinaire": "2026-12-17T11:39:16+00:00",
-  "https://www.laprovence.com/article/culture-loisirs/1386323860407614/micke-ristorcelli-patron-des-studios-de-la-mediterranee-un-futur-hollywood-a-la-marseillaise": "2026-12-17T11:39:15+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/21682688093766/proces-en-appel-de-la-rue-daubagne-a-marseille-la-decision-sera-rendue-le-24-mai-2027": "2026-12-17T17:11:08+00:00",
   "https://www.laprovence.com/article/culture-loisirs/2158843262622914/aupinard-trinix-kemmler-le-festival-au-large-a-marseille-devoile-sa-programmation": "2026-12-17T17:11:07+00:00",
   "https://www.laprovence.com/article/societe/2155506575481314/mobilisation-du-19-decembre-laurent-nunez-verrouille-les-centres-villes-les-details-sur-le-dispositif-a-marseille": "2026-12-17T17:11:06+00:00",
@@ -1803,7 +1801,9 @@
   "https://www.laprovence.com/article/societe/8491874042439714/le-pere-noel-debarque-en-helicoptere-devant-les-enfants-des-legionnaires-a-aubagne": "2026-12-25T12:10:57+00:00",
   "https://www.laprovence.com/article/region/8470583873089514/je-viens-chaque-annee-un-noel-solidaire-et-convivial-grace-aux-petits-freres-des-pauvres-a-marseille": "2026-12-25T12:10:56+00:00",
   "https://www.laprovence.com/article/societe/3119386649426214/dans-la-grotte-cosquer-pres-de-marseille-des-pingouins-uniques-au-monde": "2026-12-25T17:38:23+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/85580274785714/un-chauffeur-de-bus-poignarde-pour-sa-sacoche-a-la-gare-saint-charles-a-marseille": "2026-12-25T17:38:22+00:00"
+  "https://www.laprovence.com/article/faits-divers-justice/85580274785714/un-chauffeur-de-bus-poignarde-pour-sa-sacoche-a-la-gare-saint-charles-a-marseille": "2026-12-25T17:38:22+00:00",
+  "https://www.laprovence.com/article/sports/6991160110820314/coupe-de-france-la-billetterie-dendoume-ol-ouvrira-ses-portes-le-30-decembre": "2026-12-25T21:12:24+00:00",
+  "https://www.laprovence.com/article/om/3060679485353/les-plus-beaux-matches-de-lom-episode-4-marseille-face-a-newcastle-drogba-en-levitation": "2026-12-25T21:12:23+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/societe/16380881974501/une-marseillaise-empoche-4-000-euros-sur-fun-radio-grace-a-maria-carey-et-echappe-de-peu-au-voleur": {
@@ -1826,20 +1826,6 @@
    "desc": "Initialement prévue mercredi, la réunion à l’issue de laquelle l’OM devait connaître sa sanction, pour les violences autour de la réception du Levski Sofia, a été reportée. Le verdict devrait tomber ce jeudi 17 décembre.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/17/la-cinquieme-journee-de-ligue-europa-avait-ete-emaille-de-violences-au-stade-velodrome-1797498330_a3cacef0c22b6a7cacef0c22b9bcacv_.jpg",
    "rubric": "om"
-  },
-  "https://www.laprovence.com/article/sortie-loisirs/36036597153457/vetements-livres-objets-la-selection-de-la-redaction-pour-des-cadeaux-marseillais-qui-sortent-de-lordinaire": {
-   "url": "https://www.laprovence.com/article/sortie-loisirs/36036597153457/vetements-livres-objets-la-selection-de-la-redaction-pour-des-cadeaux-marseillais-qui-sortent-de-lordinaire",
-   "title": "Vêtements, livres, objets... la sélection de la rédaction pour des cadeaux marseillais qui sortent de l'ordinaire",
-   "desc": "Dernière ligne droite pour les courses de Noël ! Retardataires ou en manque d'inspiration, nous avons pensé à vous. La rédaction de \"La Provence\" vous propose une sélection de cadeaux \"made in\" Marseille ou sa proche région.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/17/nina-con-gorro-de-papa-noel-sonriendo-tiernamente-frente-a-un-regalo-de-navidad-1797494754_e87774f1612b6cc7774f1612b90877v_.jpg",
-   "rubric": "sortie-loisirs"
-  },
-  "https://www.laprovence.com/article/culture-loisirs/1386323860407614/micke-ristorcelli-patron-des-studios-de-la-mediterranee-un-futur-hollywood-a-la-marseillaise": {
-   "url": "https://www.laprovence.com/article/culture-loisirs/1386323860407614/micke-ristorcelli-patron-des-studios-de-la-mediterranee-un-futur-hollywood-a-la-marseillaise",
-   "title": "Micke Ristorcelli, patron des Studios de la Méditerranée, un futur \"Hollywood\" à la marseillaise",
-   "desc": "Après avoir réussi dans la production de clips de rap, cet entrepreneur autodidacte est devenu le bras droit d'Olivier Marchetti, président de Provence studios à Martigues, l'homme qui tutoie les producteurs américains. Il dirige aujourd'hui les Studios de la Méditerranée sur le site de l'usine Saint-Louis Sucre dans le 15e arrondissement.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/17/micke-ristorcelli-le-novembre-dernier-dans-la-salle-de-transformation-de-l-ancienne-usine-saint-loui-1797489601_46982893a22b62a982893a22bdd982v_.jpg",
-   "rubric": "culture-loisirs"
   },
   "https://www.laprovence.com/article/faits-divers-justice/21682688093766/proces-en-appel-de-la-rue-daubagne-a-marseille-la-decision-sera-rendue-le-24-mai-2027": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/21682688093766/proces-en-appel-de-la-rue-daubagne-a-marseille-la-decision-sera-rendue-le-24-mai-2027",
@@ -3160,14 +3146,14 @@
   "https://www.laprovence.com/article/om/7937976264788114/les-plus-beaux-matches-de-lom-episode-3-om-rennes-deux-minutes-de-folie-et-un-deluge-de-bonheur": {
    "url": "https://www.laprovence.com/article/om/7937976264788114/les-plus-beaux-matches-de-lom-episode-3-om-rennes-deux-minutes-de-folie-et-un-deluge-de-bonheur",
    "title": "Les plus beaux matches de l'OM, épisode 3 : face à Rennes, un déluge de bonheur et un sacre tant attendu",
-   "desc": "",
+   "desc": "Ce 5 mai 2010, grâce à un succès face aux Bretons (3-1), la bande à Didier Deschamps a mis fin à une très longue attente en remportant le championnat de France.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/24/steve-mandanda-et-gabriel-heinze-premier-buteur-de-la-soiree-ont-celebre-comme-il-se-doit-ce-titre-d-1798100813_bff758d8fb2b6a30858d8fb2b77085v_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/region/62530511651732/le-chien-saucisse-la-folle-histoire-d-une-galejade-marseillaise": {
    "url": "https://www.laprovence.com/article/region/62530511651732/le-chien-saucisse-la-folle-histoire-d-une-galejade-marseillaise",
    "title": "Le chien Saucisse, la folle histoire d’une \"galéjade marseillaise\"",
-   "desc": "",
+   "desc": "NOTRE SÉRIE LES ANIMAUX FANTASTIQUES DE MARSEILLE (5/7) Auteur de chroniques et de livres, star de la téléréalité… Saucisse, le teckel adopté par l’écrivain Serge Scotto à la SPA a connu une incroyable destinée après avoir été tête de liste aux municipales de 2001 dans les 1er et 7e arrondissements.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/24/journee-du-livre-dans-le-village-de-sablet-ici-le-chien-saucisse-de-l-ecrivain-marseillais-serge-sco-1798095737_651cdad4752b6891cdad4752b8d1cdv_.jpg",
    "rubric": "region"
   },
@@ -3205,6 +3191,20 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/25/pistes-par-les-operateurs-du-csu-les-suspects-ont-ete-interpelles-a-la-belle-de-mai-par-les-policier-1798206772_9240d4e37e2b6c640d4e37e2bba40dv_.jpg",
    "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/sports/6991160110820314/coupe-de-france-la-billetterie-dendoume-ol-ouvrira-ses-portes-le-30-decembre": {
+   "url": "https://www.laprovence.com/article/sports/6991160110820314/coupe-de-france-la-billetterie-dendoume-ol-ouvrira-ses-portes-le-30-decembre",
+   "title": "Coupe de France : la billetterie d'Endoume - OL ouvrira ses portes le 30 décembre",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/25/face-a-borug-en-bresse-les-joueurs-d-endoume-ont-patiente-jusqu-a-la-90e-minute-pour-inscrire-l-uniq-1798224665_3ea1e3e3be2b692b1e3e3be2b86b1ev_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/om/3060679485353/les-plus-beaux-matches-de-lom-episode-4-marseille-face-a-newcastle-drogba-en-levitation": {
+   "url": "https://www.laprovence.com/article/om/3060679485353/les-plus-beaux-matches-de-lom-episode-4-marseille-face-a-newcastle-drogba-en-levitation",
+   "title": "Les plus beaux matches de l'OM, épisode 4 : Marseille face à Newcastle, Drogba en lévitation",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/25/auteur-d-un-double-ce-soir-la-l-ivoirien-a-connu-l-apogee-de-son-aventure-olympienne-lors-du-match-r-1798221290_346216d74c2b6286216d74c2beb621v_.jpg",
+   "rubric": "om"
   }
  }
 }
