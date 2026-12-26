@@ -5,10 +5,6 @@
   "https://www.laprovence.com/article/france-monde/3323830381002514/le-projet-terroriste-visant-notamment-lfi-symptomatique-des-nouvelles-menaces": "2026-12-21T12:56:30+00:00",
   "https://www.laprovence.com/article/france-monde/547072121767414/explosion-en-serbie-lunion-europeenne-profondement-preoccupee-par-les-informations-evoquant-limplication-de-moscou": "2026-12-21T12:56:29+00:00",
   "https://www.laprovence.com/article/france-monde/3298171499686614/explosion-au-port-de-beyrouth-de-hauts-grades-de-larmee-et-des-services-de-securite-arretes": "2026-12-21T12:56:28+00:00",
-  "https://www.laprovence.com/article/france-monde/5442942347059814/malaisie-le-premier-ministre-perd-le-soutien-dune-coalition-de-poids": "2026-12-21T12:56:27+00:00",
-  "https://www.laprovence.com/article/france-monde/3254801680666514/barrot-dit-etre-entre-a-gaza-une-premiere-pour-un-chef-de-la-diplomatie-depuis-2023": "2026-12-21T12:56:26+00:00",
-  "https://www.laprovence.com/article/france-monde/32874800467459/affaire-nvidia-singapour-elargit-lenquete-pekin-reagit-aux-restrictions-americaines": "2026-12-21T12:56:25+00:00",
-  "https://www.laprovence.com/article/france-monde/3247356364255414/pekin-critique-les-activites-antichinoises-du-dalai-lama-apres-la-polemique-sur-dune-3": "2026-12-21T12:56:24+00:00",
   "https://www.laprovence.com/article/france-monde/3580613858041514/lenfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-a-des-membres-de-sa-famille": "2026-12-21T20:10:51+00:00",
   "https://www.laprovence.com/article/france-monde/62966166810078/irak-la-frappe-qui-a-tue-un-chef-des-kataeb-hezbollah-effectuee-par-drone": "2026-12-21T20:10:50+00:00",
   "https://www.laprovence.com/article/france-monde/5728714572902414/soutien-aux-commercants-les-soldes-dhiver-prolonges-dune-semaine-annonce-le-premier-ministre": "2026-12-21T20:10:49+00:00",
@@ -199,7 +195,11 @@
   "https://www.laprovence.com/article/france-monde/30243108283941/meurthe-et-moselle-mobilisation-pour-retrouver-une-adolescente-disparue": "2026-12-26T16:49:38+00:00",
   "https://www.laprovence.com/article/france-monde/9802341424620614/serbie-les-etudiants-favoris-dune-presidentielle-sous-le-choc-des-explosions-meurtrieres": "2026-12-26T16:49:37+00:00",
   "https://www.laprovence.com/article/france-monde/78821554800277/lethiopie-rejette-a-nouveau-toute-implication-dans-le-conflit-au-soudan-voisin": "2026-12-26T16:49:36+00:00",
-  "https://www.laprovence.com/article/france-monde/934508524274714/tchad-56-militaires-tues-deby-promet-de-poursuivre-les-operations-contre-boko-haram": "2026-12-26T16:49:35+00:00"
+  "https://www.laprovence.com/article/france-monde/934508524274714/tchad-56-militaires-tues-deby-promet-de-poursuivre-les-operations-contre-boko-haram": "2026-12-26T16:49:35+00:00",
+  "https://www.laprovence.com/article/france-monde/1004941352028815/rdc-lepidemie-debola-a-fait-plus-de-7-000-morts": "2026-12-26T19:59:30+00:00",
+  "https://www.laprovence.com/article/france-monde/1967996905988514/meurthe-et-moselle-ladolescente-disparue-toujours-introuvable-poursuite-des-recherches-dimanche": "2026-12-26T19:59:29+00:00",
+  "https://www.laprovence.com/article/france-monde/9978256062372114/cuba-un-navire-de-guerre-americain-apercu-a-12-km-des-cotes": "2026-12-26T19:59:28+00:00",
+  "https://www.laprovence.com/article/france-monde/71496121333066/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-et-ecroue-pour-meurtre-et-tentatives-de-meurtre": "2026-12-26T19:59:27+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/10318900298073/prix-du-carburant-des-forestiers-bloquent-un-depot-petrolier-pres-de-rennes": {
@@ -235,34 +235,6 @@
    "title": "Six ans après l'explosion au port de Beyrouth, arrestations en série de hauts responsables",
    "desc": "Plusieurs anciens hauts responsables arrêtés, le président de l'époque visé par une procédure : plus de six ans après l'explosion au port de Beyrouth, la justice libanaise a pris des mesures sans précédent dans un pays miné par l'impunité",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f39fd0deddac0f595ee6efc9e7a74df0ae389e5c.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/5442942347059814/malaisie-le-premier-ministre-perd-le-soutien-dune-coalition-de-poids": {
-   "url": "https://www.laprovence.com/article/france-monde/5442942347059814/malaisie-le-premier-ministre-perd-le-soutien-dune-coalition-de-poids",
-   "title": "Malaisie : le Premier ministre perd le soutien d'une coalition de poids",
-   "desc": "Le Premier ministre malaisien Anwar Ibrahim a assuré lundi que son gouvernement d'union nationale conservait \"une majorité confortable\", juste après qu'une coalition politique majeure lui eut retiré son soutien",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/80ad6d96e385c932a1fbd87f0dd06ef75966caf8.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/3254801680666514/barrot-dit-etre-entre-a-gaza-une-premiere-pour-un-chef-de-la-diplomatie-depuis-2023": {
-   "url": "https://www.laprovence.com/article/france-monde/3254801680666514/barrot-dit-etre-entre-a-gaza-une-premiere-pour-un-chef-de-la-diplomatie-depuis-2023",
-   "title": "Barrot brièvement entré à Gaza, un \"geste symbolique\" pour dénoncer le blocus",
-   "desc": "Le chef de la diplomatie française Jean-Noël Barrot a annoncé avoir fait une incursion lundi dans la bande de Gaza, appelant les nouvelles autorités israéliennes à y cesser les entraves à l'aide humanitaire",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8bc319a2dce653c03e1a536402a7058a1e414356.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/32874800467459/affaire-nvidia-singapour-elargit-lenquete-pekin-reagit-aux-restrictions-americaines": {
-   "url": "https://www.laprovence.com/article/france-monde/32874800467459/affaire-nvidia-singapour-elargit-lenquete-pekin-reagit-aux-restrictions-americaines",
-   "title": "Le Congrès américain adopte des restrictions à l'exportation de puces, Pékin dans le viseur",
-   "desc": "Le Congrès américain a adopté lundi un projet de loi phare pour restreindre les exportations de puces informatiques, un texte critiqué par des alliés européens et surtout Pékin, accentuant le risque de reprise du conflit commercial entre les deux puissances",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d379c00dd2b404a994656b7792bab04e9dc32479.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/3247356364255414/pekin-critique-les-activites-antichinoises-du-dalai-lama-apres-la-polemique-sur-dune-3": {
-   "url": "https://www.laprovence.com/article/france-monde/3247356364255414/pekin-critique-les-activites-antichinoises-du-dalai-lama-apres-la-polemique-sur-dune-3",
-   "title": "Pékin critique les \"activités antichinoises\" du dalaï-lama après la polémique sur \"Dune 3\"",
-   "desc": "Pékin a affirmé lundi que le dalaï-lama se livrait depuis longtemps à des \"activités séparatistes antichinoises\", après l'annulation de l'avant-première du nouveau film \" Dune 3\" à la suite d'une polémique causée par un costume de moine inspiré du chef spirituel tibétain",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/590bfbb4a008e3c98e261d70c4e8240650731cdc.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/3580613858041514/lenfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-a-des-membres-de-sa-famille": {
@@ -1492,9 +1464,9 @@
   },
   "https://www.laprovence.com/article/france-monde/7585558567745414/israel-nouvelle-manifestation-antigouvernement-prevue-dans-la-soiree": {
    "url": "https://www.laprovence.com/article/france-monde/7585558567745414/israel-nouvelle-manifestation-antigouvernement-prevue-dans-la-soiree",
-   "title": "Israël : nouvelle manifestation antigouvernement prévue dans la soirée",
-   "desc": "L'ancien Premier ministre israélien Benjamin Netanyahu a appelé à une nouvelle manifestation samedi soir à Tel-Aviv contre le nouveau gouvernement, faisant craindre de nouveaux débordements une semaine après un rassemblement marqué par des violences et des arrestations",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2be8c52dd42039b7027ceb0fc262258f9d9b0883.jpg",
+   "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale",
+   "desc": "Plusieurs milliers de personnes sont rassemblées samedi soir à Tel-Aviv à l'appel de l'ancien Premier ministre israélien Benjamin Netanyahu pour protester contre le gouvernement de Gadi Eisenkot, une semaine après un rassemblement marqué par des violences d'une intensité inhabituelle en Israël",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/bcc70d94a4163a00b72f37b9ba51d6738530ad56.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/18832444311575/violences-au-bangladesh-avant-lhypothetique-retour-de-hasina": {
@@ -1548,7 +1520,7 @@
   },
   "https://www.laprovence.com/article/france-monde/12717276807189/au-liban-le-hezbollah-bloque-laeroport-de-beyrouth-apres-une-treve-a-noel": {
    "url": "https://www.laprovence.com/article/france-monde/12717276807189/au-liban-le-hezbollah-bloque-laeroport-de-beyrouth-apres-une-treve-a-noel",
-   "title": "Au Liban, le Hezbollah bloque l'aéroport de Beyrouth après une trêve à Noël",
+   "title": "Au Liban, le Hezbollah bloque l'aéroport de Beyrouth en pleine affluence des fêtes",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2a77a60b4732c79ce434af86a144096ab9b5d96e.jpg",
    "rubric": "france-monde"
@@ -1570,28 +1542,28 @@
   "https://www.laprovence.com/article/france-monde/7695041295044114/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre": {
    "url": "https://www.laprovence.com/article/france-monde/7695041295044114/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre",
    "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre",
-   "desc": "",
+   "desc": "L'homme de 48 ans suspecté d'avoir défenestré mercredi à Pantin (Seine-Saint-Denis) les deux bébés jumelles de son ex-compagne a été mis en examen samedi pour meurtre et tentatives de meurtre, des crimes passibles de la perpétuité, a indiqué le parquet de Bobigny à l'AFP",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/4481cdba82a24cee1ea7314230dbc27b0788dd77.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/30243108283941/meurthe-et-moselle-mobilisation-pour-retrouver-une-adolescente-disparue": {
    "url": "https://www.laprovence.com/article/france-monde/30243108283941/meurthe-et-moselle-mobilisation-pour-retrouver-une-adolescente-disparue",
    "title": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue",
-   "desc": "",
+   "desc": "Les forces de gendarmerie, épaulées par quelque 250 bénévoles, sont mobilisées samedi pour tenter de retrouver une adolescente de 15 ans portée disparue depuis le 24 décembre à Bauzemont, un village de Meurthe-et-Moselle, et dont la trottinette électrique a été retrouvée",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/0f2550a7639d3e222d8e3d168f3aaf045473089c.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/9802341424620614/serbie-les-etudiants-favoris-dune-presidentielle-sous-le-choc-des-explosions-meurtrieres": {
    "url": "https://www.laprovence.com/article/france-monde/9802341424620614/serbie-les-etudiants-favoris-dune-presidentielle-sous-le-choc-des-explosions-meurtrieres",
    "title": "Serbie : les étudiants favoris d'une présidentielle sous le choc des explosions meurtrières",
-   "desc": "",
+   "desc": "Les Serbes élisent dimanche leur président lors d'un scrutin qui doit confirmer la Liste étudiante, majoritaire au Parlement depuis octobre, malgré les explosions encore inexpliquées du 12 décembre dans une usine d'armement ayant fait au moins vingt morts",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/78821554800277/lethiopie-rejette-a-nouveau-toute-implication-dans-le-conflit-au-soudan-voisin": {
    "url": "https://www.laprovence.com/article/france-monde/78821554800277/lethiopie-rejette-a-nouveau-toute-implication-dans-le-conflit-au-soudan-voisin",
    "title": "L'Éthiopie rejette à nouveau toute implication dans le conflit au Soudan voisin",
-   "desc": "",
+   "desc": "L’Éthiopie a à nouveau rejeté samedi toute implication dans le conflit au Soudan voisin, après que l'armée soudanaise a accusé ses ennemis les paramilitaires des Forces de soutien rapide (FSR) d'avoir lancé une attaque depuis le territoire éthiopien en franchissant la frontière",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d339b8cb4a63aaa4020b4b1d2d3cdbb2e4aae892.jpg",
    "rubric": "france-monde"
   },
@@ -1600,6 +1572,34 @@
    "title": "Tchad: 56 militaires tués, Déby promet de poursuivre les opérations contre Boko Haram",
    "desc": "Cinquante-six militaires tchadiens ont été tués et 145 blessés lors d'une attaque jeudi du groupe jihadiste Boko Haram contre une patrouille, dans la région du lac Tchad, et des combats qui ont suivi, a annoncé vendredi soir l'armée tchadienne, qui affirme avoir tué plus de 200 jihadistes",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/3e667c5ba5ff86023db333461df5665af52ee85d.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1004941352028815/rdc-lepidemie-debola-a-fait-plus-de-7-000-morts": {
+   "url": "https://www.laprovence.com/article/france-monde/1004941352028815/rdc-lepidemie-debola-a-fait-plus-de-7-000-morts",
+   "title": "RDC: l'épidémie d'Ebola a fait plus de 7.000 morts",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/94fe8b8bbfed1e54c2c47a7b0f25e8c12abc9bb8.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1967996905988514/meurthe-et-moselle-ladolescente-disparue-toujours-introuvable-poursuite-des-recherches-dimanche": {
+   "url": "https://www.laprovence.com/article/france-monde/1967996905988514/meurthe-et-moselle-ladolescente-disparue-toujours-introuvable-poursuite-des-recherches-dimanche",
+   "title": "Meurthe-et-Moselle: l'adolescente disparue toujours introuvable, la piste accidentelle privilégiée",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/0f2550a7639d3e222d8e3d168f3aaf045473089c.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/9978256062372114/cuba-un-navire-de-guerre-americain-apercu-a-12-km-des-cotes": {
+   "url": "https://www.laprovence.com/article/france-monde/9978256062372114/cuba-un-navire-de-guerre-americain-apercu-a-12-km-des-cotes",
+   "title": "Cuba : un navire de guerre américain aperçu à 12 km des côtés",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/26/this-view-shows-a-us-flag-at-the-embassy-and-a-cuban-flag-in-havana-on-january-30-2026-cuban-preside-1798304842_9ab4b4815f9960fb4b4815f9913c4bv_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/71496121333066/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-et-ecroue-pour-meurtre-et-tentatives-de-meurtre": {
+   "url": "https://www.laprovence.com/article/france-monde/71496121333066/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-et-ecroue-pour-meurtre-et-tentatives-de-meurtre",
+   "title": "Bébés défenestrés à Pantin : le suspect mis en examen et écroué pour meurtre et tentatives de meurtre",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/4481cdba82a24cee1ea7314230dbc27b0788dd77.jpg",
    "rubric": "france-monde"
   }
  },
