@@ -1,7 +1,5 @@
 {
  "france-monde": {
-  "https://www.laprovence.com/article/france-monde/3580613858041514/lenfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-a-des-membres-de-sa-famille": "2026-12-21T20:10:51+00:00",
-  "https://www.laprovence.com/article/france-monde/62966166810078/irak-la-frappe-qui-a-tue-un-chef-des-kataeb-hezbollah-effectuee-par-drone": "2026-12-21T20:10:50+00:00",
   "https://www.laprovence.com/article/france-monde/3666210345118414/australie-le-ministre-de-linterieur-met-en-garde-contre-une-deuxieme-vague-de-cyberattaques": "2026-12-21T22:53:51+00:00",
   "https://www.laprovence.com/article/france-monde/5401863488370514/irak-enquete-apres-une-frappe-visant-un-groupe-pro-iranien": "2026-12-21T22:53:50+00:00",
   "https://www.laprovence.com/article/france-monde/70818007031726/catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-lonu-par-interim": "2026-12-21T22:53:49+00:00",
@@ -199,23 +197,11 @@
   "https://www.laprovence.com/article/france-monde/8586538667485614/melenchon-denonce-la-preparation-dune-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis": "2026-12-27T17:20:34+00:00",
   "https://www.laprovence.com/article/france-monde/4998369113201214/les-grandes-dates-du-bhv-des-debuts-a-la-fermeture-definitive": "2026-12-27T17:20:33+00:00",
   "https://www.laprovence.com/article/france-monde/8489809973399814/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes": "2026-12-27T17:20:32+00:00",
-  "https://www.laprovence.com/article/france-monde/8468345846952214/hasina-sera-immediatement-arretee-si-elle-rentre-au-bangladesh-avertit-le-procureur": "2026-12-27T17:20:31+00:00"
+  "https://www.laprovence.com/article/france-monde/8468345846952214/hasina-sera-immediatement-arretee-si-elle-rentre-au-bangladesh-avertit-le-procureur": "2026-12-27T17:20:31+00:00",
+  "https://www.laprovence.com/article/france-monde/5182398657924314/soudan-des-milliers-de-personnes-fuient-les-combats-addis-abeba-a-nouveau-accuse-dingerence": "2026-12-27T20:29:15+00:00",
+  "https://www.laprovence.com/article/france-monde/29087027562978/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme": "2026-12-27T20:29:14+00:00"
  },
  "france-monde_items": {
-  "https://www.laprovence.com/article/france-monde/3580613858041514/lenfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-a-des-membres-de-sa-famille": {
-   "url": "https://www.laprovence.com/article/france-monde/3580613858041514/lenfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-a-des-membres-de-sa-famille",
-   "title": "L'enfant placé de la communauté des gens du voyage doit être confié à des membres de sa famille",
-   "desc": "Retour au calme dans le Morbihan : le garçon de 9 ans, dont le placement a provoqué des protestations violentes de la communauté des gens du voyage, doit être confié à des membres de sa famille avant Noël, a affirmé lundi l'avocat du père à l'AFP",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/26a1c842a130073e18f64bb6536f43b60a037371.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/62966166810078/irak-la-frappe-qui-a-tue-un-chef-des-kataeb-hezbollah-effectuee-par-drone": {
-   "url": "https://www.laprovence.com/article/france-monde/62966166810078/irak-la-frappe-qui-a-tue-un-chef-des-kataeb-hezbollah-effectuee-par-drone",
-   "title": "Irak : la frappe qui a tué un chef des Kataeb Hezbollah effectuée \"par drone\"",
-   "desc": "\"Le véhicule a été pris pour cible par un drone\", a indiqué à l’AFP Ahmed Salim, porte-parole du conseil provincial de Dhi Qar.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/21/un-drone-russe-peu-avant-son-explosion-a-kiev-le-27-decembre-2025-1797880782_9b33fafb6eb96af33fafb6eb98343fv_.jpg",
-   "rubric": "france-monde"
-  },
   "https://www.laprovence.com/article/france-monde/3666210345118414/australie-le-ministre-de-linterieur-met-en-garde-contre-une-deuxieme-vague-de-cyberattaques": {
    "url": "https://www.laprovence.com/article/france-monde/3666210345118414/australie-le-ministre-de-linterieur-met-en-garde-contre-une-deuxieme-vague-de-cyberattaques",
    "title": "Australie : le ministre de l'Intérieur met en garde contre une deuxième vague de cyberattaques",
@@ -1485,9 +1471,9 @@
   },
   "https://www.laprovence.com/article/france-monde/34130099586796/cest-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien": {
    "url": "https://www.laprovence.com/article/france-monde/34130099586796/cest-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien",
-   "title": "\"C'est terrible pour la vie du quartier\" : le rideau se ferme sur le BHV, emblématique grand magasin parisien",
-   "desc": "\"C'est triste, c'est une page qui se tourne\" : le BHV Marais, emblématique grand magasin parisien, ferme définitivement ses portes dimanche à 19H00, faute d'offre de reprise suffisamment solide, au terme de 170 ans d'existence, au grand regret des derniers visiteurs présents dans ses rayons",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/683ef7b0d84d1f9ee1156cf5d81a266c8aea54b2.jpg",
+   "title": "\"En colère et tristes\" : le BHV, emblématique grand magasin parisien, a fermé ses portes",
+   "desc": "Le Bazar de l'Hôtel de Ville (BHV), emblématique grand magasin parisien du quartier du Marais, a fermé définitivement ses portes dimanche, deux heures plus tôt que prévu, dans une atmosphère de désolation, les employés exprimant leur colère et leur écœurement, les clients leur tristesse",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8266e3773578aee0b4e7a1caf14164f825a5683d.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1063041357856815/la-maison-du-general-de-gaulle-a-colombey-classee-monument-historique": {
@@ -1507,15 +1493,15 @@
   "https://www.laprovence.com/article/france-monde/4894229012076714/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes": {
    "url": "https://www.laprovence.com/article/france-monde/4894229012076714/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes",
    "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant",
-   "desc": "Le Hezbollah a averti dimanche que la mort de son chef militaire, tué par une frappe israélienne, aurait de graves répercussions au Liban et dans la région et juré de poursuivre son bras de fer avec le gouvernement, qui cherche à le désarmer",
+   "desc": "Le Hezbollah a averti dimanche que la mort de son chef militaire, tué par une frappe israélienne, aurait de graves répercussions au Liban et dans la région, et juré de poursuivre son bras de fer avec le gouvernement, qui cherche à le désarmer",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/6769cb57d9db85e55d1c4224ef5547c6d1724319.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1059718661513815/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions": {
    "url": "https://www.laprovence.com/article/france-monde/1059718661513815/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions",
    "title": "En Serbie, faible participation à la présidentielle après les explosions",
-   "desc": "Les Serbes élisent dimanche leur président, un premier test électoral pour la Liste étudiante, majoritaire au Parlement depuis novembre. Le scrutin mobilise peu sur fond d'interrogations concernant les explosions qui ont fait vingt morts le 12 décembre dans une usine d'armement",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9e545b7beaba399e33a9f4310bc45760c3d61db3.jpg",
+   "desc": "Les Serbes ont voté dimanche pour élire leur président, un premier test électoral pour la Liste étudiante, majoritaire au Parlement depuis novembre. Le scrutin a peu mobilisé sur fond d'interrogations concernant les explosions qui ont fait vingt morts le 12 décembre dans une usine d'armement",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/bd58657090eea5560931ba0586274bb5712039d0.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/8158802575001714/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola": {
@@ -1548,7 +1534,7 @@
   },
   "https://www.laprovence.com/article/france-monde/8656172741357614/panne-sur-liss-sortie-spatiale-de-deux-astronautes-pour-une-reparation": {
    "url": "https://www.laprovence.com/article/france-monde/8656172741357614/panne-sur-liss-sortie-spatiale-de-deux-astronautes-pour-une-reparation",
-   "title": "Panne sur l'ISS : sortie spatiale de deux astronautes pour une réparation",
+   "title": "Panne sur l'ISS : une troisième sortie spatiale nécessaire pour achever les réparations",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d3dbdcdff76693bda6d452d40099ce22563e8e84.jpg",
    "rubric": "france-monde"
@@ -1557,7 +1543,7 @@
    "url": "https://www.laprovence.com/article/france-monde/5094723815119314/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola",
    "title": "Cameroun : 21 morts et 31 blessés dans une bousculade avant un concert du rappeur Tiakola",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/af29964797316db238b9dc23a2b0dc0aa9effacf.jpg",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/27494314719ef5c4bb7bef72376a81c073fd5b2e.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/51317702554274/la-maison-du-general-de-gaulle-a-colombey-monument-historique-en-accord-avec-ses-heritiers": {
@@ -1584,14 +1570,14 @@
   "https://www.laprovence.com/article/france-monde/4998369113201214/les-grandes-dates-du-bhv-des-debuts-a-la-fermeture-definitive": {
    "url": "https://www.laprovence.com/article/france-monde/4998369113201214/les-grandes-dates-du-bhv-des-debuts-a-la-fermeture-definitive",
    "title": "Les grandes dates du BHV, des débuts à la fermeture définitive",
-   "desc": "",
+   "desc": "Le Bazar de l'Hôtel de Ville (BHV), emblématique grand magasin parisien, va fermer définitivement ses portes dimanche à 19H00, faute d'offres de reprise suffisamment solides",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/720791ee11627f649177613b0dbdd13a1eac0ef9.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/8489809973399814/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes": {
    "url": "https://www.laprovence.com/article/france-monde/8489809973399814/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes",
    "title": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes",
-   "desc": "",
+   "desc": "Environ 100 personnes ont été interpellées samedi soir à Tel-Aviv lors d'émeutes ayant émaillé une nouvelle manifestation antigouvernementale organisée à l'appel du chef de l'opposition Benjamin Netanyahu, le Premier ministre Gadi Eisenkot promettant \"la fermeté\" face à la violence",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/37e203fe6ca2bfe9de4e8bc7c979f291cfe4cd07.jpg",
    "rubric": "france-monde"
   },
@@ -1601,17 +1587,28 @@
    "desc": "Un policier a été tué dans des violences dimanche au Bangladesh, à la veille du retour annoncé de l'ex-Première ministre en exil Sheikh Hasina, condamnée à mort pour crime contre l'humanité et qui sera \"immédiatement arrêtée\" à son arrivée, si elle se présente à la frontière, selon le procureur",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/535c2ff099ca6b6d9df4a0d468e9bd4b2210c835.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/5182398657924314/soudan-des-milliers-de-personnes-fuient-les-combats-addis-abeba-a-nouveau-accuse-dingerence": {
+   "url": "https://www.laprovence.com/article/france-monde/5182398657924314/soudan-des-milliers-de-personnes-fuient-les-combats-addis-abeba-a-nouveau-accuse-dingerence",
+   "title": "Soudan : des milliers de personnes fuient les combats, Addis Abeba à nouveau accusé d'ingérence",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ba9fe4379082e4a5904ce85209ca2033c9d1a902.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/29087027562978/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme": {
+   "url": "https://www.laprovence.com/article/france-monde/29087027562978/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+   "title": "\"Incident de sécurité\" en novembre chez Mistral, qui a depuis renforcé sa plateforme",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/079d3499483d5b9db0de82ab171fe9478ef9f402.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
-  "https://www.laprovence.com/article/faits-divers-justice/21682688093766/proces-en-appel-de-la-rue-daubagne-a-marseille-la-decision-sera-rendue-le-24-mai-2027": "2026-12-17T17:11:08+00:00",
-  "https://www.laprovence.com/article/culture-loisirs/2158843262622914/aupinard-trinix-kemmler-le-festival-au-large-a-marseille-devoile-sa-programmation": "2026-12-17T17:11:07+00:00",
   "https://www.laprovence.com/article/region/2229486424334414/a-marseille-leveil-des-heros-fete-noel-et-ouvre-un-nouveau-lieu-pour-faire-grandir-linclusion": "2026-12-17T20:25:20+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/24018997755007/violences-du-17-octobre-a-marseille-trois-jeunes-hommes-en-detention-provisoire": "2026-12-17T20:25:19+00:00",
   "https://www.laprovence.com/article/region/11882790180811/letat-a-cree-une-nouvelle-plage-en-milieu-urbain-lanse-de-maldorme-rouverte-a-marseille": "2026-12-17T20:25:18+00:00",
   "https://www.laprovence.com/article/om/2269534211773314/om-la-dncg-enleve-un-point-au-club-mais-lautorise-a-recruter-cet-hiver": "2026-12-17T20:25:17+00:00",
   "https://www.laprovence.com/article/region/73599941113751/cliches-un-projet-xxl-a-marseille-pour-le-bicentenaire-de-la-photographie": "2026-12-17T20:25:16+00:00",
-  "https://www.laprovence.com/article/societe/1691855263616914/un-tour-de-magie-pour-noel-ritchie-fait-souffler-un-vent-de-magie-et-de-convivialite-a-marseille": "2026-12-17T20:25:15+00:00",
   "https://www.laprovence.com/article/sports/67147601884600/football-americain-d2-les-blue-stars-marseille-champions-dautomne": "2026-12-18T11:16:14+00:00",
   "https://www.laprovence.com/article/om/28304936596314/milan-1993-montpellier-1998-leipzig-2018-votez-pour-elire-le-plus-grand-match-de-l-histoire-de-l-om": "2026-12-18T11:16:13+00:00",
   "https://www.laprovence.com/article/economie/27241691781841/demarchage-telephonique-abusif-l-appli-d-un-marseillais-qui-bloque-les-publicites-et-garde-la-preuve-de-votre-accord": "2026-12-18T11:16:12+00:00",
@@ -1803,23 +1800,12 @@
   "https://www.laprovence.com/article/faits-divers-justice/967059048884514/braconnage-maritime-a-marseille-et-dans-les-calanques-comment-se-calcule-le-prejudice-ecologique": "2026-12-27T11:46:18+00:00",
   "https://www.laprovence.com/article/ecoplanete/1010542070943515/braconnage-en-rade-de-marseille-et-dans-le-parc-des-calanques-que-risquent-les-pecheurs-illegaux": "2026-12-27T11:46:17+00:00",
   "https://www.laprovence.com/article/om/7974937921975514/monaco-om-1989-beaucoup-de-buts-mais-peu-de-jeu": "2026-12-27T11:46:16+00:00",
-  "https://www.laprovence.com/article/om/7952804835390414/les-plus-beaux-matches-de-lom-episode-6-papin-au-sommet-de-son-art-face-a-monaco": "2026-12-27T11:46:15+00:00"
+  "https://www.laprovence.com/article/om/7952804835390414/les-plus-beaux-matches-de-lom-episode-6-papin-au-sommet-de-son-art-face-a-monaco": "2026-12-27T11:46:15+00:00",
+  "https://www.laprovence.com/article/om/1095184471816315/om-bastia-1972-le-recital-de-magnusson": "2026-12-27T20:29:15+00:00",
+  "https://www.laprovence.com/article/sports/19107535429731/hockey-ligue-magnus-un-match-au-sommet-pour-les-spartiates-pour-confirmer": "2026-12-27T20:29:14+00:00",
+  "https://www.laprovence.com/article/om/1086060281206215/om-mode-de-scrutin-identite-des-votants-comment-la-provence-a-classe-les-12-meilleurs-matches-de-lhistoire-du-club": "2026-12-27T20:29:13+00:00"
  },
  "marseille_items": {
-  "https://www.laprovence.com/article/faits-divers-justice/21682688093766/proces-en-appel-de-la-rue-daubagne-a-marseille-la-decision-sera-rendue-le-24-mai-2027": {
-   "url": "https://www.laprovence.com/article/faits-divers-justice/21682688093766/proces-en-appel-de-la-rue-daubagne-a-marseille-la-decision-sera-rendue-le-24-mai-2027",
-   "title": "Procès en appel de la rue d’Aubagne à Marseille : la décision sera rendue le 24 mai 2027",
-   "desc": "Le procès en appel des effondrements de la rue d’Aubagne qui ont causé la mort à Marseille de huit personnes en novembre 2018 s’est achevé ce jeudi 17 décembre 2026 après-midi dans l’émotion et le recueillement. En fin de semaine dernière, neuf peines de prison ferme ont été requises par l’avocat général.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/17/au-tribunal-correctionnel-de-marseille-installe-dans-la-salle-phn-proces-hors-norme-de-la-caserne-du-1797525732_ab7544bc042b69f7544bc042b63854v_.jpg",
-   "rubric": "faits-divers-justice"
-  },
-  "https://www.laprovence.com/article/culture-loisirs/2158843262622914/aupinard-trinix-kemmler-le-festival-au-large-a-marseille-devoile-sa-programmation": {
-   "url": "https://www.laprovence.com/article/culture-loisirs/2158843262622914/aupinard-trinix-kemmler-le-festival-au-large-a-marseille-devoile-sa-programmation",
-   "title": "Aupinard, Trinix, Kemmler : le festival Au Large à Marseille dévoile sa programmation",
-   "desc": "L'événement musical a dévoilé trois artistes qui se produiront du 24 au 26 juin 2027 au théâtre Silvain à Marseille.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/17/le-duo-electro-trinix-presentera-son-nouveau-show-au-festival-au-large-a-marseille-1797522901_0ef46deff32b602056deff32bd5056v_.jpg",
-   "rubric": "culture-loisirs"
-  },
   "https://www.laprovence.com/article/region/2229486424334414/a-marseille-leveil-des-heros-fete-noel-et-ouvre-un-nouveau-lieu-pour-faire-grandir-linclusion": {
    "url": "https://www.laprovence.com/article/region/2229486424334414/a-marseille-leveil-des-heros-fete-noel-et-ouvre-un-nouveau-lieu-pour-faire-grandir-linclusion",
    "title": "À Marseille, L'Éveil des héros fête Noël et ouvre un nouveau lieu pour faire grandir l'inclusion",
@@ -1854,13 +1840,6 @@
    "desc": "Piloté par Christophe Asso, fondateur du festival Photo Marseille, le projet Clichés proposera l'an prochain des expositions dans toute la ville mais lance d'abord une collecte de tirages anciens et familiaux. A vos albums !",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/17/projet-cliches-1797532908_1f795407ef1b603895407ef1b17895v_.jpg",
    "rubric": "region"
-  },
-  "https://www.laprovence.com/article/societe/1691855263616914/un-tour-de-magie-pour-noel-ritchie-fait-souffler-un-vent-de-magie-et-de-convivialite-a-marseille": {
-   "url": "https://www.laprovence.com/article/societe/1691855263616914/un-tour-de-magie-pour-noel-ritchie-fait-souffler-un-vent-de-magie-et-de-convivialite-a-marseille",
-   "title": "Un tour de magie pour Noël : Ritchie fait souffler un vent de magie et de convivialité à Marseille",
-   "desc": "Sur la place Charles-de-Gaulle (1er), au cœur de Marseille, il suffit parfois d’un tour de magie pour faire naître un sourire, provoquer un éclat de rire et rapprocher les générations.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/17/ritchie-le-magicien-anime-le-centre-ville-et-la-place-charles-de-gaulle-1797520154_20365e6c991b60e365e6c991b12465v_.jpg",
-   "rubric": "societe"
   },
   "https://www.laprovence.com/article/sports/67147601884600/football-americain-d2-les-blue-stars-marseille-champions-dautomne": {
    "url": "https://www.laprovence.com/article/sports/67147601884600/football-americain-d2-les-blue-stars-marseille-champions-dautomne",
@@ -3181,21 +3160,21 @@
   "https://www.laprovence.com/article/faits-divers-justice/967059048884514/braconnage-maritime-a-marseille-et-dans-les-calanques-comment-se-calcule-le-prejudice-ecologique": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/967059048884514/braconnage-maritime-a-marseille-et-dans-les-calanques-comment-se-calcule-le-prejudice-ecologique",
    "title": "Braconnage maritime à Marseille et dans les calanques : comment se calcule le préjudice écologique ?",
-   "desc": "",
+   "desc": "Comment fixer le prix de l’indemnisation des braconniers maritimes, pour les atteintes qu’ils ont causées à l’environnement ? C’est la problématique que pose la notion de préjudice écologique. Trois questions à… Sébastien Mabile, l’avocat du Parc national des calanques.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/26/le-braconnage-maritime-c-est-a-dire-la-peche-illegale-fait-encourir-a-ses-auteurs-des-sanctions-pena-1798318026_6887d985552b67c87d985552b0b97dv_.jpg",
    "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/ecoplanete/1010542070943515/braconnage-en-rade-de-marseille-et-dans-le-parc-des-calanques-que-risquent-les-pecheurs-illegaux": {
    "url": "https://www.laprovence.com/article/ecoplanete/1010542070943515/braconnage-en-rade-de-marseille-et-dans-le-parc-des-calanques-que-risquent-les-pecheurs-illegaux",
    "title": "Braconnage en rade de Marseille et dans le parc des Calanques : que risquent les pêcheurs illégaux ?",
-   "desc": "",
+   "desc": "Professionnelle ou \"loisirs\", la loi sanctionne fermement la pêche illégale. Le point sur les peines maximales encourues par les contrevenants.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/26/reportage-controles-peche-inspecteurs-de-l-environnement-du-parc-des-calanques-le-30-novembre-2026-e-1798317951_c1a67da9c32b6c5a67da9c32b99a67v_.jpg",
    "rubric": "ecoplanete"
   },
   "https://www.laprovence.com/article/om/7974937921975514/monaco-om-1989-beaucoup-de-buts-mais-peu-de-jeu": {
    "url": "https://www.laprovence.com/article/om/7974937921975514/monaco-om-1989-beaucoup-de-buts-mais-peu-de-jeu",
    "title": "Monaco-OM, 1989 : beaucoup de buts, mais peu de jeu",
-   "desc": "",
+   "desc": "Un peu démobilisés après leur titre de champion de France et diminués par les blessures, les Olympiens ont dû serrer les dents pour s'offrir le doublé.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/26/dans-l-ombre-de-papin-le-marseillais-de-l-asm-marcel-dib-avait-ete-grandiose-1798321129_0f737b2f452b6f2837b2f452bf6837v_.jpg",
    "rubric": "om"
   },
@@ -3204,6 +3183,27 @@
    "title": "Les plus beaux matches de l'OM, épisode 6 : Papin au sommet de son art face à Monaco",
    "desc": "Auteur d'un triplé de toute beauté, le futur Ballon d'Or 1991 va, à lui seul, mater un redoutable adversaire et ramener la coupe de France sur le Vieux-Port.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/26/en-plus-d-un-triple-jpp-avait-claque-la-bise-au-president-de-la-republique-1798320829_1a4d4a7e452b61e4d4a7e452be15d4v_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/om/1095184471816315/om-bastia-1972-le-recital-de-magnusson": {
+   "url": "https://www.laprovence.com/article/om/1095184471816315/om-bastia-1972-le-recital-de-magnusson",
+   "title": "OM-Bastia 1972 : Le récital de Magnusson",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/27/didier-couecou-avait-ouvert-le-score-1798402594_bd824d97692b6b1924d97692b75924v_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/sports/19107535429731/hockey-ligue-magnus-un-match-au-sommet-pour-les-spartiates-pour-confirmer": {
+   "url": "https://www.laprovence.com/article/sports/19107535429731/hockey-ligue-magnus-un-match-au-sommet-pour-les-spartiates-pour-confirmer",
+   "title": "Hockey- Ligue Magnus : Un match au sommet pour les Spartiates pour confirmer",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/27/le-18-decembre-les-spartiates-ont-battu-cergy-pontoise-a-marseille-gianni-esposito-llovet-stagiaire-1798402087_a9601388a52b69d601388a52b81701v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/om/1086060281206215/om-mode-de-scrutin-identite-des-votants-comment-la-provence-a-classe-les-12-meilleurs-matches-de-lhistoire-du-club": {
+   "url": "https://www.laprovence.com/article/om/1086060281206215/om-mode-de-scrutin-identite-des-votants-comment-la-provence-a-classe-les-12-meilleurs-matches-de-lhistoire-du-club",
+   "title": "OM : mode de scrutin, identité des votants... Comment \"La Provence\" a classé les 12 meilleurs matches de l'histoire du club",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/27/de-nombreuses-rencontres-danthologie-ont-forge-lhistoire-de-lom-match-olympique-de-marseille-om-pari-1798393470_6e9d8c57a72b652ad8c57a72b16ad8v_.jpg",
    "rubric": "om"
   }
  }
