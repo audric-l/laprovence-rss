@@ -19,8 +19,6 @@
   "https://www.laprovence.com/article/france-monde/6807699531939614/la-fuite-des-depots-sur-le-livret-a-sest-poursuivie-en-novembre": "2026-12-23T17:51:54+00:00",
   "https://www.laprovence.com/article/france-monde/1531696125572914/losteopathe-du-doubs-condamne-pour-viols-a-fait-appel": "2026-12-23T17:51:53+00:00",
   "https://www.laprovence.com/article/france-monde/5053544504252614/paris-deux-morts-dans-lincendie-dune-chambre-de-bonne-dans-le-16e-arrondissement": "2026-12-23T17:51:52+00:00",
-  "https://www.laprovence.com/article/france-monde/1529546835831214/nouvelle-hausse-en-vue-pour-les-forfaits-hospitaliers-les-syndicats-indignes": "2026-12-23T17:51:51+00:00",
-  "https://www.laprovence.com/article/france-monde/5070316918540214/afghanistan-au-moins-une-dizaine-de-morts-dans-des-frappes-pakistanaises": "2026-12-23T17:51:50+00:00",
   "https://www.laprovence.com/article/france-monde/42376871985622/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage": "2026-12-23T21:10:09+00:00",
   "https://www.laprovence.com/article/france-monde/7427405953899914/nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-lopposant-abubakar-a-la-presidentielle": "2026-12-23T21:10:08+00:00",
   "https://www.laprovence.com/article/france-monde/19425986654958/espagne-alvarez-de-toledo-une-aristocrate-dorigine-francaise-a-la-tete-du-congres": "2026-12-23T21:10:07+00:00",
@@ -199,7 +197,9 @@
   "https://www.laprovence.com/article/france-monde/62947879660705/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement": "2026-12-29T18:44:27+00:00",
   "https://www.laprovence.com/article/france-monde/1204257868090515/nouvelle-augmentation-du-prix-des-cigarettes-au-1er-janvier": "2026-12-29T18:44:26+00:00",
   "https://www.laprovence.com/article/france-monde/1245695840392315/opposant-arrete-risque-de-nouvelles-frappes-lincertitude-autour-de-cuba-met-en-alerte-la-communaute-internationale": "2026-12-29T18:44:25+00:00",
-  "https://www.laprovence.com/article/france-monde/1244264905898215/plus-de-5-700-migrants-sont-morts-en-2026-en-tentant-de-rejoindre-lespagne-ong": "2026-12-29T18:44:24+00:00"
+  "https://www.laprovence.com/article/france-monde/1244264905898215/plus-de-5-700-migrants-sont-morts-en-2026-en-tentant-de-rejoindre-lespagne-ong": "2026-12-29T18:44:24+00:00",
+  "https://www.laprovence.com/article/france-monde/81973039104206/cuba-dans-casablanca-traumatisee-entre-envie-de-routine-festive-et-peur-descalade-guerriere": "2026-12-29T22:05:32+00:00",
+  "https://www.laprovence.com/article/france-monde/59145702049720/joseph-menconi-figure-du-grand-banditisme-corse-assassine-a-cannes": "2026-12-29T22:05:31+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/43988090755690/usa-la-mauvaise-meteo-perturbe-les-transports-mercredi-jour-le-plus-charge-dans-le-ciel": {
@@ -333,20 +333,6 @@
    "title": "Paris : deux morts dans l'incendie d'une chambre de bonne dans le 16e arrondissement",
    "desc": "Deux personnes ont perdu la vie dans l'incendie d'une chambre de bonne au dernier étage d'un immeuble du 16e arrondissement de Paris dans la nuit de lundi à mardi, ont indiqué mercredi le parquet et les pompiers, confirmant une information du Parisien",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5a0a1e690b2b02f574fa76b31e5aeed946ef3962.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1529546835831214/nouvelle-hausse-en-vue-pour-les-forfaits-hospitaliers-les-syndicats-indignes": {
-   "url": "https://www.laprovence.com/article/france-monde/1529546835831214/nouvelle-hausse-en-vue-pour-les-forfaits-hospitaliers-les-syndicats-indignes",
-   "title": "Nouvelle hausse en vue pour les forfaits hospitaliers, les syndicats indignés",
-   "desc": "Déjà revus à la hausse en mars, les forfaits facturés aux malades en cas d'hospitalisation ou de passage aux urgences devraient augmenter à partir du 1er février, ce qui indigne syndicats et associations qui dénoncent un transfert toujours plus important vers les patients et les complémentaires",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/48e627fad70b576548dc31ce81589ccff93456e9.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/5070316918540214/afghanistan-au-moins-une-dizaine-de-morts-dans-des-frappes-pakistanaises": {
-   "url": "https://www.laprovence.com/article/france-monde/5070316918540214/afghanistan-au-moins-une-dizaine-de-morts-dans-des-frappes-pakistanaises",
-   "title": "Afghanistan : des victimes civiles dans des frappes pakistanaises",
-   "desc": "Des frappes du Pakistan dans l'est de l'Afghanistan ont tué plusieurs personnes dans la nuit de mardi à mercredi, ont indiqué les autorités des deux pays, Islamabad précisant avoir ciblé des talibans pakistanais",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/aa34e58d3094fb24f893056f8c438ef32ea7d74b.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/42376871985622/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage": {
@@ -1563,14 +1549,14 @@
   "https://www.laprovence.com/article/france-monde/46729345520983/le-president-du-bhv-sera-juge-le-20-septembre-pour-travail-dissimule": {
    "url": "https://www.laprovence.com/article/france-monde/46729345520983/le-president-du-bhv-sera-juge-le-20-septembre-pour-travail-dissimule",
    "title": "Le président du BHV sera jugé le 20 septembre pour \"travail dissimulé\"",
-   "desc": "",
+   "desc": "Karl-Stéphane Cottendin, président du BHV qui a fermé définitivement ses portes dimanche, sera jugé en correctionnelle le 20 septembre pour \"travail dissimulé\", a indiqué mardi le parquet de Paris, sollicité par l'AFP, confirmant une information de Libération",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/e6f21986557cf4251f95aa5e5045010b7d8c103f.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/faits-divers-justice/17807303878142/menace-anonyme-fouilles-ce-que-lon-sait-sur-le-vol-paris-miami-place-a-lisolement-apres-son-atterrissage": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/17807303878142/menace-anonyme-fouilles-ce-que-lon-sait-sur-le-vol-paris-miami-place-a-lisolement-apres-son-atterrissage",
    "title": "Menace anonyme, fouilles... ce que l'on sait sur le vol Paris-Miami placé à l'isolement après son atterrissage",
-   "desc": "",
+   "desc": "À la suite du signalement d'une menace potentielle, l'appareil d'Air France reliant Paris à Miami a été immobilisé sur le tarmac de l'aéroport de Floride lundi 28 décembre, entraînant une inspection de sécurité et des perturbations du trafic.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/illustration-sur-l-aeroport-marseille-provence-illustrations-sur-le-passage-a-l-electrique-des-passe-1798556324_ca637925352b62f637925352b43737v_.jpg",
    "rubric": "faits-divers-justice"
   },
@@ -1601,6 +1587,20 @@
    "desc": "Plus de 5.700 migrants ont péri en 2026 en tentant de rejoindre l'Espagne depuis l'Afrique, soit près du double de l'année précédente, sur fond d'explosion des traversées entre la Gambie et les îles Canaries, a annoncé mardi une ONG espagnole",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/739124a030fb1b1100be25c1515768eaf7f0cada.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/81973039104206/cuba-dans-casablanca-traumatisee-entre-envie-de-routine-festive-et-peur-descalade-guerriere": {
+   "url": "https://www.laprovence.com/article/france-monde/81973039104206/cuba-dans-casablanca-traumatisee-entre-envie-de-routine-festive-et-peur-descalade-guerriere",
+   "title": "Cuba: dans Casablanca traumatisée, entre envie de routine festive et peur d'escalade guerrière",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/7aa133191683d515f4cb89f5038b267b5b1f2456.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/59145702049720/joseph-menconi-figure-du-grand-banditisme-corse-assassine-a-cannes": {
+   "url": "https://www.laprovence.com/article/france-monde/59145702049720/joseph-menconi-figure-du-grand-banditisme-corse-assassine-a-cannes",
+   "title": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f911dceb6ac3029725b116474cc20f2f929e4b76.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
@@ -1612,10 +1612,6 @@
   "https://www.laprovence.com/article/region/2541180404348614/water-polo-ligue-des-champions-les-marseillais-retrouvent-les-champions-d-europe-en-titre": "2026-12-18T16:43:32+00:00",
   "https://www.laprovence.com/article/om/28792513536688/incidents-en-marge-dom-levski-sofia-luefa-frappe-fort-et-decrete-le-huis-clos-jusqua-la-fin-de-la-saison": "2026-12-18T16:43:31+00:00",
   "https://www.laprovence.com/article/societe/73114452310379/charge-mentale-a-noel-repas-cadeaux-qui-soccupe-de-tout-chez-vous-temoignez": "2026-12-18T16:43:30+00:00",
-  "https://www.laprovence.com/article/om/25850013216099/direct-laprovence-om-suivez-la-conference-de-presse-de-bruno-genesio-avant-le-32e-de-finale-de-coupe-de-france-contre-lus-castanet": "2026-12-18T16:43:29+00:00",
-  "https://www.laprovence.com/article/culture-loisirs/14235783369674/marseille-alex-villas-tourne-la-page-de-sa-trattoria-pizzeria-losteria-du-prado": "2026-12-18T16:43:28+00:00",
-  "https://www.laprovence.com/article/sante/69484413407702/la-ligue-contre-le-cancer-des-bouches-du-rhone-appelle-aux-dons-la-situation-est-plus-qu-alarmante": "2026-12-18T16:43:27+00:00",
-  "https://www.laprovence.com/article/societe/69440380121646/le-nom-de-ginette-kolinka-donne-a-une-future-ecole-a-marseille-et-celui-de-samuel-paty-a-une-place-de-la-ville": "2026-12-18T16:43:26+00:00",
   "https://www.laprovence.com/article/economie/51939379064664/mobilisation-du-19-decembre-a-marseille-les-commercants-marseillais-esperent-encore-sauver-noel": "2026-12-18T20:25:18+00:00",
   "https://www.laprovence.com/article/sports/51021230711221/futsal-r1-le-marseille-fc-avance-a-pas-feutres-contre-port-de-bouc": "2026-12-18T20:25:17+00:00",
   "https://www.laprovence.com/article/region/2712340388122514/marseille-avec-la-procession-et-la-benediction-des-navettes-des-accoules-le-panier-fete-les-lumieres": "2026-12-18T20:25:16+00:00",
@@ -1803,7 +1799,11 @@
   "https://www.laprovence.com/article/faits-divers-justice/72524266313669/un-trafic-de-stupefiants-et-de-medicaments-decouvert-dans-un-squat-a-belsunce": "2026-12-29T18:44:36+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/55710465331850/marseille-un-bar-du-14e-arrondissement-crible-de-balles": "2026-12-29T18:44:35+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/125842121348515/marseille-un-habitant-dendoume-empeche-une-sexagenaire-de-mettre-fin-a-ses-jours": "2026-12-29T18:44:34+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/67522109797387/seche-cheveux-faux-biscuits-kinder-jouets-dangereux-314-000-produits-de-contrefacon-saisis-sur-le-port-de-marseille-fos": "2026-12-29T18:44:33+00:00"
+  "https://www.laprovence.com/article/faits-divers-justice/67522109797387/seche-cheveux-faux-biscuits-kinder-jouets-dangereux-314-000-produits-de-contrefacon-saisis-sur-le-port-de-marseille-fos": "2026-12-29T18:44:33+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/83474107741748/mort-de-joseph-menconi-abattu-dans-sa-voiture-dans-le-centre-de-cannes-un-suspect-interpelle-ce-que-l-on-sait": "2026-12-29T22:05:32+00:00",
+  "https://www.laprovence.com/article/sports/1267687457563515/incidents-om-levski-sofia-le-club-bulgare-saisit-le-tas-pour-contester-les-sanctions-de-luefa": "2026-12-29T22:05:31+00:00",
+  "https://www.laprovence.com/article/culture-loisirs/1263665660324315/les-expos-a-voir-en-famille-et-gratuitement-a-marseille-en-cette-fin-dannee": "2026-12-29T22:05:30+00:00",
+  "https://www.laprovence.com/article/societe/56462983936351/un-podcast-independant-marseillais-decroche-la-medaille-dor-du-podcast-de-talk-aux-play-awards-2026": "2026-12-29T22:05:29+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/region/72754280540882/tramway-a-marseille-de-nombreuses-stations-ne-sont-pas-desservies-ce-vendredi-apres-midi-ce-que-lon-sait": {
@@ -1860,34 +1860,6 @@
    "title": "Charge mentale à Noël : repas, cadeaux... qui s'occupe de tout chez vous ? Témoignez !",
    "desc": "Repas de Noël, liste de cadeaux, organisation des fêtes en famille… Pour beaucoup de femmes, la magie de Noël rime aussi avec charge mentale. Qui pense au menu, qui fait les courses, qui coordonne ? Les hommes prennent-ils leur part ? Racontez-nous votre expérience ! La Provence recueille vos témoignages.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/illustration-sur-le-repas-de-noel-les-discussions-les-sujets-qui-fachent-repas-de-noel-161225adu002-1797596748_4d5a177210596616a17721059756a1v_.jpg",
-   "rubric": "societe"
-  },
-  "https://www.laprovence.com/article/om/25850013216099/direct-laprovence-om-suivez-la-conference-de-presse-de-bruno-genesio-avant-le-32e-de-finale-de-coupe-de-france-contre-lus-castanet": {
-   "url": "https://www.laprovence.com/article/om/25850013216099/direct-laprovence-om-suivez-la-conference-de-presse-de-bruno-genesio-avant-le-32e-de-finale-de-coupe-de-france-contre-lus-castanet",
-   "title": "Castanet-OM : \"C’est dur à accepter\", la sanction de la DNCG, les ambitions en coupe de France… revivez la conférence de presse de Bruno Genesio",
-   "desc": "Pour sa dernière rencontre de l’année 2026, l’OM affronte l’US Castanet dimanche 20 décembre à 14h45 au Stadium de Toulouse en 32es de finale de coupe de France. Ce vendredi 18 décembre, l’entraîneur olympien Bruno Genesio s’est présenté en conférence de presse pour évoquer ce match.",
-   "img": "https://medialb.ultimedia.com/multi/s3pff/3flpsrf-H.jpg",
-   "rubric": "om"
-  },
-  "https://www.laprovence.com/article/culture-loisirs/14235783369674/marseille-alex-villas-tourne-la-page-de-sa-trattoria-pizzeria-losteria-du-prado": {
-   "url": "https://www.laprovence.com/article/culture-loisirs/14235783369674/marseille-alex-villas-tourne-la-page-de-sa-trattoria-pizzeria-losteria-du-prado",
-   "title": "Marseille : Alex Villas tourne la page de sa trattoria-pizzeria l'Osteria du Prado",
-   "desc": "Presque 14 ans après avoir créé sa trattoria-pizzeria, le Marseillais, qui prévoit d'ouvrir une rôtisserie-traiteur-sandwicherie à Aubagne, s'apprête à passer le relais à la famille Sinko et à leurs associés.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/261217fsh1074-jpg-1797595140_4659b907042b64a59b907042b1e59bv_.jpg",
-   "rubric": "culture-loisirs"
-  },
-  "https://www.laprovence.com/article/sante/69484413407702/la-ligue-contre-le-cancer-des-bouches-du-rhone-appelle-aux-dons-la-situation-est-plus-qu-alarmante": {
-   "url": "https://www.laprovence.com/article/sante/69484413407702/la-ligue-contre-le-cancer-des-bouches-du-rhone-appelle-aux-dons-la-situation-est-plus-qu-alarmante",
-   "title": "La Ligue contre le cancer des Bouches-du-Rhône appelle aux dons : \"La situation est plus qu’alarmante\"",
-   "desc": "À quelques jours de Noël, Magali Maugeri, directrice générale de la Ligue contre le cancer des Bouches-du-Rhône, compte sur la générosité et la solidarité de la population pour poursuivre ce combat qui nous concerne tous.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/magali-maugeri-directrice-generale-de-la-ligue-contre-le-cancer-des-bouches-du-rhone-1797595033_bc60dd46142b6d070dd46142bc470dv_.jpg",
-   "rubric": "sante"
-  },
-  "https://www.laprovence.com/article/societe/69440380121646/le-nom-de-ginette-kolinka-donne-a-une-future-ecole-a-marseille-et-celui-de-samuel-paty-a-une-place-de-la-ville": {
-   "url": "https://www.laprovence.com/article/societe/69440380121646/le-nom-de-ginette-kolinka-donne-a-une-future-ecole-a-marseille-et-celui-de-samuel-paty-a-une-place-de-la-ville",
-   "title": "Le nom de Ginette Kolinka donné à une future école à Marseille et celui de Samuel Paty à une place de la ville",
-   "desc": "Marseille donnera le nom de Ginette Kolinka, la rescapée de la Shoah, à une des futures écoles du plan Écoles Marseille-en-grand et celui de Samuel Paty, l'enseignant assassiné en 2020 à Conflans-Saint-Honorine, à une place de la ville.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/benoit-payan-le-maire-dvg-rend-hommage-a-ginette-kolinka-et-samuel-paty-1797594774_cb6c79f6152b6a17c79f6152b967c7v_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/economie/51939379064664/mobilisation-du-19-decembre-a-marseille-les-commercants-marseillais-esperent-encore-sauver-noel": {
@@ -3146,28 +3118,28 @@
   "https://www.laprovence.com/article/faits-divers-justice/1228668357513115/appel-a-temoignages-train-en-panne-vous-avez-passe-la-nuit-dans-le-tgv-entre-paris-et-marseille-racontez-nous": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/1228668357513115/appel-a-temoignages-train-en-panne-vous-avez-passe-la-nuit-dans-le-tgv-entre-paris-et-marseille-racontez-nous",
    "title": "APPEL À TÉMOIGNAGES. Train en panne : vous avez passé la nuit dans le TGV entre Paris et Marseille, racontez-nous",
-   "desc": "",
+   "desc": "Un TGV de la ligne Sud-Est reliant Paris à Marseille a été immobilisé sur la voie à la suite de la panne d'une rame. Quelque 500 passagers ont passé la nuit à bord du train avant de rallier la gare Saint-Charles ce mardi 29 décembre au matin.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/marseille-gare-saint-charles-illustration-transports-train-tgv-inoui-illustration-tgv-inoui-200926jr-1798535685_4a3a985f15ba67e3a985f15ba924a9v_.jpg",
    "rubric": "faits-divers-justice"
   },
   "https://www.laprovence.com/article/sortie-loisirs/1225600796941915/reveillons-memorables-a-marseille-sur-le-vieux-port-le-feu-d-artifice-fait-plouf-et-le-passage-a-l-an-2000-vire-au-fiasco": {
    "url": "https://www.laprovence.com/article/sortie-loisirs/1225600796941915/reveillons-memorables-a-marseille-sur-le-vieux-port-le-feu-d-artifice-fait-plouf-et-le-passage-a-l-an-2000-vire-au-fiasco",
    "title": "Réveillons mémorables à Marseille : sur le Vieux-Port, le feu d’artifice fait plouf et le passage à l’an 2000 vire au fiasco",
-   "desc": "",
+   "desc": "NOTRE SÉRIE (2/4). Le 31 décembre 1999, ce n’est pas le bug de l’an 2000 mais une simple panne électronique qui empêche la mise à feu du spectacle pyrotechnique. Gâchant la soirée de dizaine de milliers de fêtards réunis tout autour du Vieux-Port.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/le-feu-d-artifice-du-passage-a-l-an-2000-a-fait-flop-avec-seulement-quelques-fusees-au-dessus-de-not-1798532616_cca54201691b6b0b54201691b94b54v_.jpg",
    "rubric": "sortie-loisirs"
   },
   "https://www.laprovence.com/article/societe/1006607731778115/a-marseille-parle-avec-panache-veut-remettre-la-rhetorique-au-coeur-des-echanges": {
    "url": "https://www.laprovence.com/article/societe/1006607731778115/a-marseille-parle-avec-panache-veut-remettre-la-rhetorique-au-coeur-des-echanges",
    "title": "À Marseille, Parle avec Panache veut remettre la rhétorique au cœur des échanges",
-   "desc": "",
+   "desc": "Julien de Sousa a découvert Marseille où les discussions avec des inconnus se nouent facilement. Une proximité humaine qu'il retrouve au sein de Parle avec Panache, un média suivi par près de 300 000 abonnés sur Instagram. Il souhaite démocratiser la rhétorique.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/parle-avec-panache-1798530243_34408d7b552b6b8408d7b552bfc408v_.jpg",
    "rubric": "societe"
   },
   "https://www.laprovence.com/article/sports/43794423861608/om-leipzig-2018-des-buts-de-la-folie-et-le-show-dimitri-payet": {
    "url": "https://www.laprovence.com/article/sports/43794423861608/om-leipzig-2018-des-buts-de-la-folie-et-le-show-dimitri-payet",
    "title": "OM-Leipzig, 2018 : Des buts, de la folie et le show Dimitri Payet",
-   "desc": "",
+   "desc": "ON A REVU LE MATCH. Impliqué dans quatre des cinq buts olympiens, le Réunionnais avait grandement contribué au large succès de l'OM contre Leipzig.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/28/football-europa-league-ligue-europa-uefa-quart-de-finale-retour-match-olympique-de-marseille-om-rb-l-1798481038_fad684b9cb2b6eed684b9cb2bd2e68v_.jpg",
    "rubric": "sports"
   },
@@ -3205,6 +3177,34 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/quelque-314-000-produits-contrefaits-ou-non-conformes-ont-ete-saisis-par-les-douaniers-sur-le-port-d-1798560711_b4b7e355d33b6c8b7e355d33bacb7ev_.jpg",
    "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/83474107741748/mort-de-joseph-menconi-abattu-dans-sa-voiture-dans-le-centre-de-cannes-un-suspect-interpelle-ce-que-l-on-sait": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/83474107741748/mort-de-joseph-menconi-abattu-dans-sa-voiture-dans-le-centre-de-cannes-un-suspect-interpelle-ce-que-l-on-sait",
+   "title": "Mort de Joseph Menconi : abattu dans sa voiture dans le centre de Cannes, un suspect interpellé… ce que l’on sait",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/jopseh-menconi-dit-jose-figure-du-banditisme-corso-marseillais-1798576664_49482975f33b63d482975f33be0582v_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/sports/1267687457563515/incidents-om-levski-sofia-le-club-bulgare-saisit-le-tas-pour-contester-les-sanctions-de-luefa": {
+   "url": "https://www.laprovence.com/article/sports/1267687457563515/incidents-om-levski-sofia-le-club-bulgare-saisit-le-tas-pour-contester-les-sanctions-de-luefa",
+   "title": "Incidents OM - Levski Sofia : le club bulgare saisit le TAS pour contester les sanctions de l'UEFA",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/le-levski-sofia-a-ouvert-une-enquete-interne-sur-les-comportements-discriminatoires-filmes-lors-du-m-1798574703_17191ba6043b62b191ba6043bfe191v_.jpg",
+   "rubric": "sports"
+  },
+  "https://www.laprovence.com/article/culture-loisirs/1263665660324315/les-expos-a-voir-en-famille-et-gratuitement-a-marseille-en-cette-fin-dannee": {
+   "url": "https://www.laprovence.com/article/culture-loisirs/1263665660324315/les-expos-a-voir-en-famille-et-gratuitement-a-marseille-en-cette-fin-dannee",
+   "title": "Les expos à voir en famille et gratuitement à Marseille en cette fin d'année",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/exposition-des-photographies-du-fonds-detaille-au-musee-d-histoire-de-marseille-ici-gerard-detaille-1798570675_8ea6d799cd8a692b6d799cd8a66b6dv_.jpg",
+   "rubric": "culture-loisirs"
+  },
+  "https://www.laprovence.com/article/societe/56462983936351/un-podcast-independant-marseillais-decroche-la-medaille-dor-du-podcast-de-talk-aux-play-awards-2026": {
+   "url": "https://www.laprovence.com/article/societe/56462983936351/un-podcast-independant-marseillais-decroche-la-medaille-dor-du-podcast-de-talk-aux-play-awards-2026",
+   "title": "Un podcast indépendant marseillais décroche la médaille d'or du Podcast de Talk aux Play Awards 2026",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/candice-smadja-presidente-du-paris-play-festival-de-gauche-a-droite-1798570272_5b144f9d823b610244f9d823b84244v_.jpg",
+   "rubric": "societe"
   }
  }
 }
