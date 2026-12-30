@@ -1,7 +1,5 @@
 {
  "france-monde": {
-  "https://www.laprovence.com/article/france-monde/42376871985622/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage": "2026-12-23T21:10:09+00:00",
-  "https://www.laprovence.com/article/france-monde/7427405953899914/nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-lopposant-abubakar-a-la-presidentielle": "2026-12-23T21:10:08+00:00",
   "https://www.laprovence.com/article/france-monde/5912045935479214/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants": "2026-12-24T12:25:27+00:00",
   "https://www.laprovence.com/article/france-monde/5908063988147114/des-maires-reglementent-la-tournee-du-pere-noel": "2026-12-24T12:25:26+00:00",
   "https://www.laprovence.com/article/france-monde/7623862473313514/un-systeme-dinformation-du-ministere-de-linterieur-cible-par-des-activites-malveillantes": "2026-12-24T12:25:25+00:00",
@@ -199,23 +197,11 @@
   "https://www.laprovence.com/article/france-monde/1334303516148614/frappes-americaines-a-cuba-la-compagnie-espagnole-air-europa-prolonge-la-suspension-de-ses-vols-jusquau-4-janvier": "2026-12-30T18:23:33+00:00",
   "https://www.laprovence.com/article/france-monde/18293896941561/guerre-en-ukraine-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres": "2026-12-30T18:23:32+00:00",
   "https://www.laprovence.com/article/france-monde/1313886083318214/la-russie-dit-avoir-echange-avec-lukraine-350-prisonniers-de-guerre-de-chaque-camp": "2026-12-30T18:23:31+00:00",
-  "https://www.laprovence.com/article/france-monde/1458767771947914/alain-jerome-figure-emblematique-des-dossiers-de-lecran-est-mort-a-90-ans-famille-a-lafp": "2026-12-30T18:23:30+00:00"
+  "https://www.laprovence.com/article/france-monde/1458767771947914/alain-jerome-figure-emblematique-des-dossiers-de-lecran-est-mort-a-90-ans-famille-a-lafp": "2026-12-30T18:23:30+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/33324220778313/routes-maritimes-migratoires-au-moins-4-400-personnes-mortes-ou-disparues-en-2026-selon-lonu": "2026-12-30T23:15:11+00:00",
+  "https://www.laprovence.com/article/france-monde/144655621166314/la-russie-et-lukraine-echangent-350-prisonniers-de-guerre-de-chaque-camp": "2026-12-30T23:15:10+00:00"
  },
  "france-monde_items": {
-  "https://www.laprovence.com/article/france-monde/42376871985622/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage": {
-   "url": "https://www.laprovence.com/article/france-monde/42376871985622/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage",
-   "title": "Un homme défenestre du 3e étage les deux bébés de son ex-compagne",
-   "desc": "Un homme est soupçonné d'avoir défenestré du troisième étage mercredi à Pantin près de Paris les deux petites jumelles de trois mois de son ex-compagne, qui ont été hospitalisées entre la vie et la mort, avant d'être lui-même passé à tabac par des témoins",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/bd59a7661faa6f646a8bafb22ec9bd412cf0c4e6.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/7427405953899914/nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-lopposant-abubakar-a-la-presidentielle": {
-   "url": "https://www.laprovence.com/article/france-monde/7427405953899914/nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-lopposant-abubakar-a-la-presidentielle",
-   "title": "Nigeria : la justice confirme le rejet de la candidature de l'opposant Abubakar à la présidentielle",
-   "desc": "Une cour d'appel nigériane a confirmé mercredi une décision judiciaire invalidant la candidature à l'élection présidentielle de l'opposant Atiku Abubakar, quelques semaines avant le scrutin et alors que les bulletins de vote ont déjà été imprimés",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/84478805d6e173eae0ec1bccb709d83eace6d9ca.jpg",
-   "rubric": "france-monde"
-  },
   "https://www.laprovence.com/article/france-monde/5912045935479214/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants": {
    "url": "https://www.laprovence.com/article/france-monde/5912045935479214/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants",
    "title": "\"Bassines\" : feu vert au remplissage à Sainte-Soline, \"passage en force\" selon les opposants",
@@ -1520,8 +1506,8 @@
   },
   "https://www.laprovence.com/article/france-monde/1284336972839515/ukraine-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an": {
    "url": "https://www.laprovence.com/article/france-monde/1284336972839515/ukraine-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an",
-   "title": "Frappes meurtrières entre l'Ukraine et la Russie avant la trêve du Nouvel An",
-   "desc": "L'Ukraine et la Russie ont échangé mercredi des frappes meurtrières et Kiev a mis en garde contre la possibilité de nouvelles attaques de Moscou à quelques heures de l'entrée en vigueur d'une trêve de 48 heures pour le Nouvel An",
+   "title": "Début de la trêve entre l'Ukraine et la Russie après des frappes meurtrières",
+   "desc": "Une trêve de 48 heures négociée sous médiation américaine a débuté à 21h01 GMT entre l'Ukraine et la Russie pour le Nouvel an, après une journée d'échanges de frappes meurtrières",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/6f82a46e53fd53734d435296d215a3cbd3f82c86.jpg",
    "rubric": "france-monde"
   },
@@ -1555,7 +1541,7 @@
   },
   "https://www.laprovence.com/article/france-monde/57696536840776/liban-israel-dit-avoir-frappe-une-cargaison-darmes-du-hezbollah": {
    "url": "https://www.laprovence.com/article/france-monde/57696536840776/liban-israel-dit-avoir-frappe-une-cargaison-darmes-du-hezbollah",
-   "title": "Liban: Israël dit avoir frappé une cargaison d'armes du Hezbollah",
+   "title": "Liban: Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/246b703eb4cc76c37de34788f7f0754f9e598c09.jpg",
    "rubric": "france-monde"
@@ -1584,14 +1570,14 @@
   "https://www.laprovence.com/article/france-monde/18293896941561/guerre-en-ukraine-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres": {
    "url": "https://www.laprovence.com/article/france-monde/18293896941561/guerre-en-ukraine-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres",
    "title": "Guerre en Ukraine : quatre blessés dans l’explosion d’un immeuble à Kiev, la piste d’un incendie privilégiée",
-   "desc": "",
+   "desc": "Une explosion d’origine inconnue a éventré un immeuble dans la capitale ukrainienne ce mercredi 30 décembre 2026, piégeant possiblement des personnes sous les décombres, a déclaré le maire de Kiev, l’incident s’étant produit alors qu’aucune alerte aérienne n’était en cours.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/30/this-handout-photograph-taken-and-released-by-national-police-of-ukraine-on-december-30-2026-shows-a-1798642484_65ceeb7a153b65aceeb7a153b8eceev_.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1313886083318214/la-russie-dit-avoir-echange-avec-lukraine-350-prisonniers-de-guerre-de-chaque-camp": {
    "url": "https://www.laprovence.com/article/france-monde/1313886083318214/la-russie-dit-avoir-echange-avec-lukraine-350-prisonniers-de-guerre-de-chaque-camp",
    "title": "La Russie dit avoir échangé avec l’Ukraine 350 prisonniers de guerre de chaque camp",
-   "desc": "",
+   "desc": "La Russie a rapatrié \"350 militaires russes depuis le territoire\" contrôlé par l’Ukraine et \"en échange, 350 prisonniers de guerre des forces armées ukrainiennes ont été remis\", a indiqué ce mercredi 30 décembre 2026 le ministère russe de la Défense dans un communiqué.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/30/prison-de-luynes-quartier-des-mineurs-gardien-illustration-prison-de-luynes-310516dri01-1798641263_b639cb7931696ba39cb7931698e39cv_.jpg",
    "rubric": "france-monde"
   },
@@ -1600,6 +1586,20 @@
    "title": "Alain Jérôme, figure emblématique des \"Dossiers de l'Écran\", est mort à 90 ans (famille à l'AFP)",
    "desc": "Le journaliste Alain Jérôme, animateur emblématique de la célèbre émission \"Les Dossiers de l'Écran\", qui a marqué l'histoire de la télévision française, est décédé à l'âge de 90 ans, a annoncé mercredi sa famille à l'AFP",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/273d6fa2424ad70cd661461dc203ac62703ab208.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/33324220778313/routes-maritimes-migratoires-au-moins-4-400-personnes-mortes-ou-disparues-en-2026-selon-lonu": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/33324220778313/routes-maritimes-migratoires-au-moins-4-400-personnes-mortes-ou-disparues-en-2026-selon-lonu",
+   "title": "Routes maritimes migratoires : au moins 4 400 personnes mortes ou disparues en 2026, selon l'ONU",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/30/reportage-ocean-viking-mai-2026-la-vie-a-bord-avec-les-rescapes-240526gbr02-220526gbr01-1798658676_e46b5ab69c1a6e86b5ab69c1a9c6b5v_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/france-monde/144655621166314/la-russie-et-lukraine-echangent-350-prisonniers-de-guerre-de-chaque-camp": {
+   "url": "https://www.laprovence.com/article/france-monde/144655621166314/la-russie-et-lukraine-echangent-350-prisonniers-de-guerre-de-chaque-camp",
+   "title": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ac150d09bb3bbedc32a6828431d6ab410c736dfb.jpg",
    "rubric": "france-monde"
   }
  },
@@ -1612,7 +1612,6 @@
   "https://www.laprovence.com/article/region/2683056557861614/marseille-la-mairie-reprend-la-main-sur-le-couvent-levat-a-la-belle-de-mai": "2026-12-18T20:25:13+00:00",
   "https://www.laprovence.com/article/region/2617570974277314/marseille-la-grotte-cosquer-invitee-d-honneur-d-un-diner-pas-comme-les-autres": "2026-12-18T20:25:12+00:00",
   "https://www.laprovence.com/article/economie/94604844656450/trophees-du-sud-quatre-projets-distingues-par-les-habitants": "2026-12-18T20:25:11+00:00",
-  "https://www.laprovence.com/article/politique/3056293442300914/marseille-defendre-la-police-municipale-ou-critiquer-benoit-payan-le-dilemme-du-rn-en-conseil-municipal": "2026-12-18T20:25:10+00:00",
   "https://www.laprovence.com/article/sports/17881111649021/handball-nationale-2-pourquoi-marseille-ne-peut-pas-se-permettre-de-ceder-face-a-grenoble": "2026-12-19T10:44:53+00:00",
   "https://www.laprovence.com/article/om/1467561900631614/le-levski-sofia-conteste-le-resultat-face-a-lom-en-ligue-europa-et-porte-reclamation-aupres-de-luefa": "2026-12-19T10:44:52+00:00",
   "https://www.laprovence.com/article/region/3621444985107614/la-solution-ce-n-est-pas-la-fusion-pourquoi-deux-miss-de-paca-sont-elles-presentes-au-concours-miss-france": "2026-12-19T10:44:51+00:00",
@@ -1803,7 +1802,8 @@
   "https://www.laprovence.com/article/faits-divers-justice/1285439773666514/stock-impressionnant-a-marseille-463-mortiers-dartifice-saisis-dans-une-alimentation-du-11e-arrondissement": "2026-12-30T18:23:38+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/68423883015218/un-pain-de-cocaine-sous-le-bras-un-jeune-homme-interpelle-en-flagrant-delit-dans-le-centre-ville-de-marseille": "2026-12-30T18:23:37+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/1333313253134915/metro-a-marseille-4-stations-non-desservies-sur-la-ligne-1-a-cause-dun-accident-de-personne-a-la-station-malpasse": "2026-12-30T18:23:36+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/1329819660405615/mort-de-joseph-menconi-figure-du-grand-banditisme-corse-l-enquete-transferee-a-marseille": "2026-12-30T18:23:35+00:00"
+  "https://www.laprovence.com/article/faits-divers-justice/1329819660405615/mort-de-joseph-menconi-figure-du-grand-banditisme-corse-l-enquete-transferee-a-marseille": "2026-12-30T18:23:35+00:00",
+  "https://www.laprovence.com/article/societe/1472663502330214/venez-qui-que-vous-soyez-dans-les-bouches-du-rhone-la-police-nationale-recrute-des-reservistes": "2026-12-30T23:15:11+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/economie/51939379064664/mobilisation-du-19-decembre-a-marseille-les-commercants-marseillais-esperent-encore-sauver-noel": {
@@ -1861,13 +1861,6 @@
    "desc": "Jeudi soir à Marseille, François de Canson, le président de Région, a récompensé quatre projets choisis par les habitants. Le mot d’ordre : l’optimisme.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/laurent-surret-et-l-ex-nageur-camille-lacourt-1797618238_39e94ac3752b60de94ac3752bc0f94v_.jpg",
    "rubric": "economie"
-  },
-  "https://www.laprovence.com/article/politique/3056293442300914/marseille-defendre-la-police-municipale-ou-critiquer-benoit-payan-le-dilemme-du-rn-en-conseil-municipal": {
-   "url": "https://www.laprovence.com/article/politique/3056293442300914/marseille-defendre-la-police-municipale-ou-critiquer-benoit-payan-le-dilemme-du-rn-en-conseil-municipal",
-   "title": "Marseille : défendre la police municipale ou critiquer Benoît Payan, le dilemme du RN en conseil municipal",
-   "desc": "Le groupe d’extrême droite a quitté l’hémicycle vendredi 18 décembre après avoir refusé de s’associer à la plainte de la mairie contre l’hebdomadaire Valeurs actuelles et un syndicaliste de la police nationale qui mettait en cause l’action de la police municipale, le 17 octobre.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/18/le-groupe-rn-udr-emmene-par-franck-allisio-et-olivier-rioult-a-quitte-l-hemicycle-en-fin-de-seance-l-1797612645_4236e055452b66636e055452bca36ev_.jpg",
-   "rubric": "politique"
   },
   "https://www.laprovence.com/article/sports/17881111649021/handball-nationale-2-pourquoi-marseille-ne-peut-pas-se-permettre-de-ceder-face-a-grenoble": {
    "url": "https://www.laprovence.com/article/sports/17881111649021/handball-nationale-2-pourquoi-marseille-ne-peut-pas-se-permettre-de-ceder-face-a-grenoble",
@@ -3146,7 +3139,7 @@
   "https://www.laprovence.com/article/sports/12714896024715/hockey-sur-glace-les-spartiates-face-aux-aigles-de-nice-un-derby-pour-bien-finir-lannee": {
    "url": "https://www.laprovence.com/article/sports/12714896024715/hockey-sur-glace-les-spartiates-face-aux-aigles-de-nice-un-derby-pour-bien-finir-lannee",
    "title": "Hockey sur glace : les Spartiates face aux Aigles de Nice, un derby pour bien finir l'année",
-   "desc": "",
+   "desc": "Battus lundi à Angers (6-3), les Spartiates reçoivent Nice pour rester dans le peloton de tête.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/29/face-a-nice-les-marseillais-pourront-compter-sur-un-pomge-au-complet-1798578506_436d3305043b6576d3305043b3b6d3v_.jpg",
    "rubric": "sports"
   },
@@ -3205,6 +3198,13 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/30/jopseh-menconi-dit-jose-figure-du-banditisme-corso-marseillais-1798637229_49482975f33b63d482975f33be0582v_.jpg",
    "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/societe/1472663502330214/venez-qui-que-vous-soyez-dans-les-bouches-du-rhone-la-police-nationale-recrute-des-reservistes": {
+   "url": "https://www.laprovence.com/article/societe/1472663502330214/venez-qui-que-vous-soyez-dans-les-bouches-du-rhone-la-police-nationale-recrute-des-reservistes",
+   "title": "\"Venez qui que vous soyez !\" : dans les Bouches-du-Rhône, la police nationale recrute des réservistes",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/30/georges-ancien-major-de-la-police-nationale-et-jean-luc-ancien-policier-municipal-ont-choisi-de-pour-1798640457_9b33c4df053b6af33c4df053bc343cv_.jpg",
+   "rubric": "societe"
   }
  }
 }
