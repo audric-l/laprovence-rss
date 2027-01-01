@@ -1492,8 +1492,8 @@
   },
   "https://www.laprovence.com/article/france-monde/1240547537632715/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan": {
    "url": "https://www.laprovence.com/article/france-monde/1240547537632715/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan",
-   "title": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde",
-   "desc": "La tempête Éric déferle en France vendredi accompagnée de vents violents, de neige et de fortes précipitations, notamment dans les Landes et la Gironde placées sous vigilance rouge pluie-inondation, 66 départements restant en vigilance orange",
+   "title": "Tempête Éric : Landes et Gironde en vigilance rouge, 400.000 foyers dans le noir",
+   "desc": "Routes coupées, trains annulés ou retardés, coupures de courant: la France commence l'année 2027 vendredi chahutée par la tempête Éric, avec 59 départements en vigilance, dont deux en rouge, les Landes et la Gironde, pour pluie-inondation",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/dd5025a2fa29ff0b7c9f92157fbd0beabbc6787d.jpg",
    "rubric": "france-monde"
   },
@@ -1569,8 +1569,8 @@
   },
   "https://www.laprovence.com/article/france-monde/1264960937208915/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus": {
    "url": "https://www.laprovence.com/article/france-monde/1264960937208915/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus",
-   "title": "Avalanche dans le Cachemire indien : le bilan passe à 31 morts et 26 disparus",
-   "desc": "Les secouristes indiens s'activaient vendredi à rechercher des survivants dans un village au Cachemire indien, cinq jours après une avalanche qui a fait au moins 31 morts et 26 disparus, selon les autorités",
+   "title": "Avalanches dans le Cachemire indien : au moins 43 morts et 26 disparus",
+   "desc": "Les secouristes indiens s'activaient vendredi à rechercher des survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 43 morts et 26 disparus selon les autorités",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg",
    "rubric": "france-monde"
   },
@@ -1608,7 +1608,6 @@
   "https://www.laprovence.com/article/faits-divers-justice/3860416665963914/vitrolles-recherche-pour-un-vol-a-main-armee-le-marseillais-transportait-des-stupefiants-et-conduisait-sans-permis": "2026-12-19T15:49:50+00:00",
   "https://www.laprovence.com/article/elections/29654920439529/presidentielle-2027-a-marseille-bruno-retailleau-invite-surprise-dune-famille-dorigine-algerienne-sur-lci": "2026-12-19T15:49:49+00:00",
   "https://www.laprovence.com/article/societe/68407877092751/manifestation-du-19-decembre-a-marseille-pagaille-dans-les-transports-le-tramway-fortement-perturbe": "2026-12-19T15:49:48+00:00",
-  "https://www.laprovence.com/article/om/3804451203270414/lassociation-olympique-de-marseille-om-soutient-le-club-suite-aux-sanctions-infligees-par-luefa": "2026-12-19T15:49:47+00:00",
   "https://www.laprovence.com/article/faits-divers-justice/73081222280246/manifestation-du-19-decembre-a-marseille-une-centaine-dinterpellations-6-vitrines-brisees-le-bilan-de-la-journee": "2026-12-19T19:38:48+00:00",
   "https://www.laprovence.com/article/sports/3972183463315714/football-regional-2-la-cayolle-remporte-un-derby-agite-contre-septemes-consolat": "2026-12-19T19:38:47+00:00",
   "https://www.laprovence.com/article/om/90802267949021/sanction-de-luefa-contre-lom-tremblement-de-terre-honte-scandale-les-supporters-marseillais-en-colere": "2026-12-19T19:38:46+00:00",
@@ -1803,7 +1802,8 @@
   "https://www.laprovence.com/article/region/20807532999301/endoume-lyon-de-la-politique-au-football-le-retour-aux-sources-de-mathias-petricoul-a-martigues": "2027-01-01T13:49:06+00:00",
   "https://www.laprovence.com/article/om/1212034680652515/om-milan-1993-un-coup-de-tete-et-une-defense-de-fer": "2027-01-01T13:49:05+00:00",
   "https://www.laprovence.com/article/om/2289714684918414/om-emerson-koum-des-arrivees-en-pret-a-quoi-pourrait-ressembler-le-mercato-hivernal-olympien": "2027-01-01T13:49:04+00:00",
-  "https://www.laprovence.com/article/om/82289271241816/le-plus-beau-match-de-lhistoire-om-milan-enfin-le-jour-de-gloire": "2027-01-01T13:49:03+00:00"
+  "https://www.laprovence.com/article/om/82289271241816/le-plus-beau-match-de-lhistoire-om-milan-enfin-le-jour-de-gloire": "2027-01-01T13:49:03+00:00",
+  "https://www.laprovence.com/article/economie/1032831279963714/marseille-neow-le-smartphone-qui-veut-reconcilier-les-adolescents-avec-le-controle-parental": "2027-01-01T16:55:35+00:00"
  },
  "marseille_items": {
   "https://www.laprovence.com/article/om/1704233245698714/incidents-om-levski-sofia-les-sanctions-que-lom-ne-digere-pas-et-va-contester-jusquau-bout": {
@@ -1833,13 +1833,6 @@
    "desc": "Ce samedi 19 décembre, la manifestation marseillaise paralyse une grande partie du réseau de tramway.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/depuis-la-place-de-rome-6e-le-tramway-bifurquera-en-2030-vers-le-boulevard-paul-peytral-le-cours-pie-1797687914_96414d40c2ba69a414d40c2ba5e414v_.jpg",
    "rubric": "societe"
-  },
-  "https://www.laprovence.com/article/om/3804451203270414/lassociation-olympique-de-marseille-om-soutient-le-club-suite-aux-sanctions-infligees-par-luefa": {
-   "url": "https://www.laprovence.com/article/om/3804451203270414/lassociation-olympique-de-marseille-om-soutient-le-club-suite-aux-sanctions-infligees-par-luefa",
-   "title": "L'Association Olympique de Marseille soutient le club après les sanctions infligées par l'UEFA",
-   "desc": "Dans un communiqué, l'association présidée par Eugène Caselli dénonce le contenu des mesures prises par l'instance européenne et se montre solidaire de l'OM qui a saisi le Tribunal Arbitral du Sport (TAS).",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/l-om-a-ete-lourdement-sanctionne-par-l-uefa-1797687461_7b0dd696862b66f0dd696862bf31ddv_.jpg",
-   "rubric": "om"
   },
   "https://www.laprovence.com/article/faits-divers-justice/73081222280246/manifestation-du-19-decembre-a-marseille-une-centaine-dinterpellations-6-vitrines-brisees-le-bilan-de-la-journee": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/73081222280246/manifestation-du-19-decembre-a-marseille-une-centaine-dinterpellations-6-vitrines-brisees-le-bilan-de-la-journee",
@@ -3139,7 +3132,7 @@
   "https://www.laprovence.com/article/tourisme/11258316809743/a-16-325-km-du-vieux-port-un-restaurant-marseillais-fait-vivre-l-esprit-provencal-a-tahiti": {
    "url": "https://www.laprovence.com/article/tourisme/11258316809743/a-16-325-km-du-vieux-port-un-restaurant-marseillais-fait-vivre-l-esprit-provencal-a-tahiti",
    "title": "À 16 325 km du Vieux-Port, un restaurant marseillais fait vivre l’esprit provençal à Tahiti",
-   "desc": "",
+   "desc": "À Papeete, le soleil se couche, mais Marseille ne s’éteint jamais. Installé à Tahiti depuis 2017, Bastien Frejabise a ouvert Le Gobie, un restaurant Méditerranéen où il fait vivre les saveurs et l’esprit de la Provence.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/31/bastien-frejabise-est-le-patron-du-restaurant-le-gobie-a-papeete-1798726996_231bb575692b6171bb575692b1b1bbv_.jpg",
    "rubric": "tourisme"
   },
@@ -3205,6 +3198,13 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/31/match-de-la-finale-de-coupe-d-europe-des-clubs-champions-om-milan-ac-a-munich-le-26-mai-1993-joie-de-1798734145_9a471edffb2b69e471edffb2b62571v_.jpg",
    "rubric": "om"
+  },
+  "https://www.laprovence.com/article/economie/1032831279963714/marseille-neow-le-smartphone-qui-veut-reconcilier-les-adolescents-avec-le-controle-parental": {
+   "url": "https://www.laprovence.com/article/economie/1032831279963714/marseille-neow-le-smartphone-qui-veut-reconcilier-les-adolescents-avec-le-controle-parental",
+   "title": "Marseille : Neow, le smartphone qui veut réconcilier les adolescents avec le contrôle parental",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/01/neow-1798819021_f36a9d1e3a2b6f76a9d1e3a2bdb6a9v_.jpg",
+   "rubric": "economie"
   }
  }
 }
