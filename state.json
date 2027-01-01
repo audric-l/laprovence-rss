@@ -2,8 +2,6 @@
  "france-monde": {
   "https://www.laprovence.com/article/france-monde/8931005334085314/neige-vent-et-pluies-torrentielles-le-ciel-se-dechaine-sur-les-americains-a-noel": "2026-12-25T12:10:57+00:00",
   "https://www.laprovence.com/article/france-monde/8928169543019514/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-dachat-en-berne": "2026-12-25T12:10:56+00:00",
-  "https://www.laprovence.com/article/societe/3200595264577214/leon-xiv-dans-sa-benediction-de-noel-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine": "2026-12-25T12:10:55+00:00",
-  "https://www.laprovence.com/article/france-monde/48075414985875/en-irak-des-deplaces-retrouvent-le-village-natal-de-saddam-hussein-apres-un-long-exil": "2026-12-25T12:10:54+00:00",
   "https://www.laprovence.com/article/france-monde/1041776606323614/niveau-record-du-fleuve-paraguay-a-asuncion-le-bilan-humain-lie-a-el-nino-salourdit": "2026-12-25T17:38:23+00:00",
   "https://www.laprovence.com/article/france-monde/8661798041962814/niveau-record-du-fleuve-paraguay-a-asuncion-le-bilan-humain-des-pluies-selourdit": "2026-12-25T17:38:22+00:00",
   "https://www.laprovence.com/article/france-monde/6872353768254214/le-roi-charles-iii-appelle-a-ne-pas-laisser-lia-eclipser-notre-humanite": "2026-12-25T17:38:21+00:00",
@@ -199,7 +197,9 @@
   "https://www.laprovence.com/article/tourisme/11258316809743/a-16-325-km-du-vieux-port-un-restaurant-marseillais-fait-vivre-l-esprit-provencal-a-tahiti": "2026-12-31T20:41:03+00:00",
   "https://www.laprovence.com/article/france-monde/92727312486028/au-yemen-les-habitants-de-taez-contraints-de-survivre-a-lombre-des-snipers": "2026-12-31T20:41:02+00:00",
   "https://www.laprovence.com/article/france-monde/209141858766614/cuba-le-dissident-manuel-cuesta-arrete-a-la-suite-des-frappes-americaines-a-ete-libere-plate-forme-dopposition": "2026-12-31T20:41:01+00:00",
-  "https://www.laprovence.com/article/france-monde/69676077371292/la-turquie-demande-aux-etats-unis-de-lever-les-sanctions-apres-labandon-des-systemes-de-defense-russes": "2026-12-31T20:41:00+00:00"
+  "https://www.laprovence.com/article/france-monde/69676077371292/la-turquie-demande-aux-etats-unis-de-lever-les-sanctions-apres-labandon-des-systemes-de-defense-russes": "2026-12-31T20:41:00+00:00",
+  "https://www.laprovence.com/article/france-monde/1240547537632715/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan": "2027-01-01T00:56:19+00:00",
+  "https://www.laprovence.com/article/france-monde/1233649855301/sites-suspendus-donnees-volees-les-services-publics-sous-une-vague-de-cyberattaques": "2027-01-01T00:56:18+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/8931005334085314/neige-vent-et-pluies-torrentielles-le-ciel-se-dechaine-sur-les-americains-a-noel": {
@@ -214,20 +214,6 @@
    "title": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
    "desc": "Une boîte de Lego dans son emballage, des parfums de grandes marques sous blister, des cartes à collectionner : sur les plateformes de revente en ligne, les annonces de cadeaux de Noël ont commencé à fleurir, une pratique qui se banalise par temps de pouvoir d'achat morose",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/a8a6da963d0317710a40fa6f354d33a4e548cabc.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/societe/3200595264577214/leon-xiv-dans-sa-benediction-de-noel-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine": {
-   "url": "https://www.laprovence.com/article/societe/3200595264577214/leon-xiv-dans-sa-benediction-de-noel-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine",
-   "title": "Léon XIV : dans sa bénédiction de Noël, le pape prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-   "desc": "Depuis la place Saint-Pierre à Rome, le pape Léon XIV a adressé un message de paix universel lors de sa bénédiction de Noël, touchant des millions de fidèles et au-delà.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/25/pope-leo-xiv-speaks-as-he-meets-with-the-world-of-culture-at-the-leon-xiv-campus-of-the-national-uni-1798197898_ded8eeb894ea6a2e8eeb894eac6e8ev_.jpg",
-   "rubric": "societe"
-  },
-  "https://www.laprovence.com/article/france-monde/48075414985875/en-irak-des-deplaces-retrouvent-le-village-natal-de-saddam-hussein-apres-un-long-exil": {
-   "url": "https://www.laprovence.com/article/france-monde/48075414985875/en-irak-des-deplaces-retrouvent-le-village-natal-de-saddam-hussein-apres-un-long-exil",
-   "title": "En Irak, des déplacés retrouvent le village natal de Saddam Hussein après un long exil",
-   "desc": "Des Irakiens viennent découvrir ce qu'il reste de leurs maisons à Al-Awja, le village natal de l'ancien président Saddam Hussein, devenu une véritable ville fantôme: douze ans après en avoir été chassés par les jihadistes, ils espèrent s'y réinstaller",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/bde74e4584683734225925738006f1c0ac1a9dd3.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1041776606323614/niveau-record-du-fleuve-paraguay-a-asuncion-le-bilan-humain-lie-a-el-nino-salourdit": {
@@ -1450,8 +1436,8 @@
   },
   "https://www.laprovence.com/article/france-monde/1371247760557715/lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees": {
    "url": "https://www.laprovence.com/article/france-monde/1371247760557715/lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees",
-   "title": "Lecornu réveillonne en Guyane avec les forces armées",
-   "desc": "Aux confins de la Guyane, Sébastien Lecornu a rencontré jeudi des militaires chargés de la lutte contre l'orpaillage illégal, première étape d'une visite éclair dans ce département enclavé et confronté à une forte insécurité, où il passera le réveillon du Nouvel An",
+   "title": "Lecornu réveillonne en Guyane avant de préparer les premiers mois de 2027",
+   "desc": "Aux confins de la Guyane, Sébastien Lecornu a rencontré jeudi des militaires chargés de la lutte contre l'orpaillage illégal, première étape d'une visite éclair dans ce département confronté à une forte insécurité, où il passe le réveillon du Nouvel An avant d'affronter des derniers mois cruciaux menant à la présidentielle",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/e59db17eddffa59d9fbc23163785c2220950c439.jpg",
    "rubric": "france-monde"
   },
@@ -1528,14 +1514,14 @@
   "https://www.laprovence.com/article/france-monde/1423981056025515/panique-a-strasbourg-apres-un-cri-allah-akbar-dans-la-cathedrale": {
    "url": "https://www.laprovence.com/article/france-monde/1423981056025515/panique-a-strasbourg-apres-un-cri-allah-akbar-dans-la-cathedrale",
    "title": "Panique à Strasbourg après un cri \"Allah akbar\" dans la cathédrale",
-   "desc": "",
+   "desc": "Deux hommes ont été interpellés jeudi à Strasbourg après avoir crié \"Allah akbar\" dans des lieux de cultes catholiques, dont la cathédrale très fréquentée par les touristes, provoquant un mouvement de foule vers les sorties, sans faire de blessés, et sans qu'il ne s'agisse \"d'un acte de terrorisme\", selon le ministre de l'Intérieur",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/22919e86c93ee87f0be49e1a2a081d2903cbf794.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/79083357641055/apres-lattaque-americaine-quelle-reelle-capacite-militaire-de-cuba": {
    "url": "https://www.laprovence.com/article/france-monde/79083357641055/apres-lattaque-americaine-quelle-reelle-capacite-militaire-de-cuba",
    "title": "Après l'attaque américaine, quelle réelle capacité militaire de Cuba ?",
-   "desc": "",
+   "desc": "Cuba, cible lundi de frappes américaines, dispose d'une force militaire réduite, vieillissante et sans commune mesure avec les Etats-Unis, mais l'île communiste miserait sur une résistance populaire, pensée par Fidel Castro (1959-2006) face à une éventuelle invasion. Cependant, demeure un doute majeur sur la mobilisation d'une population désabusée",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/7a4180d00c4c691fd5e3f507d9e144c4a913e088.jpg",
    "rubric": "france-monde"
   },
@@ -1600,6 +1586,20 @@
    "title": "La Turquie demande aux États-Unis de lever les sanctions après l'abandon des systèmes de défense russes",
    "desc": "La Turquie a demandé aux États-Unis de prendre les mesures nécessaires pour résoudre le différend de longue date concernant l'acquisition d'armements américains, notamment des avions de chasse F-35, après avoir abandonné le système de défense antimissile S-400 de fabrication russe",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/2cce5d393810b36d2d0a579c9b65c5351884b3c4.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1240547537632715/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan": {
+   "url": "https://www.laprovence.com/article/france-monde/1240547537632715/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan",
+   "title": "Tempête Éric : appel à la vigilance pour le jour de l'An",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/f5d58de325301e030e6ebb6445a55ffc6e817119.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1233649855301/sites-suspendus-donnees-volees-les-services-publics-sous-une-vague-de-cyberattaques": {
+   "url": "https://www.laprovence.com/article/france-monde/1233649855301/sites-suspendus-donnees-volees-les-services-publics-sous-une-vague-de-cyberattaques",
+   "title": "Sites suspendus, données volées : les services publics sous une vague de cyberattaques",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/0b278f12960c88b9b5ec46a2f3f9ddaac7e6650e.jpg",
    "rubric": "france-monde"
   }
  },
