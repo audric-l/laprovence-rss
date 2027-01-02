@@ -2,10 +2,6 @@
  "france-monde": {
   "https://www.laprovence.com/article/france-monde/35349946528080/adolescente-disparue-le-canal-progressivement-vide": "2026-12-27T11:46:24+00:00",
   "https://www.laprovence.com/article/france-monde/34130099586796/cest-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien": "2026-12-27T11:46:23+00:00",
-  "https://www.laprovence.com/article/france-monde/1063041357856815/la-maison-du-general-de-gaulle-a-colombey-classee-monument-historique": "2026-12-27T11:46:22+00:00",
-  "https://www.laprovence.com/article/france-monde/1016835211839915/teddy-riner-en-guadeloupe-defend-sa-candidature-lors-de-son-premier-meeting": "2026-12-27T11:46:21+00:00",
-  "https://www.laprovence.com/article/france-monde/4894229012076714/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes": "2026-12-27T11:46:20+00:00",
-  "https://www.laprovence.com/article/france-monde/1059718661513815/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions": "2026-12-27T11:46:19+00:00",
   "https://www.laprovence.com/article/france-monde/8657894881291114/vaste-operation-de-vidange-dun-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle": "2026-12-27T17:20:40+00:00",
   "https://www.laprovence.com/article/france-monde/5501763792292/ouverture-dune-enquete-apres-la-mort-a-la-chasse-dun-jeune-homme-de-17-ans": "2026-12-27T17:20:39+00:00",
   "https://www.laprovence.com/article/france-monde/8656172741357614/panne-sur-liss-sortie-spatiale-de-deux-astronautes-pour-une-reparation": "2026-12-27T17:20:38+00:00",
@@ -199,7 +195,11 @@
   "https://www.laprovence.com/article/france-monde/1818734850263714/tempete-eric-un-automobiliste-recherche-dans-le-lot-et-garonne-enquete-pour-disparition-inquietante": "2027-01-02T15:51:16+00:00",
   "https://www.laprovence.com/article/france-monde/1776476247167214/irak-42-morts-dans-des-frappes-la-coalition-majoritaire-au-parlement-accuse-les-etats-unis-et-israel": "2027-01-02T15:51:15+00:00",
   "https://www.laprovence.com/article/france-monde/1821673648244414/avalanches-au-cachemire-c-etait-comme-la-fin-du-monde-raconte-un-rescape": "2027-01-02T15:51:14+00:00",
-  "https://www.laprovence.com/article/france-monde/1772864311431714/guerre-au-moyen-orient-macron-appelle-les-etats-unis-et-israel-a-cesser-au-plus-vite-les-frappes": "2027-01-02T15:51:13+00:00"
+  "https://www.laprovence.com/article/france-monde/1772864311431714/guerre-au-moyen-orient-macron-appelle-les-etats-unis-et-israel-a-cesser-au-plus-vite-les-frappes": "2027-01-02T15:51:13+00:00",
+  "https://www.laprovence.com/article/france-monde/18019801752259/ski-avec-orecchioni-et-anguenot-les-bleus-soffrent-un-double-geant-a-kranjska-gora": "2027-01-02T17:25:32+00:00",
+  "https://www.laprovence.com/article/france-monde/1384720345316715/guerre-au-moyen-orient-on-entend-les-explosions-tres-proches-a-tel-aviv-ciblee-par-des-missiles-iraniens": "2027-01-02T17:25:31+00:00",
+  "https://www.laprovence.com/article/france-monde/194186027472714/frappes-en-iran-emmanuel-macron-envoie-une-fregate-de-defense-aerienne-pour-la-protection-de-chypre-et-de-l-europe": "2027-01-02T17:25:30+00:00",
+  "https://www.laprovence.com/article/france-monde/12590360425930/guerre-au-moyen-orient-l-iran-annonce-161-morts-dans-les-frappes-israelo-americaines": "2027-01-02T17:25:29+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/35349946528080/adolescente-disparue-le-canal-progressivement-vide": {
@@ -214,34 +214,6 @@
    "title": "\"En colère et tristes\" : le BHV, emblématique grand magasin parisien, a fermé ses portes",
    "desc": "Le Bazar de l'Hôtel de Ville (BHV), emblématique grand magasin parisien du quartier du Marais, a fermé définitivement ses portes dimanche, deux heures plus tôt que prévu, dans une atmosphère de désolation, les employés exprimant leur colère et leur écœurement, les clients leur tristesse",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8266e3773578aee0b4e7a1caf14164f825a5683d.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1063041357856815/la-maison-du-general-de-gaulle-a-colombey-classee-monument-historique": {
-   "url": "https://www.laprovence.com/article/france-monde/1063041357856815/la-maison-du-general-de-gaulle-a-colombey-classee-monument-historique",
-   "title": "La maison de De Gaulle à Colombey classée monument historique avec l'accord des héritiers",
-   "desc": "Le domaine de la Boisserie, l'ancienne demeure du général de Gaulle à Colombey-les-Deux-Églises en Haute-Marne, a été classé monument historique avec l'accord de sa famille et doit rester dans son giron",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/45c9d555350999db47b2fade5824e5a89cc9db57.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1016835211839915/teddy-riner-en-guadeloupe-defend-sa-candidature-lors-de-son-premier-meeting": {
-   "url": "https://www.laprovence.com/article/france-monde/1016835211839915/teddy-riner-en-guadeloupe-defend-sa-candidature-lors-de-son-premier-meeting",
-   "title": "Teddy Riner, en Guadeloupe, défend sa candidature lors de son premier meeting",
-   "desc": "Tambours d'un groupe carnavalesque et bain de foule : accueilli en enfant du pays samedi en Guadeloupe pour son premier meeting, Teddy Riner a répliqué aux critiques sur ses débuts de campagne difficiles, plaidant pour \"une France qui n'oublie aucun de ses territoires\"",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/a11b0d0ac4311e67f1230904a5e36801841d2959.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/4894229012076714/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes": {
-   "url": "https://www.laprovence.com/article/france-monde/4894229012076714/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes",
-   "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant",
-   "desc": "Le Hezbollah a averti dimanche que la mort de son chef militaire, tué par une frappe israélienne, aurait de graves répercussions au Liban et dans la région, et juré de poursuivre son bras de fer avec le gouvernement, qui cherche à le désarmer",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/6769cb57d9db85e55d1c4224ef5547c6d1724319.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/1059718661513815/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions": {
-   "url": "https://www.laprovence.com/article/france-monde/1059718661513815/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions",
-   "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
-   "desc": "La Serbie a élu dès le premier tour comme nouveau président le candidat de la Liste étudiante, déjà majoritaire au Parlement, à l'issue d'un scrutin qui a peu mobilisé après la dramatique explosion d'une usine d'armement il y a quinze jours",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/265629b6d59ce8e0f6c190657b40f8e3f6a345cb.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/8657894881291114/vaste-operation-de-vidange-dun-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle": {
@@ -1451,7 +1423,7 @@
   "https://www.laprovence.com/article/france-monde/1716312902993414/ils-ont-decapite-mon-grand-pere-au-mozambique-le-recit-des-rescapes-dun-nouveau-massacre-jihadiste": {
    "url": "https://www.laprovence.com/article/france-monde/1716312902993414/ils-ont-decapite-mon-grand-pere-au-mozambique-le-recit-des-rescapes-dun-nouveau-massacre-jihadiste",
    "title": "\"Ils ont décapité mon grand-père\": au Mozambique, le récit des rescapés d'un nouveau massacre jihadiste",
-   "desc": "Des assaillants tirant avec leurs armes et criant \"Allah akbar\" (\"Dieu est le plus grand\" en arabe) ont confronté son mari alors qu’il se préparait à planter des arachides, a raconté à l’AFP une agricultrice mozambicaine de 60 ans",
+   "desc": "Des assaillants tirant avec leurs armes et criant \"Allah akbar\" (\"Dieu est le plus grand\" en arabe) ont abordé son mari alors qu'il se préparait à planter des arachides, a raconté à l'AFP une agricultrice mozambicaine de 60 ans",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ea251ec2f25f7d0c58353ed924258f1b95b95f93.jpg",
    "rubric": "france-monde"
   },
@@ -1471,15 +1443,15 @@
   },
   "https://www.laprovence.com/article/france-monde/1575976349462315/tempete-eric-fin-de-vigilance-rouge-transports-et-electricite-encore-perturbes": {
    "url": "https://www.laprovence.com/article/france-monde/1575976349462315/tempete-eric-fin-de-vigilance-rouge-transports-et-electricite-encore-perturbes",
-   "title": "Tempête Éric : \"raz-de-marée\" à l'intérieur des terres, voyageurs bloqués et coupures d'électricité",
-   "desc": "La tempête Éric, qui a traversé la France vendredi, a fait déborder des rivières dans le Sud-Ouest, provoquant même un \"véritable raz-de-marée\" dans une commune girondine, et continue à perturber l'approvisionnement électrique et les transports, notamment au retour des Alpes",
+   "title": "Tempête Éric : \"raz-de-marée\" dans les terres, maternité inondée et un homme mort noyé",
+   "desc": "Un \"raz-de-marée\" dans les terres girondines et une maternité inondée à Bordeaux : la tempête Éric, qui perturbe encore les transports et l'approvisionnement électrique, a particulièrement frappé le Sud-Ouest où un homme a été retrouvé mort noyé samedi dans le Lot-et-Garonne",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8ccb5f0301d762bfbb3b1692a38d6ef40286fc5c.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1358044362400515/guerre-au-moyen-orient-les-derniers-developpements": {
    "url": "https://www.laprovence.com/article/france-monde/1358044362400515/guerre-au-moyen-orient-les-derniers-developpements",
    "title": "Guerre au Moyen-Orient : les derniers développements",
-   "desc": "Après des mois d'accalmie, les États-Unis et Israël ont lancé samedi une série de bombardements contre l'Iran qui a aussitôt riposté sur les pays de la région, près d'un an après le début de la guerre au Moyen-Orient aux répercussions économiques mondiales",
+   "desc": "Après des mois d'accalmie, les États-Unis et Israël ont lancé samedi une série de bombardements contre l'Iran qui a riposté sur les pays de la région, près d'un an après le début de la guerre au Moyen-Orient aux répercussions économiques mondiales",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d484c75324181633c04c1996c3b7c9ed3ac05db3.jpg",
    "rubric": "france-monde"
   },
@@ -1577,29 +1549,57 @@
   "https://www.laprovence.com/article/france-monde/1818734850263714/tempete-eric-un-automobiliste-recherche-dans-le-lot-et-garonne-enquete-pour-disparition-inquietante": {
    "url": "https://www.laprovence.com/article/france-monde/1818734850263714/tempete-eric-un-automobiliste-recherche-dans-le-lot-et-garonne-enquete-pour-disparition-inquietante",
    "title": "Tempête Éric : un automobiliste recherché dans le Lot-et-Garonne, enquête pour disparition inquiétante",
-   "desc": "",
+   "desc": "La préfecture du Lot-et-Garonne a annoncé l’ouverture d’une enquête pour disparition inquiétante, confiée au procureur de la République de Gironde, après la découverte d’un véhicule abandonné. Initialement menées par des équipes nautiques et un hélicoptère, les recherches sont désormais coordonnées par la gendarmerie, soulignant la gravité de la situation.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/this-photo-shows-the-waves-crashing-against-the-harbour-s-dike-in-granville-northwestern-france-duri-1798897612_330fe16be73b6270fe16be73bfa0fev_.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1776476247167214/irak-42-morts-dans-des-frappes-la-coalition-majoritaire-au-parlement-accuse-les-etats-unis-et-israel": {
    "url": "https://www.laprovence.com/article/france-monde/1776476247167214/irak-42-morts-dans-des-frappes-la-coalition-majoritaire-au-parlement-accuse-les-etats-unis-et-israel",
    "title": "Irak : 42 morts dans des frappes, la coalition majoritaire au Parlement accuse les États-Unis et Israël",
-   "desc": "",
+   "desc": "La coalition parlementaire majoritaire en Irak a accusé samedi les États-Unis et Israël d'être responsables des frappes menées à travers le pays depuis l'aube et qui ont fait 42 morts, selon un bilan officiel",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/cc3d69d13a0ac8db86df2b359edfebfed157cea7.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1821673648244414/avalanches-au-cachemire-c-etait-comme-la-fin-du-monde-raconte-un-rescape": {
    "url": "https://www.laprovence.com/article/france-monde/1821673648244414/avalanches-au-cachemire-c-etait-comme-la-fin-du-monde-raconte-un-rescape",
    "title": "Avalanches au Cachemire: \"C’était comme la fin du monde\", raconte un rescapé",
-   "desc": "",
+   "desc": "\"C’était comme la fin du monde. Il ne restait que des ruines\", a raconté à l’AFP Ghulam Rasool, rescapé des avalanches meurtrières qui ont frappé plusieurs villages isolés de l’Himalaya, au Cachemire indien",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/b5ffb2c3ffeb7596e5b30ac606bebf052aaae9ed.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1772864311431714/guerre-au-moyen-orient-macron-appelle-les-etats-unis-et-israel-a-cesser-au-plus-vite-les-frappes": {
    "url": "https://www.laprovence.com/article/france-monde/1772864311431714/guerre-au-moyen-orient-macron-appelle-les-etats-unis-et-israel-a-cesser-au-plus-vite-les-frappes",
    "title": "Guerre au Moyen-Orient : Macron appelle les États-Unis et Israël à \"cesser au plus vite\" les frappes",
-   "desc": "",
+   "desc": "Les frappes au Moyen-Orient, menées par les États-Unis et Israël contre l’Iran, suscitent l’inquiétude d’Emmanuel Macron. Le président français appelle à leur cessation rapide, craignant une extension du conflit qui pèserait lourdement sur la sécurité et l’économie mondiales, affectant directement la stabilité internationale.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/france-s-president-emmanuel-macron-speaks-to-members-of-the-media-on-the-day-of-the-9th-annual-one-p-1798893024_0f5f252f88da6f26f252f88dad66f2v_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/18019801752259/ski-avec-orecchioni-et-anguenot-les-bleus-soffrent-un-double-geant-a-kranjska-gora": {
+   "url": "https://www.laprovence.com/article/france-monde/18019801752259/ski-avec-orecchioni-et-anguenot-les-bleus-soffrent-un-double-geant-a-kranjska-gora",
+   "title": "Ski : avec Orecchioni et Anguenot, les Bleus s'offrent un doublé géant à Kranjska Gora",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/330e39699f4c1439bcc6ca27a9c23b0c814641bd.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1384720345316715/guerre-au-moyen-orient-on-entend-les-explosions-tres-proches-a-tel-aviv-ciblee-par-des-missiles-iraniens": {
+   "url": "https://www.laprovence.com/article/france-monde/1384720345316715/guerre-au-moyen-orient-on-entend-les-explosions-tres-proches-a-tel-aviv-ciblee-par-des-missiles-iraniens",
+   "title": "Guerre au Moyen-Orient : \"On entend les explosions très proches\" à Tel-Aviv, ciblée par des missiles iraniens",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/des-missiles-iraniens-interceptes-dans-le-ciel-de-tel-aviv-1798908355_2bb77fe1293b61fb77fe1293bf2c77v_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/194186027472714/frappes-en-iran-emmanuel-macron-envoie-une-fregate-de-defense-aerienne-pour-la-protection-de-chypre-et-de-l-europe": {
+   "url": "https://www.laprovence.com/article/france-monde/194186027472714/frappes-en-iran-emmanuel-macron-envoie-une-fregate-de-defense-aerienne-pour-la-protection-de-chypre-et-de-l-europe",
+   "title": "Frappes en Iran : Emmanuel Macron envoie une \"frégate de défense aérienne\" pour \"la protection de Chypre et de l’Europe\"",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/emmanuel-macron-rend-visite-aux-troupes-francaises-deployees-sur-la-base-de-deir-kifa-au-liban-1798905820_6a832993792b66e832993792b32932v_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/12590360425930/guerre-au-moyen-orient-l-iran-annonce-161-morts-dans-les-frappes-israelo-americaines": {
+   "url": "https://www.laprovence.com/article/france-monde/12590360425930/guerre-au-moyen-orient-l-iran-annonce-161-morts-dans-les-frappes-israelo-americaines",
+   "title": "Guerre au Moyen-Orient : l’Iran annonce 161 morts dans les frappes israélo-américaines",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/mourners-grieve-over-the-body-of-a-person-who-was-killed-earlier-in-the-day-in-strikes-that-a-coalit-1798905129_aca58dfb193b6c0b58dfb193ba4b58v_.jpg",
    "rubric": "france-monde"
   }
  },
@@ -3194,9 +3194,9 @@
   },
   "https://www.laprovence.com/article/om/1808604906822314/direct-laprovence-direct-brest-om-les-olympiens-lancent-leur-annee-dans-le-finistere-suivez-lavant-match": {
    "url": "https://www.laprovence.com/article/om/1808604906822314/direct-laprovence-direct-brest-om-les-olympiens-lancent-leur-annee-dans-le-finistere-suivez-lavant-match",
-   "title": "DIRECT. Brest-OM : Emerson de retour comme titulaire... découvrez le onze olympien",
+   "title": "DIRECT. Brest-OM (0-0) : le rythme s'accélère à l'heure de jeu… suivez le match",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/emerson-palmieri-fait-son-grand-retour-dans-le-groupe-olympien-1798902784_17124773972b61b124773972bee124v_.jpg",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/les-olympiens-veulent-attaquer-2027-sur-la-lancee-de-leur-excellente-fin-d-annee-2026-1798905610_3866c0cab73b6ac66c0cab73bd076cv_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/faits-divers-justice/3860806244516714/fusillade-et-coups-de-couteau-a-marseille-4-blesses-devant-la-discotheque-le-bazar-le-jour-de-l-an": {
