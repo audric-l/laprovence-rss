@@ -6,7 +6,6 @@
   "https://www.laprovence.com/article/france-monde/18832444311575/violences-au-bangladesh-avant-lhypothetique-retour-de-hasina": "2026-12-26T11:39:26+00:00",
   "https://www.laprovence.com/article/france-monde/9093475217097914/trois-morts-au-soudan-larmee-accuse-les-paramilitaires-davoir-attaque-depuis-lethiopie": "2026-12-26T11:39:25+00:00",
   "https://www.laprovence.com/article/france-monde/1451439440590214/coree-du-nord-kim-et-sa-fille-inaugurent-une-nouvelle-station-de-ski": "2026-12-26T11:39:24+00:00",
-  "https://www.laprovence.com/article/france-monde/7303432453348414/equateur-perou-et-paraguay-frappes-par-des-intemperies-meurtrieres-liees-a-el-nino": "2026-12-26T11:39:23+00:00",
   "https://www.laprovence.com/article/france-monde/9960541698960514/riyad-cible-par-une-nouvelle-attaque-houthie-deux-morts-et-24-blesses": "2026-12-26T16:49:44+00:00",
   "https://www.laprovence.com/article/france-monde/77626848347814/gaza-des-tirs-israeliens-font-quatre-morts-selon-les-secours": "2026-12-26T16:49:43+00:00",
   "https://www.laprovence.com/article/france-monde/12717276807189/au-liban-le-hezbollah-bloque-laeroport-de-beyrouth-apres-une-treve-a-noel": "2026-12-26T16:49:42+00:00",
@@ -199,7 +198,8 @@
   "https://www.laprovence.com/article/france-monde/1343827513928314/terrible-avalanche-dans-le-cachemire-indien-le-bilan-passe-a-30-morts-et-26-disparus": "2027-01-01T13:48:58+00:00",
   "https://www.laprovence.com/article/france-monde/1258451730655915/pekin-prevoit-une-riposte-apres-linterdiction-de-la-vente-de-voitures-chinoises-aux-etats-unis": "2027-01-01T13:48:57+00:00",
   "https://www.laprovence.com/article/france-monde/2718783030427414/derniers-developpements-le-monde-accueille-2027-cuba-en-alerte-marees-humaines-a-rio-et-paris": "2027-01-01T13:48:56+00:00",
-  "https://www.laprovence.com/article/france-monde/1469550144675615/cuba-tourne-la-page-de-2026-avec-la-crainte-de-nouvelles-frappes-des-etats-unis": "2027-01-01T13:48:55+00:00"
+  "https://www.laprovence.com/article/france-monde/1469550144675615/cuba-tourne-la-page-de-2026-avec-la-crainte-de-nouvelles-frappes-des-etats-unis": "2027-01-01T13:48:55+00:00",
+  "https://www.laprovence.com/article/france-monde/1333067426942314/les-etats-unis-et-israel-frappent-a-nouveau-liran": "2027-01-02T00:56:09+00:00"
  },
  "france-monde_items": {
   "https://www.laprovence.com/article/france-monde/1703150619634614/le-rappeur-maes-suspecte-davoir-commandite-des-assassinats-interpelle-au-maroc": {
@@ -242,13 +242,6 @@
    "title": "Corée du Nord : Kim et sa fille inaugurent une nouvelle station de ski",
    "desc": "Le dirigeant nord-coréen Kim Jong Un a inauguré une nouvelle station de ski près de la frontière chinoise, et sa fille adolescente en a profité pour dévaler une des pistes devant les caméras, ont rapporté samedi les médias d'État",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/9b948a48dc037c60ce6eb6a29a52e2616e9c7e88.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/7303432453348414/equateur-perou-et-paraguay-frappes-par-des-intemperies-meurtrieres-liees-a-el-nino": {
-   "url": "https://www.laprovence.com/article/france-monde/7303432453348414/equateur-perou-et-paraguay-frappes-par-des-intemperies-meurtrieres-liees-a-el-nino",
-   "title": "El Niño : le Paraguay évacue des habitants cernés par l'eau, 17 morts en Équateur",
-   "desc": "Le Paraguay a entamé l'évacuation samedi de toute une petite ville, conséquence des intempéries liées à El Niño en Amérique latine qui ont fait au moins 17 morts dans un éboulement en Equateur et 13 en Bolivie, victimes de la chaleur extrême",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/341620294ff5ce8ca22aeb21115e6a3008544eb2.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/9960541698960514/riyad-cible-par-une-nouvelle-attaque-houthie-deux-morts-et-24-blesses": {
@@ -1563,7 +1556,7 @@
   "https://www.laprovence.com/article/france-monde/81897174409971/un-an-apres-la-chute-de-maduro-les-venezueliens-veulent-des-elections-et-joindre-les-deux-bouts": {
    "url": "https://www.laprovence.com/article/france-monde/81897174409971/un-an-apres-la-chute-de-maduro-les-venezueliens-veulent-des-elections-et-joindre-les-deux-bouts",
    "title": "Un an après la chute de Maduro, les Vénézuéliens veulent des élections... et joindre les deux bouts",
-   "desc": "",
+   "desc": "Loin des plateformes pétrolières et des hôtels de luxe où séjournent les hommes d'affaires désireux d'investir dans le pays aux plus grandes réserves d'or noir de la planète, les Vénézuéliens attendent toujours, un an après la capture de Nicolas Maduro, la date de l'élection présidentielle et une meilleure situation économique",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/0836b58b5d51d4c2fa84284950e3b58ff5c1334e.jpg",
    "rubric": "france-monde"
   },
@@ -1597,9 +1590,16 @@
   },
   "https://www.laprovence.com/article/france-monde/1469550144675615/cuba-tourne-la-page-de-2026-avec-la-crainte-de-nouvelles-frappes-des-etats-unis": {
    "url": "https://www.laprovence.com/article/france-monde/1469550144675615/cuba-tourne-la-page-de-2026-avec-la-crainte-de-nouvelles-frappes-des-etats-unis",
-   "title": "Cuba reconnaît la fabrication de drones sur le site bombardé mais seulement à but défensif",
-   "desc": "Cuba a admis la fabrication de drones défensifs en ouvrant vendredi à la presse les portes du site militaire bombardé lundi par les États-Unis, sur fond d'appel à \"l'unité\" à l'occasion de l'anniversaire de la révolution cubaine",
+   "title": "Cuba admet la fabrication de drones défensifs sur le site bombardé",
+   "desc": "Cuba a admis la fabrication de drones défensifs en ouvrant vendredi à la presse le site militaire bombardé lundi par les États-Unis, sur fond d'appel à \"l'unité\" pour l'anniversaire de la révolution cubaine",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/efe841f62d1ac5d29db354461a12dd1a5d99b04a.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1333067426942314/les-etats-unis-et-israel-frappent-a-nouveau-liran": {
+   "url": "https://www.laprovence.com/article/france-monde/1333067426942314/les-etats-unis-et-israel-frappent-a-nouveau-liran",
+   "title": "Les États-Unis et Israël frappent à nouveau l'Iran",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/ef93eba331486e96d8a1fe792b9b62bd73b39803.jpg",
    "rubric": "france-monde"
   }
  },
