@@ -1,7 +1,5 @@
 {
  "france-monde": {
-  "https://www.laprovence.com/article/france-monde/35349946528080/adolescente-disparue-le-canal-progressivement-vide": "2026-12-27T11:46:24+00:00",
-  "https://www.laprovence.com/article/france-monde/34130099586796/cest-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien": "2026-12-27T11:46:23+00:00",
   "https://www.laprovence.com/article/france-monde/8657894881291114/vaste-operation-de-vidange-dun-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle": "2026-12-27T17:20:40+00:00",
   "https://www.laprovence.com/article/france-monde/5501763792292/ouverture-dune-enquete-apres-la-mort-a-la-chasse-dun-jeune-homme-de-17-ans": "2026-12-27T17:20:39+00:00",
   "https://www.laprovence.com/article/france-monde/8656172741357614/panne-sur-liss-sortie-spatiale-de-deux-astronautes-pour-une-reparation": "2026-12-27T17:20:38+00:00",
@@ -10,8 +8,6 @@
   "https://www.laprovence.com/article/france-monde/5068068770852214/bousculade-lors-dun-concert-de-tiakola-au-cameroun-le-bilan-salourdit-a-21-morts-et-31-blesses": "2026-12-27T17:20:35+00:00",
   "https://www.laprovence.com/article/france-monde/8586538667485614/melenchon-denonce-la-preparation-dune-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis": "2026-12-27T17:20:34+00:00",
   "https://www.laprovence.com/article/france-monde/4998369113201214/les-grandes-dates-du-bhv-des-debuts-a-la-fermeture-definitive": "2026-12-27T17:20:33+00:00",
-  "https://www.laprovence.com/article/france-monde/8489809973399814/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes": "2026-12-27T17:20:32+00:00",
-  "https://www.laprovence.com/article/france-monde/8468345846952214/hasina-sera-immediatement-arretee-si-elle-rentre-au-bangladesh-avertit-le-procureur": "2026-12-27T17:20:31+00:00",
   "https://www.laprovence.com/article/france-monde/5182398657924314/soudan-des-milliers-de-personnes-fuient-les-combats-addis-abeba-a-nouveau-accuse-dingerence": "2026-12-27T20:29:15+00:00",
   "https://www.laprovence.com/article/france-monde/29087027562978/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme": "2026-12-27T20:29:14+00:00",
   "https://www.laprovence.com/article/france-monde/9394825171166414/ni-moi-ni-le-congres-navons-ete-consultes-la-colere-du-chef-democrate-apres-lattaque-americaine-sur-cuba": "2026-12-28T14:13:35+00:00",
@@ -199,23 +195,13 @@
   "https://www.laprovence.com/article/france-monde/18019801752259/ski-avec-orecchioni-et-anguenot-les-bleus-soffrent-un-double-geant-a-kranjska-gora": "2027-01-02T17:25:32+00:00",
   "https://www.laprovence.com/article/france-monde/1384720345316715/guerre-au-moyen-orient-on-entend-les-explosions-tres-proches-a-tel-aviv-ciblee-par-des-missiles-iraniens": "2027-01-02T17:25:31+00:00",
   "https://www.laprovence.com/article/france-monde/194186027472714/frappes-en-iran-emmanuel-macron-envoie-une-fregate-de-defense-aerienne-pour-la-protection-de-chypre-et-de-l-europe": "2027-01-02T17:25:30+00:00",
-  "https://www.laprovence.com/article/france-monde/12590360425930/guerre-au-moyen-orient-l-iran-annonce-161-morts-dans-les-frappes-israelo-americaines": "2027-01-02T17:25:29+00:00"
+  "https://www.laprovence.com/article/france-monde/12590360425930/guerre-au-moyen-orient-l-iran-annonce-161-morts-dans-les-frappes-israelo-americaines": "2027-01-02T17:25:29+00:00",
+  "https://www.laprovence.com/article/france-monde/1975563134090914/guerre-au-moyen-orient-le-bilan-monte-a-216-morts-en-iran-selon-le-ministere-iranien-de-la-sante": "2027-01-02T19:07:17+00:00",
+  "https://www.laprovence.com/article/france-monde/23574240970996/a-mar-a-lago-trump-defend-les-frappes-en-iran-puis-seclipse": "2027-01-02T19:07:16+00:00",
+  "https://www.laprovence.com/article/france-monde/4021407795179814/guerre-au-moyen-orient-donald-trump-annonce-la-mort-du-guide-supreme-iranien-mojtaba-khamenei": "2027-01-02T19:07:15+00:00",
+  "https://www.laprovence.com/article/france-monde/259789922657514/guerre-au-moyen-orient-les-forces-armees-iraniennes-jurent-de-poursuivre-sans-relache-les-represailles": "2027-01-02T19:07:14+00:00"
  },
  "france-monde_items": {
-  "https://www.laprovence.com/article/france-monde/35349946528080/adolescente-disparue-le-canal-progressivement-vide": {
-   "url": "https://www.laprovence.com/article/france-monde/35349946528080/adolescente-disparue-le-canal-progressivement-vide",
-   "title": "Adolescente disparue : opérations de pompage d'un canal où sa trottinette a été retrouvée",
-   "desc": "Les opérations de pompage partiel d'un canal ont commencé dimanche dans un petit village de Meurthe-et-Moselle, où une adolescente portée disparue depuis la veille de Noël reste toujours introuvable, selon les enquêteurs",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/bec48deec011d713d12a47c2b64c736e0db0fd60.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/34130099586796/cest-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien": {
-   "url": "https://www.laprovence.com/article/france-monde/34130099586796/cest-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien",
-   "title": "\"En colère et tristes\" : le BHV, emblématique grand magasin parisien, a fermé ses portes",
-   "desc": "Le Bazar de l'Hôtel de Ville (BHV), emblématique grand magasin parisien du quartier du Marais, a fermé définitivement ses portes dimanche, deux heures plus tôt que prévu, dans une atmosphère de désolation, les employés exprimant leur colère et leur écœurement, les clients leur tristesse",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8266e3773578aee0b4e7a1caf14164f825a5683d.jpg",
-   "rubric": "france-monde"
-  },
   "https://www.laprovence.com/article/france-monde/8657894881291114/vaste-operation-de-vidange-dun-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle": {
    "url": "https://www.laprovence.com/article/france-monde/8657894881291114/vaste-operation-de-vidange-dun-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle",
    "title": "Vaste opération de vidange d'un canal pour retrouver une adolescente disparue en Meurthe-et-Moselle",
@@ -270,20 +256,6 @@
    "title": "Les grandes dates du BHV, des débuts à la fermeture définitive",
    "desc": "Le Bazar de l'Hôtel de Ville (BHV), emblématique grand magasin parisien, va fermer définitivement ses portes dimanche à 19H00, faute d'offres de reprise suffisamment solides",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/720791ee11627f649177613b0dbdd13a1eac0ef9.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/8489809973399814/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes": {
-   "url": "https://www.laprovence.com/article/france-monde/8489809973399814/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes",
-   "title": "Émeutes à Tel-Aviv : Eisenkot ordonne la création d'un groupe de travail interministériel contre les violences",
-   "desc": "Le Premier ministre israélien Gadi Eisenkot a ordonné dimanche soir la création d'un groupe de travail interministériel contre les violences, au lendemain d'émeutes ayant émaillé une nouvelle manifestation antigouvernementale à Tel-Aviv, au cours de laquelle une centaine de personnes ont été interpellées",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/37e203fe6ca2bfe9de4e8bc7c979f291cfe4cd07.jpg",
-   "rubric": "france-monde"
-  },
-  "https://www.laprovence.com/article/france-monde/8468345846952214/hasina-sera-immediatement-arretee-si-elle-rentre-au-bangladesh-avertit-le-procureur": {
-   "url": "https://www.laprovence.com/article/france-monde/8468345846952214/hasina-sera-immediatement-arretee-si-elle-rentre-au-bangladesh-avertit-le-procureur",
-   "title": "Bangladesh : un policier tué à la veille du retour annoncé de l'ex-Première ministre condamnée à mort",
-   "desc": "Un policier a été tué dans des violences dimanche au Bangladesh, à la veille du retour annoncé de l'ex-Première ministre en exil Sheikh Hasina, condamnée à mort pour crime contre l'humanité et qui sera \"immédiatement arrêtée\" à son arrivée, si elle se présente à la frontière, selon le procureur",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/535c2ff099ca6b6d9df4a0d468e9bd4b2210c835.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/5182398657924314/soudan-des-milliers-de-personnes-fuient-les-combats-addis-abeba-a-nouveau-accuse-dingerence": {
@@ -1443,8 +1415,8 @@
   },
   "https://www.laprovence.com/article/france-monde/1575976349462315/tempete-eric-fin-de-vigilance-rouge-transports-et-electricite-encore-perturbes": {
    "url": "https://www.laprovence.com/article/france-monde/1575976349462315/tempete-eric-fin-de-vigilance-rouge-transports-et-electricite-encore-perturbes",
-   "title": "Tempête Éric : \"raz-de-marée\" dans les terres, maternité inondée et un homme mort noyé",
-   "desc": "Un \"raz-de-marée\" dans les terres girondines et une maternité inondée à Bordeaux : la tempête Éric, qui perturbe encore les transports et l'approvisionnement électrique, a particulièrement frappé le Sud-Ouest où un homme a été retrouvé mort noyé samedi dans le Lot-et-Garonne",
+   "title": "Tempête Éric : au moins un mort et un disparu, 150.000 foyers toujours privés d'électricité",
+   "desc": "La tempête Éric a fait au moins un mort samedi et un disparu dans le Sud-Ouest, où une maternité a été inondée et des villages fortement touchés par les intempéries, qui perturbent encore les transports et l'approvisionnement électrique",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/8ccb5f0301d762bfbb3b1692a38d6ef40286fc5c.jpg",
    "rubric": "france-monde"
   },
@@ -1521,28 +1493,28 @@
   "https://www.laprovence.com/article/france-monde/2497750978065314/guerre-au-moyen-orient-trump-assure-que-l-attaque-contre-l-iran-ecrase-par-son-envergure-les-frappes-de-fevrier-2026": {
    "url": "https://www.laprovence.com/article/france-monde/2497750978065314/guerre-au-moyen-orient-trump-assure-que-l-attaque-contre-l-iran-ecrase-par-son-envergure-les-frappes-de-fevrier-2026",
    "title": "Guerre au Moyen-Orient : Trump assure que l’attaque contre l’Iran \"écrase\" par son envergure les frappes de février 2026",
-   "desc": "",
+   "desc": "Le président américain a affirmé, ce samedi 2 janvier 2027, que la nouvelle offensive lancée contre l’Iran a \"écrasé\" par son envergure les frappes israélo-américaines initiales de février 2026 contre Téhéran. Au moins 161 personnes ont été tuées et plusieurs centaines blessées dans les frappes américano-israéliennes lancées contre l’Iran.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/us-president-donald-trump-speaks-alongside-us-secretary-of-state-marco-rubio-l-at-mar-a-lago-in-palm-1798901630_e022f911a23b61522f911a23b2922fv_.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1820232548152114/guerre-au-moyen-orient-provencaux-vous-vivez-ou-etes-de-passage-dans-la-region-racontez-nous-votre-experience": {
    "url": "https://www.laprovence.com/article/france-monde/1820232548152114/guerre-au-moyen-orient-provencaux-vous-vivez-ou-etes-de-passage-dans-la-region-racontez-nous-votre-experience",
    "title": "Guerre au Moyen-Orient : Provençaux, vous vivez ou êtes de passage dans la région, racontez-nous votre expérience",
-   "desc": "",
+   "desc": "Les États-Unis et Israël ont relancé samedi, après des mois d’accalmie, la guerre contre l’Iran, avec des bombardements massifs visant jusqu’au sommet du pouvoir iranien, qui a lancé une vaste riposte dans la région.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/des-avions-de-la-compagnie-fly-emirates-sur-le-tarmac-de-l-aeroport-de-dubai-1798901290_541d116ed6a96681d116ed6a94c1d1v_.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/389894279572214/megabombe-gbu-43-la-video-diffusee-par-larmee-americaine-montre-lile-iranienne-de-farsi": {
    "url": "https://www.laprovence.com/article/france-monde/389894279572214/megabombe-gbu-43-la-video-diffusee-par-larmee-americaine-montre-lile-iranienne-de-farsi",
    "title": "Mégabombe GBU-43 : la vidéo diffusée par l'armée américaine montre l'île iranienne de Farsi",
-   "desc": "",
+   "desc": "La vidéo diffusée par l'armée américaine présentée comme montrant le largage de la bombe américaine GBU-43/B montre l'île de Farsi, dans le Golfe, selon une analyse visuelle réalisée par l'AFP samedi",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/5cdc06fec88b32f20916572c98594fd74b8ff984.jpg",
    "rubric": "france-monde"
   },
   "https://www.laprovence.com/article/france-monde/1869513594799314/neige-la-circulation-reste-perturbee-dans-les-alpes-plusieurs-blesses-sur-les-routes": {
    "url": "https://www.laprovence.com/article/france-monde/1869513594799314/neige-la-circulation-reste-perturbee-dans-les-alpes-plusieurs-blesses-sur-les-routes",
    "title": "Neige : la circulation reste perturbée dans les Alpes, plusieurs blessés sur les routes",
-   "desc": "",
+   "desc": "La circulation sur les routes des Alpes restait perturbée par de nouvelles fortes chutes de neige samedi au lendemain d'importantes difficultés causées par la météo, les autorités maintenant l'appel à une grande vigilance alors que plusieurs personnes ont été blessées dans des accidents",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/d8e8917e989db8c30a9378a0274446c41364e38c.jpg",
    "rubric": "france-monde"
   },
@@ -1555,8 +1527,8 @@
   },
   "https://www.laprovence.com/article/france-monde/1776476247167214/irak-42-morts-dans-des-frappes-la-coalition-majoritaire-au-parlement-accuse-les-etats-unis-et-israel": {
    "url": "https://www.laprovence.com/article/france-monde/1776476247167214/irak-42-morts-dans-des-frappes-la-coalition-majoritaire-au-parlement-accuse-les-etats-unis-et-israel",
-   "title": "Irak : 42 morts dans des frappes, la coalition majoritaire au Parlement accuse les États-Unis et Israël",
-   "desc": "La coalition parlementaire majoritaire en Irak a accusé samedi les États-Unis et Israël d'être responsables des frappes menées à travers le pays depuis l'aube et qui ont fait 42 morts, selon un bilan officiel",
+   "title": "L'Irak impute aux Etats-Unis et à Israël des frappes ayant fait 47 morts",
+   "desc": "Le Premier ministre irakien et la coalition parlementaire majoritaire ont accusé samedi les États-Unis et Israël d'être responsables des frappes menées à travers le pays qui ont fait 47 morts, selon un bilan officiel révisé à la hausse",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/cc3d69d13a0ac8db86df2b359edfebfed157cea7.jpg",
    "rubric": "france-monde"
   },
@@ -1601,10 +1573,37 @@
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/mourners-grieve-over-the-body-of-a-person-who-was-killed-earlier-in-the-day-in-strikes-that-a-coalit-1798905129_aca58dfb193b6c0b58dfb193ba4b58v_.jpg",
    "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/1975563134090914/guerre-au-moyen-orient-le-bilan-monte-a-216-morts-en-iran-selon-le-ministere-iranien-de-la-sante": {
+   "url": "https://www.laprovence.com/article/france-monde/1975563134090914/guerre-au-moyen-orient-le-bilan-monte-a-216-morts-en-iran-selon-le-ministere-iranien-de-la-sante",
+   "title": "Guerre au Moyen-Orient : le bilan monte à 216 morts en Iran, selon le ministère iranien de la Santé",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/iranian-red-crescent-upi-maxppp-iranian-rescue-workers-and-red-crescent-personnel-at-the-scene-of-a-1798916823_8ec5ea97493b692d5ea97493b96d5ev_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/23574240970996/a-mar-a-lago-trump-defend-les-frappes-en-iran-puis-seclipse": {
+   "url": "https://www.laprovence.com/article/france-monde/23574240970996/a-mar-a-lago-trump-defend-les-frappes-en-iran-puis-seclipse",
+   "title": "A Mar-a-Lago, Trump défend les frappes en Iran puis s'éclipse",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/afp/74c14d68a70da4d6cef81a4646b592590e33a432.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/4021407795179814/guerre-au-moyen-orient-donald-trump-annonce-la-mort-du-guide-supreme-iranien-mojtaba-khamenei": {
+   "url": "https://www.laprovence.com/article/france-monde/4021407795179814/guerre-au-moyen-orient-donald-trump-annonce-la-mort-du-guide-supreme-iranien-mojtaba-khamenei",
+   "title": "Guerre au Moyen-Orient : Donald Trump annonce la mort du guide suprême iranien, Mojtaba Khamenei",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/us-president-donald-trump-speaks-at-mar-a-lago-in-palm-beach-florida-on-december-28-2026-following-u-1798912015_96aeee92823b6baaeee92823baeaeev_.jpg",
+   "rubric": "france-monde"
+  },
+  "https://www.laprovence.com/article/france-monde/259789922657514/guerre-au-moyen-orient-les-forces-armees-iraniennes-jurent-de-poursuivre-sans-relache-les-represailles": {
+   "url": "https://www.laprovence.com/article/france-monde/259789922657514/guerre-au-moyen-orient-les-forces-armees-iraniennes-jurent-de-poursuivre-sans-relache-les-represailles",
+   "title": "Guerre au Moyen-Orient : les forces armées iraniennes jurent de poursuivre \"sans relâche\" les représailles",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/des-cargos-et-des-petroliers-au-large-de-fujairah-dans-le-detroit-dormuz-le-25-fevrier-2026-1798911645_413ba9948dfa6753ba9948dfa493bav_.jpg",
+   "rubric": "france-monde"
   }
  },
  "marseille": {
-  "https://www.laprovence.com/article/faits-divers-justice/73081222280246/manifestation-du-19-decembre-a-marseille-une-centaine-dinterpellations-6-vitrines-brisees-le-bilan-de-la-journee": "2026-12-19T19:38:48+00:00",
   "https://www.laprovence.com/article/om/60580668430345/le-sacre-face-a-milan-la-remontee-contre-montpellier-votez-pour-elire-le-plus-beau-match-de-lhistoire-de-lom": "2026-12-20T10:48:08+00:00",
   "https://www.laprovence.com/article/om/12237724562550/castanet-om-emerson-fait-son-retour-dans-le-groupe-pour-le-dernier-match-de-lannee": "2026-12-20T10:48:07+00:00",
   "https://www.laprovence.com/article/societe/4037716082127414/train-des-neiges-depuis-marseille-aix-en-provence-et-manosque-prix-stations-reservation-le-mode-demploi": "2026-12-20T10:48:06+00:00",
@@ -1617,8 +1616,6 @@
   "https://www.laprovence.com/article/sports/3602396567735314/coupe-de-france-comment-lus-endoume-a-prepare-le-troisieme-32e-de-finale-de-son-histoire": "2026-12-20T10:47:59+00:00",
   "https://www.laprovence.com/article/om/42560476789069/om-gare-au-piege-pour-les-olympiens-face-a-lus-castanet-en-32e-de-finale-de-coupe-de-france": "2026-12-20T10:47:58+00:00",
   "https://www.laprovence.com/article/sports/4070949280742714/handball-nationale-2-masculine-marseille-provence-soffre-un-noel-au-chaud-malgre-quelques-frayeurs": "2026-12-20T10:47:57+00:00",
-  "https://www.laprovence.com/article/societe/3624706264755714/noel-est-foutu-les-commercants-du-centre-ville-de-marseille-depites-recit-de-la-journee-du-19-decembre": "2026-12-20T10:47:56+00:00",
-  "https://www.laprovence.com/article/politique/50085417263752/manifestation-du-19-decembre-nous-sommes-tres-loin-du-bilan-de-la-journee-du-17-octobre-declare-benoit-payan": "2026-12-20T10:47:55+00:00",
   "https://www.laprovence.com/article/om/4740015294572214/castanet-om-0-5-gouiri-trop-fort-koum-a-la-fete-decouvrez-les-notes-des-olympiens": "2026-12-20T16:04:11+00:00",
   "https://www.laprovence.com/article/sports/2512953544836614/handball-nationale-3-avignon-s-impose-dans-la-douleur-et-finit-bien-2026": "2026-12-20T16:04:10+00:00",
   "https://www.laprovence.com/article/societe/30982654381587/marseille-les-crieureuses-racontent-chaque-jour-du-proces-en-appel-de-la-rue-d-aubagne-a-l-endroit-du-drame": "2026-12-20T16:04:09+00:00",
@@ -1803,16 +1800,12 @@
   "https://www.laprovence.com/article/sports/1782445325616114/om-gregory-lorenzi-le-directeur-sportif-marseillais-avance-a-pas-de-velours": "2027-01-02T12:26:24+00:00",
   "https://www.laprovence.com/article/sports/99353733214317/om-rester-dans-la-continuite-de-decembre-une-dynamique-a-entretenir-pour-la-reprise-a-brest-ce-samedi": "2027-01-02T12:26:23+00:00",
   "https://www.laprovence.com/article/om/1808604906822314/direct-laprovence-direct-brest-om-les-olympiens-lancent-leur-annee-dans-le-finistere-suivez-lavant-match": "2027-01-02T15:51:21+00:00",
-  "https://www.laprovence.com/article/faits-divers-justice/3860806244516714/fusillade-et-coups-de-couteau-a-marseille-4-blesses-devant-la-discotheque-le-bazar-le-jour-de-l-an": "2027-01-02T15:51:20+00:00"
+  "https://www.laprovence.com/article/faits-divers-justice/3860806244516714/fusillade-et-coups-de-couteau-a-marseille-4-blesses-devant-la-discotheque-le-bazar-le-jour-de-l-an": "2027-01-02T15:51:20+00:00",
+  "https://www.laprovence.com/article/om/263242154240614/brest-om-2-1-on-aurait-aime-mieux-commencer-lannee-regrette-jeffrey-de-lange-apres-la-defaite-olympienne": "2027-01-02T19:07:17+00:00",
+  "https://www.laprovence.com/article/om/404196881729414/brest-om-2-1-weah-a-cote-de-la-plaque-harit-tres-bon-decouvrez-les-notes-des-olympiens": "2027-01-02T19:07:16+00:00",
+  "https://www.laprovence.com/article/faits-divers-justice/2618978191938714/assassinat-de-joseph-menconi-le-tireur-presume-marc-antoine-spano-en-detention-provisoire": "2027-01-02T19:07:15+00:00"
  },
  "marseille_items": {
-  "https://www.laprovence.com/article/faits-divers-justice/73081222280246/manifestation-du-19-decembre-a-marseille-une-centaine-dinterpellations-6-vitrines-brisees-le-bilan-de-la-journee": {
-   "url": "https://www.laprovence.com/article/faits-divers-justice/73081222280246/manifestation-du-19-decembre-a-marseille-une-centaine-dinterpellations-6-vitrines-brisees-le-bilan-de-la-journee",
-   "title": "Manifestation du 19 décembre à Marseille : une centaine d'interpellations, 6 vitrines brisées... le bilan de la journée",
-   "desc": "Dispersés par les forces de l’ordre à peine s’étaient-ils rassemblés, les groupes de manifestants ont cavalé dans les rues de centre-ville ce samedi après-midi, sans parvenir à créer le chaos promis sur les réseaux sociaux.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/manifestation-rassemblement-mobilisation-du-19-decembre-dans-le-centre-ville-de-marseille-acte-10-de-1797707618_18b8ea21d62b63cb8ea21d62b20c8ev_.jpg",
-   "rubric": "faits-divers-justice"
-  },
   "https://www.laprovence.com/article/om/60580668430345/le-sacre-face-a-milan-la-remontee-contre-montpellier-votez-pour-elire-le-plus-beau-match-de-lhistoire-de-lom": {
    "url": "https://www.laprovence.com/article/om/60580668430345/le-sacre-face-a-milan-la-remontee-contre-montpellier-votez-pour-elire-le-plus-beau-match-de-lhistoire-de-lom",
    "title": "Le sacre face à Milan, la remontée contre Montpellier... votez pour élire le plus beau match de l'histoire de l'OM",
@@ -1896,20 +1889,6 @@
    "desc": "Longtemps dominateurs face à Grenoble (43-42), les Marseillais ont bien failli se faire surprendre.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/jamais-menes-au-score-les-marseillais-ont-neanmoins-du-attendre-les-dernieres-secondes-pour-venir-a-1797714505_bd12767ee62b6d122767ee62bb5227v_.jpg",
    "rubric": "sports"
-  },
-  "https://www.laprovence.com/article/societe/3624706264755714/noel-est-foutu-les-commercants-du-centre-ville-de-marseille-depites-recit-de-la-journee-du-19-decembre": {
-   "url": "https://www.laprovence.com/article/societe/3624706264755714/noel-est-foutu-les-commercants-du-centre-ville-de-marseille-depites-recit-de-la-journee-du-19-decembre",
-   "title": "\"Noël est foutu !\" : les commerçants du centre-ville de Marseille dépités, récit de la journée du 19 décembre",
-   "desc": "Alors qu'ils espéraient encore sauver les fêtes, les commerçants ont tiré le rideau hier après-midi. La mobilisation contre la vie chère a dégénéré en dépit d'un dispositif de sécurité important, réveillant les douleurs du 17 octobre.",
-   "img": "https://medialb.ultimedia.com/multi/s3f35/3fum00k-H.jpg",
-   "rubric": "societe"
-  },
-  "https://www.laprovence.com/article/politique/50085417263752/manifestation-du-19-decembre-nous-sommes-tres-loin-du-bilan-de-la-journee-du-17-octobre-declare-benoit-payan": {
-   "url": "https://www.laprovence.com/article/politique/50085417263752/manifestation-du-19-decembre-nous-sommes-tres-loin-du-bilan-de-la-journee-du-17-octobre-declare-benoit-payan",
-   "title": "Manifestation du 19 décembre : \"Nous sommes très loin du bilan de la journée du 17 octobre\", déclare Benoît Payan",
-   "desc": "Le maire de Marseille a fait un premier bilan à 20h de la journée de mobilisation de ce samedi 19 décembre. Le déploiement massif des forces de l'ordre a permis d'avoir des débordements contenus, même si les commerçants ont vécu une journée difficile.",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/19/le-maire-de-marseille-benoit-payan-lors-dune-interview-accordee-aux-journalistes-de-la-provence-dans-1797709546_7db31700c22b6f1c31700c22b76c31v_.jpg",
-   "rubric": "politique"
   },
   "https://www.laprovence.com/article/om/4740015294572214/castanet-om-0-5-gouiri-trop-fort-koum-a-la-fete-decouvrez-les-notes-des-olympiens": {
    "url": "https://www.laprovence.com/article/om/4740015294572214/castanet-om-0-5-gouiri-trop-fort-koum-a-la-fete-decouvrez-les-notes-des-olympiens",
@@ -3118,14 +3097,14 @@
   "https://www.laprovence.com/article/region/97169220557366/marseille-fleurs-vierges-dorees-vin-voici-cinq-adresses-hybrides-pour-les-derniers-cadeaux": {
    "url": "https://www.laprovence.com/article/region/97169220557366/marseille-fleurs-vierges-dorees-vin-voici-cinq-adresses-hybrides-pour-les-derniers-cadeaux",
    "title": "Marseille : fleurs, vierges dorées, vin... voici cinq adresses hybrides pour les derniers cadeaux",
-   "desc": "",
+   "desc": "Dernières invitations de fêtes ? Envie d'offrir autre chose que des chocolats et des bûches ? Et si on passait aux fleurs ? \"La Provence\" a sélectionné 5 concept stores pour trouver son bouquet de fleurs ou sa plante idéale mais pas seulement…",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/01/photo-1798808802_b08c2712d43b6f48c2712d43b098c2v_.jpg",
    "rubric": "region"
   },
   "https://www.laprovence.com/article/region/27163760201934/recherche-spatiale-le-laboratoire-d-astrophysique-de-marseille-encore-dans-les-petits-papiers-de-la-nasa": {
    "url": "https://www.laprovence.com/article/region/27163760201934/recherche-spatiale-le-laboratoire-d-astrophysique-de-marseille-encore-dans-les-petits-papiers-de-la-nasa",
    "title": "Recherche spatiale : le laboratoire d’astrophysique de Marseille encore dans les petits papiers de la Nasa",
-   "desc": "",
+   "desc": "Avec Roman puis Prima, l’institut basé au Technopôle de Château-Gombert a été à l’honneur en 2026 et sera encore bientôt sur le devant de la scène.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/12/31/arthur-vigan-elodie-choquet-et-emmanuel-hugot-chercheurs-au-laboratoire-d-astrophysique-de-marseille-1798746430_136d0c8f092b6176d0c8f092bbc6d0v_.jpg",
    "rubric": "region"
   },
@@ -3160,7 +3139,7 @@
   "https://www.laprovence.com/article/economie/1032831279963714/marseille-neow-le-smartphone-qui-veut-reconcilier-les-adolescents-avec-le-controle-parental": {
    "url": "https://www.laprovence.com/article/economie/1032831279963714/marseille-neow-le-smartphone-qui-veut-reconcilier-les-adolescents-avec-le-controle-parental",
    "title": "Marseille : Neow, le smartphone qui veut réconcilier les adolescents avec le contrôle parental",
-   "desc": "",
+   "desc": "Face aux heures passées devant les écrans et aux inquiétudes liées aux réseaux sociaux, la question du premier smartphone est devenue un vrai casse-tête pour les parents. À Marseille, la marque Neow propose une alternative : un véritable téléphone Android, sécurisé dès son démarrage, qui mise sur la progressivité et le dialogue plutôt que sur l’interdiction. Sa nouvelle application Éos entend simplifier encore davantage cet accompagnement.",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/01/neow-1798819021_f36a9d1e3a2b6f76a9d1e3a2bdb6a9v_.jpg",
    "rubric": "economie"
   },
@@ -3194,16 +3173,37 @@
   },
   "https://www.laprovence.com/article/om/1808604906822314/direct-laprovence-direct-brest-om-les-olympiens-lancent-leur-annee-dans-le-finistere-suivez-lavant-match": {
    "url": "https://www.laprovence.com/article/om/1808604906822314/direct-laprovence-direct-brest-om-les-olympiens-lancent-leur-annee-dans-le-finistere-suivez-lavant-match",
-   "title": "DIRECT. Brest-OM (0-0) : le rythme s'accélère à l'heure de jeu… suivez le match",
+   "title": "Brest-OM (2-1) : les Olympiens commencent l'année par une défaite en Bretagne",
    "desc": "",
    "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/les-olympiens-veulent-attaquer-2027-sur-la-lancee-de-leur-excellente-fin-d-annee-2026-1798905610_3866c0cab73b6ac66c0cab73bd076cv_.jpg",
    "rubric": "om"
   },
   "https://www.laprovence.com/article/faits-divers-justice/3860806244516714/fusillade-et-coups-de-couteau-a-marseille-4-blesses-devant-la-discotheque-le-bazar-le-jour-de-l-an": {
    "url": "https://www.laprovence.com/article/faits-divers-justice/3860806244516714/fusillade-et-coups-de-couteau-a-marseille-4-blesses-devant-la-discotheque-le-bazar-le-jour-de-l-an",
-   "title": "Fusillade et coups de couteau à Marseille : 4 blessés devant la discothèque Le Bazar, le jour de l’an",
+   "title": "Fusillade et coups de couteau à Marseille : 4 blessés à proximité de la discothèque Le Bazar, le jour de l’an",
    "desc": "",
-   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/des-douilles-de-762-ont-ete-retrouvees-sur-place-par-les-enqueteurs-qui-ont-egalement-releve-des-imp-1798895954_47e2bbb0e83b65be2bbb0e83b2fe2bv_.jpg",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/des-douilles-de-762-ont-ete-retrouvees-sur-place-par-les-enqueteurs-qui-ont-egalement-releve-des-imp-1798911445_47e2bbb0e83b65be2bbb0e83b2fe2bv_.jpg",
+   "rubric": "faits-divers-justice"
+  },
+  "https://www.laprovence.com/article/om/263242154240614/brest-om-2-1-on-aurait-aime-mieux-commencer-lannee-regrette-jeffrey-de-lange-apres-la-defaite-olympienne": {
+   "url": "https://www.laprovence.com/article/om/263242154240614/brest-om-2-1-on-aurait-aime-mieux-commencer-lannee-regrette-jeffrey-de-lange-apres-la-defaite-olympienne",
+   "title": "Brest-OM (2-1) : \"On aurait aimé mieux commencer l'année\", regrette Jeffrey De Lange après la défaite olympienne",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/z0a4635-jpg-1798915097_311fa7a3493b6351fa7a3493b191fav_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/om/404196881729414/brest-om-2-1-weah-a-cote-de-la-plaque-harit-tres-bon-decouvrez-les-notes-des-olympiens": {
+   "url": "https://www.laprovence.com/article/om/404196881729414/brest-om-2-1-weah-a-cote-de-la-plaque-harit-tres-bon-decouvrez-les-notes-des-olympiens",
+   "title": "Brest-OM (2-1) : Weah à côté de la plaque, Harit très bon... découvrez les notes des Olympiens",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/z0a4640-jpg-1798915181_715805b3493b6855805b3493b69580v_.jpg",
+   "rubric": "om"
+  },
+  "https://www.laprovence.com/article/faits-divers-justice/2618978191938714/assassinat-de-joseph-menconi-le-tireur-presume-marc-antoine-spano-en-detention-provisoire": {
+   "url": "https://www.laprovence.com/article/faits-divers-justice/2618978191938714/assassinat-de-joseph-menconi-le-tireur-presume-marc-antoine-spano-en-detention-provisoire",
+   "title": "Assassinat de Joseph Menconi : le tireur présumé, Marc-Antoine Spano, en détention provisoire",
+   "desc": "",
+   "img": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2027/01/02/jopseh-menconi-dit-jose-figure-du-banditisme-corso-marseillais-1798913753_49482975f33b63d482975f33be0582v_.jpg",
    "rubric": "faits-divers-justice"
   }
  }
